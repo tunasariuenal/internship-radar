@@ -1,19 +1,19 @@
 {
-  "location": "Munich",
   "student_titles": [
     "\\bintern(s|ship|ships)?\\b", "praktik(um|a|ant|antin|anten)\\b",
     "\\bworking students?\\b", "werkstud", "\\bstudent(ische)? (assistant|hilfskraft|job)"
   ],
   "school_programmes": ["gruppenpraktik", "sch(ü|ue)ler", "ausbildung", "duales studium", "girls.?day"],
+  "thesis": ["thesis", "(master|bachelor|abschluss|diplom)arbeit"],
   "exact_topics": [
     "\\brtl\\b", "\\bdigital(es|e|en)? ?(ic |circuit |hardware |asic )?design", "\\bphysical design", "\\bvlsi\\b",
-    "\\b(chip|ic|asic|soc)[ -]?(design|entwurf|entwicklung)", "\\bintegrated circuit design", "\\bschaltungs(entwurf|design)",
+    "\\b(chip|asic|soc)[ -]?(design|entwurf|entwicklung)", "\\bintegrated circuit design",
     "\\b(system)?verilog\\b", "\\bvhdl\\b", "\\bplace[ -](and|&)[ -]route", "\\b(logic|rtl|digital) synthesis", "\\b(static )?timing (analysis|closure)"
   ],
   "related_topics": [
     "\\bfpgas?\\b", "\\basics?\\b", "\\bsocs?\\b", "\\bsystem[ -]on[ -](a[ -])?chip", "\\b(post|pre)[ -]?silicon", "\\buvm\\b",
     "\\b(functional|formal|design|hardware|digital|chip|ic|soc|analog|mixed[ -]signal) verification", "\\bdesign for test", "\\btestbench",
-    "\\b(analog|mixed[ -]signal|circuit|layout|hardware) design", "\\bhardware description language", "\\bsilicon validation",
+    "\\b(analog|mixed[ -]signal|circuit|layout|hardware|ic) design", "\\bhardware description language", "\\bhardwarebeschreibungssprache", "\\bdigitalschaltung", "\\bschaltungs(entwurf|design)", "\\bsilicon validation",
     "\\bcomputer architecture", "\\brisc-?v\\b", "\\b(cadence|synopsys)\\b"
   ],
   "related_topics_title_only": ["\\bverification\\b", "\\bverifikation\\b", "\\bvalidation\\b"]

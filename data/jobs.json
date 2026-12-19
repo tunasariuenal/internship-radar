@@ -1,852 +1,1047 @@
 {
- "563808968000849": {
+ "Infineon:563808968000849": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich (Germany)"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-08-10",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Director International Tax (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808968000849"
  },
- "563808968904570": {
+ "Infineon:563808968904570": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-01-09",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Spezialist Gebäudeautomation & Dienstleistungsmanagement (w/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808968904570"
  },
- "563808969272722": {
+ "Infineon:563808969272722": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-17",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Staff Engineer Functional Verification & Methodology (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808969272722"
  },
- "563808969520244": {
+ "Infineon:563808969520244": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich (Germany)"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-12",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Staff Engineer Automation & Digitalization for IP Development (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808969520244"
  },
- "563808970670857": {
+ "Infineon:563808970670857": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich (Germany)"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-27",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Principal Engineer Software Concepts Power-Aware Automotive Computing (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808970670857"
  },
- "563808970723894": {
+ "Infineon:563808970723894": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich (Germany)",
    "Dresden (Germany)"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-06-01",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Staff Engineer Analog Verification Methodology (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808970723894"
  },
- "563808970806235": {
+ "Infineon:563808970806235": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich (Germany)"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-05-26",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Staff Engineer AMS Implementation (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808970806235"
  },
- "563808971417703": {
+ "Infineon:563808971417703": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-07-15",
   "reason": "school programme",
+  "student": false,
   "title": "Ausbildung 2027: Kaufleute für Büromanagement inkl. Berufsspezialist*in für fremdsprachige Kommunikation in Englisch (w/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808971417703"
  },
- "563808971417710": {
+ "Infineon:563808971417710": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-07-15",
   "reason": "school programme",
+  "student": false,
   "title": "Duales Studium 2027: Embedded Systems (DHBW) (m/w/d)",
   "url": "https://jobs.infineon.com/careers/job/563808971417710"
  },
- "563808971417821": {
+ "Infineon:563808971417821": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-07-15",
   "reason": "school programme",
+  "student": false,
   "title": "Duales Studium 2027: Elektro- und Informationstechnik (DHBW) (m/w/d)",
   "url": "https://jobs.infineon.com/careers/job/563808971417821"
  },
- "563808971417830": {
+ "Infineon:563808971417830": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Augsburg"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-07-15",
   "reason": "school programme",
+  "student": false,
   "title": "Duales Studium 2027: Informatik oder Technische Informatik (w/m/div) (Hochschule Augsburg)",
   "url": "https://jobs.infineon.com/careers/job/563808971417830"
  },
- "563808971420079": {
+ "Infineon:563808971420079": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich (Germany)"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-12",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Manager Product Marketing (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808971420079"
  },
- "563808971595297": {
+ "Infineon:563808971595297": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-07-17",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Principal SoC Architect (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808971595297"
  },
- "563808971597526": {
+ "Infineon:563808971597526": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-07-15",
   "reason": "school programme",
+  "student": false,
   "title": "Duales Studium 2027: Wirtschaftsinformatik (DHBW) (w/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808971597526"
  },
- "563808971600731": {
+ "Infineon:563808971600731": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-07-15",
   "reason": "school programme",
+  "student": false,
   "title": "Duales Studium 2027:  Informatik oder Elektro- und Informationstechnik (w/m/div) (Technische Hochschule Rosenheim)",
   "url": "https://jobs.infineon.com/careers/job/563808971600731"
  },
- "563808971600809": {
+ "Infineon:563808971600809": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-07-15",
   "reason": "school programme",
+  "student": false,
   "title": "Duales Studium 2027: Elektro- und Informationstechnik (w/m/div) (Hochschule München)",
   "url": "https://jobs.infineon.com/careers/job/563808971600809"
  },
- "563808971600903": {
+ "Infineon:563808971600903": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-07-15",
   "reason": "school programme",
+  "student": false,
   "title": "Duales Studium 2027: Informatik / Studienrichtung: Künstliche Intelligenz (w/m/div) (DHBW)",
   "url": "https://jobs.infineon.com/careers/job/563808971600903"
  },
- "563808971601682": {
+ "Infineon:563808971601682": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-07-15",
   "reason": "school programme",
+  "student": false,
   "title": "Duales Studium 2027: Informatik / Studienrichtung: Informationstechnik (w/m/div) (DHBW)",
   "url": "https://jobs.infineon.com/careers/job/563808971601682"
  },
- "563808971810103": {
+ "Infineon:563808971810103": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-10-19",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Staff Specialist Business Development (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808971810103"
  },
- "563808971849146": {
+ "Infineon:563808971849146": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich",
    "Bangalore BTP"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-08-13",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Principal Engineer Design",
   "url": "https://jobs.infineon.com/careers/job/563808971849146"
  },
- "563808971852647": {
+ "Infineon:563808971852647": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich",
    "Bucharest"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-08-26",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Cyber Security & Functional Safety Manager (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808971852647"
  },
- "563808971967204": {
+ "Infineon:563808971967204": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-09-16",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Project Director Design Flow (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808971967204"
  },
- "563808971995112": {
+ "Infineon:563808971995112": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich",
    "Villach"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-09-17",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Principal Engineer Digital Design Verification (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808971995112"
  },
- "563808971995113": {
+ "Infineon:563808971995113": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich",
    "Villach"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-09-17",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Staff Engineer Digital Verification (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808971995113"
  },
- "563808972055420": {
+ "Infineon:563808972055420": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Augsburg"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-09-29",
   "reason": "student job, but no topic matched",
+  "student": true,
   "title": "Werkstudent - Labormessungen an neuartigem Synchron-Induktionsmotor (w/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972055420"
  },
- "563808972195251": {
+ "Infineon:563808972195251": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-18",
   "reason": "student job, but no topic matched",
+  "student": true,
   "title": "Working Student - Go-To-Market Tools for MOTIX Products (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972195251"
  },
- "563808972202326": {
+ "Infineon:563808972202326": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-03",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Lead Principal Test Engineering (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972202326"
  },
- "563808972294506": {
+ "Infineon:563808972294506": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-23",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Director Electrical Failure Analysis (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972294506"
  },
- "563808972302338": {
+ "Infineon:563808972302338": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-25",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Engineer Compact Modeling (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972302338"
  },
- "563808972332937": {
+ "Infineon:563808972332937": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-06",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Principal Engineer Verification (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972332937"
  },
- "563808972332940": {
+ "Infineon:563808972332940": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-09",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Staff Engineer Digital Design (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972332940"
  },
- "563808972332941": {
+ "Infineon:563808972332941": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-09",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Staff Engineer Digital Design (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972332941"
  },
- "563808972335299": {
+ "Infineon:563808972335299": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich, Germany"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-09",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Patentanwalt/ Patentanwältin (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972335299"
  },
- "563808972342744": {
+ "Infineon:563808972342744": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-13",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Staff Engineer Verification (m/f/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972342744"
  },
- "563808972359408": {
+ "Infineon:563808972359408": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-30",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Lead Principal Engineer SoC Hardware Architect (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972359408"
  },
- "563808972372622": {
+ "Infineon:563808972372622": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-13",
   "reason": "school programme",
+  "student": false,
   "title": "Gruppenpraktikum Büromanagement (f/m/div) - Februar 2027",
   "url": "https://jobs.infineon.com/careers/job/563808972372622"
  },
- "563808972372623": {
+ "Infineon:563808972372623": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-13",
   "reason": "school programme",
+  "student": false,
   "title": "Gruppenpraktikum BWL (f/m/div) - Februar 2027",
   "url": "https://jobs.infineon.com/careers/job/563808972372623"
  },
- "563808972372788": {
+ "Infineon:563808972372788": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-13",
   "reason": "school programme",
+  "student": false,
   "title": "Gruppenpraktikum Büromanagement (f/m/div) - März 2027",
   "url": "https://jobs.infineon.com/careers/job/563808972372788"
  },
- "563808972372789": {
+ "Infineon:563808972372789": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-13",
   "reason": "school programme",
+  "student": false,
   "title": "Gruppenpraktikum Technik (f/m/div) - März 2027",
   "url": "https://jobs.infineon.com/careers/job/563808972372789"
  },
- "563808972374818": {
+ "Infineon:563808972374818": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-30",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Staff Engineer SoC Hardware Architect (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972374818"
  },
- "563808972374820": {
+ "Infineon:563808972374820": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-17",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Manager Product Management (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972374820"
  },
- "563808972375577": {
+ "Infineon:563808972375577": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-11",
   "reason": "student job, but no topic matched",
+  "student": true,
   "title": "Working Student - Product Marketing (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972375577"
  },
- "563808972398954": {
+ "Infineon:563808972398954": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich, Deutschland"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-24",
   "reason": "student job, but no topic matched",
+  "student": true,
   "title": "Working Student - Test Automation (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972398954"
  },
- "563808972399161": {
+ "Infineon:563808972399161": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-26",
   "reason": "student job, but no topic matched",
+  "student": true,
   "title": "Working Student - Chip Inventory & Storage Management Support (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972399161"
  },
- "563808972411469": {
+ "Infineon:563808972411469": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-20",
   "reason": "school programme",
+  "student": false,
   "title": "Gruppenpraktikum Mädchen in der IT (f/m/div) - März 2027",
   "url": "https://jobs.infineon.com/careers/job/563808972411469"
  },
- "563808972414574": {
+ "Infineon:563808972414574": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-02",
   "reason": "student job, but no topic matched",
+  "student": true,
   "title": "Working Student – Program Management Automative Microcontrollers (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972414574"
  },
- "563808972420840": {
+ "Infineon:563808972420840": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich, Germany"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-23",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Master Thesis - SiC for Data Center Cooling (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972420840"
  },
- "563808972424786": {
+ "Infineon:563808972424786": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-25",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Digital Concept Engineer (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972424786"
  },
- "563808972424788": {
+ "Infineon:563808972424788": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-25",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Analog Concept Engineer (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972424788"
  },
- "563808972425961": {
+ "Infineon:563808972425961": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-27",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Manager Labor Relations / Syndikusrechtsanwalt für Arbeitsrecht (w/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972425961"
  },
- "563808972427814": {
+ "Infineon:563808972427814": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-01",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Principal System Software Architect Automotive (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972427814"
  },
- "563808972431771": {
+ "Infineon:563808972431771": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-11-30",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Techniker für Fehleranalyse (w/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972431771"
  },
- "563808972447238": {
+ "Infineon:563808972447238": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-04",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Principal Engineer System Architecture (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972447238"
  },
- "563808972469151": {
+ "Infineon:563808972469151": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-04",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Lead Principal Engineer System Architecture (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972469151"
  },
- "563808972476445": {
+ "Infineon:563808972476445": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-09",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Principal Engineer Verification (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972476445"
  },
- "563808972479989": {
+ "Infineon:563808972479989": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-09",
   "reason": "student job, but no topic matched",
+  "student": true,
   "title": "Working Student - Procurement Negotiation Excellence & Procurement Academy (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972479989"
  },
- "563808972492325": {
+ "Infineon:563808972492325": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-09",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Staff Engineer Electrostatic Discharge Solutions (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972492325"
  },
- "563808972502149": {
+ "Infineon:563808972502149": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich",
    "Langen (Frankfurt am Main)"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-16",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Principal Engineer Product Platform Architecture (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972502149"
  },
- "563808972512908": {
+ "Infineon:563808972512908": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-10",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Senior Staff Engineer S&OP Planning system and Optimization (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972512908"
  },
- "563808972536824": {
+ "Infineon:563808972536824": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-10",
   "reason": "student job, but no topic matched",
+  "student": true,
   "title": "Internship - Digital Transformation & Change Management (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972536824"
  },
- "563808972543744": {
+ "Infineon:563808972543744": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-15",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Trainee Portfolio Management Digital & AI Transformation (f/m/div) - International Graduate Program",
   "url": "https://jobs.infineon.com/careers/job/563808972543744"
  },
- "563808972544917": {
+ "Infineon:563808972544917": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-11",
   "reason": "not an internship or working student job",
+  "student": false,
   "title": "Master Thesis - Real Time Signal Processing for Embedded Systems (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972544917"
  },
- "563808972545109": {
+ "Infineon:563808972545109": {
   "category": "related",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": "2026-12-19",
+  "older": false,
   "open": true,
   "posted": "2026-12-11",
   "reason": "fpga, post-silicon, silicon validation, validation",
+  "student": true,
   "title": "Working Student – Post-Silicon Validation (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972545109"
  },
- "563808972548553": {
+ "Infineon:563808972548553": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "München"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-16",
   "reason": "student job, but no topic matched",
+  "student": true,
   "title": "Working Student - Software Testing Engineering (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972548553"
  },
- "563808972561572": {
+ "Infineon:563808972561572": {
   "category": "skipped",
+  "company": "Infineon",
   "first_seen": "2026-12-19",
   "locations": [
    "Munich"
   ],
   "notified": null,
+  "older": false,
   "open": true,
   "posted": "2026-12-15",
   "reason": "student job, but no topic matched",
+  "student": true,
   "title": "Working Student – External Wafer Manufacturing Data Analysis and Visualization (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808972561572"
  }

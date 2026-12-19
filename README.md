@@ -1,14 +1,27 @@
 # Internship radar
 
-Checks Infineon's open jobs in Munich every morning and opens an issue when a new
-internship or working student job matches chip design topics.
+Every morning this checks the open jobs of ten companies around Munich and opens an issue
+when a new internship or working student job matches chip design topics.
 
+Companies: Infineon, Apple, NXP, Intel, Renesas, Rohde & Schwarz, Synopsys, Cadence,
+Texas Instruments, Qualcomm.
+
+- **Dashboard:** double-click `open-dashboard.cmd` on your PC to update it and open it with filters
 - [MATCHES.md](MATCHES.md): jobs already notified, open and closed
 - [SKIPPED.md](SKIPPED.md): open jobs not notified, with the reason
-- [STATUS.md](STATUS.md): last successful check
-- [config.json](config.json): location and keywords (regular expressions)
+- [STATUS.md](STATUS.md): last successful check for each company
+- [config.json](config.json): keywords (regular expressions)
 
-No message means nothing new. A failed check opens a "Radar FAILED" issue, and a
-check-in arrives every Monday. If Monday is silent, look at the Actions tab.
+## Messages
 
-Run it locally with `py radar.py`, and the tests with `py -m unittest`.
+| Message | Meaning |
+|---|---|
+| New internships | New matching jobs |
+| Radar PROBLEM | One or more career sites stopped being readable; the others still work |
+| Radar FAILED | The whole check broke |
+| Weekly check-in | Sent every Monday; if it is missing, look at the Actions tab |
+| Nothing | All sites were checked and there was nothing new |
+
+## Development
+
+`py radar.py` runs a check and `py -m unittest` runs the tests. Each company has a connector in `sources.py`.

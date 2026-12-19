@@ -1,60 +1,25 @@
-"""Internship radar: finds new chip-design student jobs at Infineon Munich.
+"""Internship radar: finds new chip-design student jobs at companies around Munich.
 
 Run:  py radar.py
-Writes MATCHES.md, SKIPPED.md, STATUS.md and data/jobs.json, plus
-new_matches.md, which exists only when there is something new to report,
-and weekly_checkin.md, which the workflow sends on Mondays.
-Any problem ends in a non-zero exit code, so a failure never looks like a quiet day.
+Writes MATCHES.md, SKIPPED.md, STATUS.md, docs/index.html (the dashboard) and data/.
+new_matches.md and alerts.md exist only when there is something to report, and
+weekly_checkin.md is what the workflow sends on Mondays.
+
+One broken career site does not stop the others. Its jobs stay as they were and it is
+reported, so a failure never looks like a quiet day.
 """
-import html
 import json
 import re
 import sys
-import time
-import urllib.parse
-import urllib.request
+import urllib.error
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from sources import SOURCES
+
 ROOT = Path(__file__).resolve().parent
-STATE = ROOT / "data" / "jobs.json"
-SITE = "https://jobs.infineon.com"
+JOBS, CHECKS = ROOT / "data" / "jobs.json", ROOT / "data" / "checks.json"
 EXACT, RELATED, SKIPPED = "exact", "related", "skipped"
-
-
-def get(path, **params):
-    url = f"{SITE}/api/pcsx/{path}?" + urllib.parse.urlencode({"domain": "infineon.com", **params})
-    request = urllib.request.Request(url, headers={"User-Agent": "internship-radar/1.0"})
-    for attempt in range(3):
-        try:
-            with urllib.request.urlopen(request, timeout=30) as response:
-                time.sleep(0.5)  # be polite to the server
-                return json.load(response)["data"]
-        except (OSError, ValueError, KeyError):
-            if attempt == 2:
-                raise
-            time.sleep(5 * (attempt + 1))
-
-
-def fetch_jobs(location):
-    jobs, start = {}, 0
-    while True:
-        data = get("search", query="", location=location, start=start)
-        page = data["positions"]
-        jobs.update({str(job["id"]): job for job in page})
-        start += len(page)
-        if not page or start >= data["count"]:
-            break
-    if not jobs or len(jobs) < data["count"]:
-        raise RuntimeError(f"Incomplete list: got {len(jobs)} of {data['count']} jobs")
-    return jobs
-
-
-def fetch_description(job_id):
-    raw = get("position_details", position_id=job_id, hl="en").get("jobDescription")
-    if not raw:
-        raise RuntimeError(f"Job {job_id} has no description")
-    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", raw)).split())
 
 
 def find(patterns, text):
@@ -71,8 +36,8 @@ def classify(title, description, config):
     """Return (category, reason)."""
     if find(config["school_programmes"], title):
         return SKIPPED, "school programme"
-    if not find(config["student_titles"], title):
-        return SKIPPED, "not an internship or working student job"
+    if not is_student_job(title, config):
+        return SKIPPED, "thesis" if find(config["thesis"], title) else "not a student job"
     text = f"{title} . {description}"
     exact = find(config["exact_topics"], text)
     if exact:
@@ -80,90 +45,174 @@ def classify(title, description, config):
     related = find(config["related_topics"], text) + find(config["related_topics_title_only"], title)
     if related:
         return RELATED, ", ".join(dict.fromkeys(related))
-    return SKIPPED, "student job, but no topic matched"
+    return SKIPPED, "no topic matched"
 
 
-def update(state, listed, config, today, describe=fetch_description):
-    """Merge today's listing into state and return the jobs to notify about."""
-    for job in state.values():
-        job["open"] = False
-    new = []
-    for job_id, raw in listed.items():
-        title = raw["name"].strip()
-        description = describe(job_id) if is_student_job(title, config) else ""
+def check_company(company, source, state, config, today):
+    """Merge one company's current jobs into state and return the jobs to notify about."""
+    checked = {}
+    for raw in source.list():  # collect everything first, so a failure changes nothing
+        title = " ".join(raw["title"].split())
+        student, description = is_student_job(title, config), ""
+        if student:
+            try:
+                description = source.describe(raw)
+            except urllib.error.HTTPError as error:
+                if error.code in (404, 410):
+                    continue  # still listed, but the ad itself is already gone
+                raise
+        # "Cadence" is a topic, but not when Cadence itself mentions its own name.
+        description = re.sub(re.escape(company), " ", description, flags=re.IGNORECASE)
         category, reason = classify(title, description, config)
-        job = state.setdefault(job_id, {"first_seen": today, "notified": None})
-        job.update(
-            title=title, category=category, reason=reason, open=True,
-            url=SITE + raw["positionUrl"], locations=raw["locations"],
-            posted=datetime.fromtimestamp(raw["postedTs"], timezone.utc).date().isoformat(),
-        )
+        checked[f"{company}:{raw['id']}"] = {
+            "company": company, "title": title, "url": raw["url"], "locations": raw["locations"],
+            "posted": raw["posted"], "older": raw.get("older", False),
+            "student": student, "category": category, "reason": reason, "open": True}
+
+    for job in state.values():
+        if job["company"] == company:
+            job["open"] = False
+    new = []
+    for key, fresh in checked.items():
+        job = state.setdefault(key, {"first_seen": today, "notified": None})
+        if job.get("posted") and (fresh["older"] or not fresh["posted"]):
+            fresh.update(posted=job["posted"], older=job["older"])  # keep the better date
+        job.update(fresh)
         # Also catches an older job that matches only now (edited ad or new keyword).
-        if category != SKIPPED and not job["notified"]:
+        if job["category"] != SKIPPED and not job["notified"]:
             job["notified"] = today
             new.append(job)
     return new
 
 
-def lines(jobs):
-    out = []
-    for job in sorted(jobs, key=lambda j: (j["posted"], j["title"]), reverse=True):
-        closed = "" if job["open"] else " **(closed)**"
-        title = job["title"].replace("[", "(").replace("]", ")")
-        out.append(f"- [{title}]({job['url']}){closed} - posted {job['posted']}, "
-                   f"{' / '.join(job['locations'])} - _{job['reason']}_")
-    return out or ["_None._"]
+def check_all(sources, state, checks, config, now):
+    """Check every company. Returns (new jobs, {company: error} for companies that just started failing)."""
+    new, broken = [], {}
+    stamp = f"{now:%Y-%m-%d %H:%M}"
+    for company, source in sources.items():
+        check = checks.setdefault(company, {"last_ok": None, "error": None, "failing_since": None})
+        try:
+            new += check_company(company, source, state, config, stamp[:10])
+            check.update(last_ok=stamp, error=None, failing_since=None)
+        except Exception as error:  # any problem with one site must not hide the others
+            check["error"] = f"{type(error).__name__}: {error}"
+            if not check["failing_since"]:
+                check["failing_since"] = stamp
+                broken[company] = check["error"]
+        print(f"{company}: {check['error'] or 'ok'}")
+    return new, broken
 
 
-def section(heading, jobs):
-    jobs = list(jobs)
-    return ["", f"## {heading} ({len(jobs)})", "", *lines(jobs)]
+def newest_first(jobs):
+    return sorted(jobs, key=lambda j: (j["posted"] or j["first_seen"], j["title"]), reverse=True)
 
 
-def write(name, parts):
-    (ROOT / name).write_text("\n".join(parts) + "\n", encoding="utf-8")
+def posted(job):
+    return f"before {job['posted']}" if job["older"] else job["posted"] or "not given"
 
 
-def write_reports(state, new, now):
-    def by(jobs, category):
-        return [j for j in jobs if j["category"] == category]
+def cell(text):
+    return re.sub(r"([|\[\]<>*_`])", r"\\\1", text)
 
-    (ROOT / "new_matches.md").unlink(missing_ok=True)
+
+def table(jobs, reason_heading):
+    if not jobs:
+        return ["_None._"]
+    return [f"| Job | Company | Posted | {reason_heading} |", "|---|---|---|---|",
+            *(f"| [{cell(j['title'])}]({j['url']}) | {cell(j['company'])} | {posted(j)} | {cell(j['reason'])} |"
+              for j in newest_first(jobs))]
+
+
+def topic_tables(jobs):
+    return ["### Exact topics", "", *table([j for j in jobs if j["category"] == EXACT], "Matched on"), "",
+            "### Related topics", "", *table([j for j in jobs if j["category"] != EXACT], "Matched on")]
+
+
+def folded(summary, content):
+    return ["", "<details>", f"<summary>{summary}</summary>", "", *content, "", "</details>"]
+
+
+def failing(checks):
+    return [f"- **{cell(c)}** has not been readable since {v['failing_since']} UTC. {cell(v['error'])}"
+            for c, v in checks.items() if v["error"]]
+
+
+def write(path, parts):
+    path = ROOT / path
+    path.parent.mkdir(exist_ok=True)
+    path.write_text("\n".join(parts) + "\n", encoding="utf-8", newline="\n")
+
+
+def write_reports(state, checks, new, broken, now):
+    jobs = list(state.values())
+    matched = [j for j in jobs if j["notified"]]
+    missed = [j for j in jobs if not j["notified"] and j["open"]]
+    students = [j for j in missed if j["student"]]
+    others = [j for j in missed if not j["student"]]
+
+    for name in ("new_matches.md", "alerts.md"):
+        (ROOT / name).unlink(missing_ok=True)
     if new:
-        write("new_matches.md", ["# New internships", *section("Exact topics", by(new, EXACT)),
-                                 *section("Related topics", by(new, RELATED))])
-    # Anything ever notified stays here, even after it closes.
-    matched = [j for j in state.values() if j["notified"]]
-    write("MATCHES.md", ["# Jobs I notified you about", *section("Open", [j for j in matched if j["open"]]),
-                         *section("Closed", [j for j in matched if not j["open"]])])
-    skipped = [j for j in state.values() if not j["notified"] and j["open"]]
-    student = [j for j in skipped if j["reason"].startswith("student job")]
-    write("SKIPPED.md", ["# Open jobs I did not notify you about",
-                         *section("Student jobs with no topic match - check these first", student),
-                         *section("Everything else", [j for j in skipped if j not in student])])
-    open_jobs = sum(j["open"] for j in state.values())
-    week_ago = (now - timedelta(days=7)).date().isoformat()
-    week = [j for j in state.values() if j["first_seen"] >= week_ago]
+        write("new_matches.md", topic_tables(new))
+    if broken:
+        write("alerts.md", ["These career sites could not be read, so new jobs there may be missing. The radar "
+                            "keeps trying every day, and the Monday check-in lists sites that are still failing.",
+                            "", *failing({c: checks[c] for c in broken})])
+
+    write("MATCHES.md", ["# Matching jobs", "", "Everything you were notified about.", "", "## Open", "",
+                         *topic_tables([j for j in matched if j["open"]]), "", "## Closed",
+                         *folded("Show closed jobs", table([j for j in matched if not j["open"]], "Matched on"))])
+
+    by_company = []
+    for company in SOURCES:
+        group = [j for j in others if j["company"] == company]
+        if group:
+            by_company += folded(cell(company), table(group, "Why skipped"))
+    write("SKIPPED.md", ["# Skipped jobs", "", "Open jobs you were not notified about.", "",
+                         "## Student jobs without a topic match", "", "Check these for anything that slipped through.",
+                         "", *table(students, "Why skipped"), "", "## Everything else",
+                         "", "Full-time roles, theses and school programmes.", *by_company])
+
+    write("STATUS.md", ["# Status", "", f"Last run: {now:%Y-%m-%d %H:%M} UTC", "",
+                        "| Company | Last successful check (UTC) | State |", "|---|---|---|",
+                        *(f"| {cell(c)} | {v['last_ok'] or 'never'} | "
+                          f"{'FAILING: ' + cell(v['error']) if v['error'] else 'ok'} |" for c, v in checks.items())])
+
+    week = (now - timedelta(days=7)).date().isoformat()
     write("weekly_checkin.md", [
-        "# Weekly check-in", "", f"The radar is running. {open_jobs} open Munich jobs checked today.",
-        *section("Matches found in the last 7 days", [j for j in week if j["notified"]]),
-        *section("Student jobs skipped in the last 7 days",
-                 [j for j in week if not j["notified"] and j["reason"].startswith("student job")])])
-    write("STATUS.md", ["# Status", "", f"- Last successful check: **{now:%Y-%m-%d %H:%M} UTC**",
-                        f"- Open Munich jobs checked: {open_jobs}", f"- New matches in that check: {len(new)}"])
+        "The radar is running.", "", "## Sites with problems", "", *(failing(checks) or ["_None._"]), "",
+        "## Matches from the last 7 days", "", *table([j for j in matched if j["notified"] >= week], "Matched on"), "",
+        "## Student jobs skipped in the last 7 days", "",
+        *table([j for j in students if j["first_seen"] >= week], "Why skipped")])
+
+    data = json.dumps({"updated": now.isoformat(), "companies": list(SOURCES), "jobs": newest_first(jobs),
+                       "failing": {c: v["failing_since"] for c, v in checks.items() if v["error"]}},
+                      ensure_ascii=False).replace("<", "\\u003c")
+    template = (ROOT / "dashboard_template.html").read_text(encoding="utf-8")
+    write("docs/index.html", [template.replace("/*DATA*/null", data)])
+
+
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
+def save(path, data):
+    temp = path.with_suffix(".tmp")
+    temp.write_text(json.dumps(data, indent=1, ensure_ascii=False, sort_keys=True), encoding="utf-8", newline="\n")
+    temp.replace(path)
 
 
 def main():
     config = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
-    state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+    state, checks = load(JOBS), load(CHECKS)
+    checks = {company: checks[company] for company in SOURCES if company in checks}
     now = datetime.now(timezone.utc)
-    new = update(state, fetch_jobs(config["location"]), config, now.date().isoformat())
-    write_reports(state, new, now)
-    STATE.parent.mkdir(exist_ok=True)
-    temp = STATE.with_suffix(".tmp")
-    temp.write_text(json.dumps(state, indent=1, ensure_ascii=False, sort_keys=True), encoding="utf-8")
-    temp.replace(STATE)
-    print(f"OK: {sum(j['open'] for j in state.values())} open jobs checked, {len(new)} new matches")
+    new, broken = check_all(SOURCES, state, checks, config, now)
+    write_reports(state, checks, new, broken, now)
+    JOBS.parent.mkdir(exist_ok=True)
+    save(JOBS, state)
+    save(CHECKS, checks)
+    print(f"{len(new)} new matches, {sum(bool(v['error']) for v in checks.values())} sites failing")
 
 
 if __name__ == "__main__":

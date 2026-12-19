@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Internship radar</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f5f7f6, #121715); --panel: light-dark(#ffffff, #1a211e);
+  --text: light-dark(#17211d, #e6ece9); --muted: light-dark(#5a6862, #98a69f);
+  --line: light-dark(#d8dfdb, #2e3833); --accent: light-dark(#0b6b4f, #5fcca4);
+  --on-accent: light-dark(#ffffff, #0d1512); --warn: light-dark(#8a4b00, #f0b565);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 60rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.6rem; margin: 0; }
+.updated { margin: .25rem 0 1.5rem; color: var(--muted); }
+.problem { margin: 0 0 1.5rem; padding: .75rem 1rem; border: 1px solid var(--warn); border-radius: 8px; color: var(--warn); }
+form { display: grid; grid-template-columns: 5.5rem 1fr; gap: .75rem 1rem; align-items: start;
+  padding: 1rem; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+fieldset { display: contents; }
+legend, .label { float: left; padding: .3rem 0; color: var(--muted); font-size: .9rem; }
+.options { display: flex; flex-wrap: wrap; gap: .4rem; }
+.options label { position: relative; padding: .3rem .75rem; border: 1px solid var(--line); border-radius: 6px; cursor: pointer; font-size: .9rem; }
+.options input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+.options label:hover { border-color: var(--accent); }
+.options label:has(:checked) { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.options label:has(:focus-visible), input[type=search]:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+input[type=search] { width: 100%; padding: .45rem .7rem; font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; }
+.bar { display: flex; justify-content: space-between; align-items: center; min-height: 2rem; margin: 1.25rem 0 .5rem; color: var(--muted); font-size: .9rem; }
+button { font: inherit; color: var(--accent); background: none; border: 0; padding: .2rem; cursor: pointer; text-decoration: underline; }
+ul { list-style: none; margin: 0; padding: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+li { display: grid; grid-template-columns: 1fr auto; gap: 0 1rem; padding: .8rem 1rem; }
+li + li { border-top: 1px solid var(--line); }
+li a { color: var(--text); font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+li a:hover { color: var(--accent); text-decoration: underline; }
+li.closed a { color: var(--muted); }
+.info, .reason { grid-column: 1; color: var(--muted); font-size: .9rem; }
+.tag { grid-column: 2; grid-row: 1; font-size: .85rem; white-space: nowrap; color: var(--muted); }
+.tag.exact { color: var(--accent); font-weight: 600; }
+.empty { padding: 2rem 1rem; text-align: center; color: var(--muted); }
+[hidden] { display: none !important; }
+@media (max-width: 36rem) { form { grid-template-columns: 1fr; gap: .3rem; } .options { margin-bottom: .5rem; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Internship radar</h1>
+  <p class="updated" id="updated"></p>
+  <p class="problem" id="problem" hidden></p>
+  <form id="filters">
+    <label class="label" for="search">Search</label>
+    <input type="search" id="search" name="search" placeholder="Title, company or keyword" autocomplete="off">
+    <fieldset><legend>Show</legend><div class="options" data-name="show"></div></fieldset>
+    <fieldset><legend>Status</legend><div class="options" data-name="status"></div></fieldset>
+    <fieldset id="fit"><legend>Topic fit</legend><div class="options" data-name="fit"></div></fieldset>
+    <fieldset><legend>Company</legend><div class="options" data-name="company"></div></fieldset>
+  </form>
+  <div class="bar"><span id="count" role="status"></span><button type="button" id="reset">Reset filters</button></div>
+  <ul id="jobs"></ul>
+  <p class="empty" id="empty" hidden>No jobs fit these filters.</p>
+</main>
+<script>
+const DATA = /*DATA*/null;
+const CHOICES = {
+  show: { matches: "Matches", skipped: "Skipped student jobs", all: "Everything" },
+  status: { open: "Open", closed: "Closed", any: "Both" },
+  fit: { any: "Any", exact: "Exact", related: "Related" },
+};
+const DEFAULTS = { show: "matches", status: "open", fit: "any" };
+const form = document.getElementById("filters");
+const byId = id => document.getElementById(id);
+
+function element(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text) node.textContent = text;
+  return node;
+}
+
+function addOption(name, type, value, text) {
+  const label = element("label"), input = element("input");
+  Object.assign(input, { type, name, value });
+  label.append(input, text);
+  form.querySelector(`[data-name=${name}]`).append(label);
+}
+for (const [name, options] of Object.entries(CHOICES))
+  for (const [value, text] of Object.entries(options)) addOption(name, "radio", value, text);
+DATA.companies.forEach(company => addOption("company", "checkbox", company, company));
+
+function setFilters(params) {
+  byId("search").value = params.get("search") || "";
+  for (const name in CHOICES) {
+    const value = params.get(name);
+    form.elements[name].value = value in CHOICES[name] ? value : DEFAULTS[name];
+  }
+  const companies = params.getAll("company");
+  form.querySelectorAll("[name=company]").forEach(box => { box.checked = companies.includes(box.value); });
+}
+
+function postedText(job) {
+  if (!job.posted) return `first seen ${job.first_seen}`;
+  return job.older ? `posted before ${job.posted}` : `posted ${job.posted}`;
+}
+
+function row(job) {
+  const item = element("li", job.open ? "" : "closed");
+  const link = element("a", "", job.title);
+  link.href = job.url; link.target = "_blank"; link.rel = "noopener";
+  const tag = job.notified ? (job.category === "exact" ? "Exact" : "Related") : "Skipped";
+  item.append(link, element("span", `tag ${tag.toLowerCase()}`, job.open ? tag : `${tag}, closed`),
+    element("span", "info", `${job.company}, ${job.locations.join(" / ")}, ${postedText(job)}`),
+    element("span", "reason", job.notified ? `Matched on: ${job.reason}` : job.reason));
+  return item;
+}
+
+function update() {
+  const chosen = new FormData(form), companies = chosen.getAll("company");
+  const show = chosen.get("show"), status = chosen.get("status"), fit = chosen.get("fit");
+  const words = chosen.get("search").toLowerCase().split(/\s+/).filter(Boolean);
+  byId("fit").hidden = show !== "matches";
+  const visible = DATA.jobs.filter(job => {
+    const text = [job.title, job.company, job.reason, ...job.locations].join(" ").toLowerCase();
+    return (show === "all" || (show === "matches" ? job.notified : !job.notified && job.student))
+      && (status === "any" || job.open === (status === "open"))
+      && (show !== "matches" || fit === "any" || (fit === "exact") === (job.category === "exact"))
+      && (!companies.length || companies.includes(job.company))
+      && words.every(word => text.includes(word));
+  });
+  byId("jobs").replaceChildren(...visible.map(row));
+  byId("jobs").hidden = !visible.length;
+  byId("empty").hidden = !!visible.length;
+  byId("count").textContent = visible.length === 1 ? "1 job, newest first" : `${visible.length} jobs, newest first`;
+
+  const params = new URLSearchParams();
+  for (const [name, value] of chosen) if (value && value !== DEFAULTS[name]) params.append(name, value);
+  try { history.replaceState(null, "", params.size ? `#${params}` : location.pathname + location.search); } catch {}
+}
+
+const updated = new Date(DATA.updated), failing = Object.keys(DATA.failing);
+byId("updated").textContent = "Last checked " + updated.toLocaleString([], { dateStyle: "long", timeStyle: "short" });
+const problems = [];
+if (Date.now() - updated > 2 * 24 * 3600 * 1000) problems.push("This list is more than two days old. If you opened a copy on your PC, update it; otherwise the daily check has stopped.");
+if (failing.length) problems.push(`Could not read: ${failing.join(", ")}. New jobs there may be missing.`);
+byId("problem").textContent = problems.join(" ");
+byId("problem").hidden = !problems.length;
+
+form.addEventListener("input", update);
+form.addEventListener("submit", event => event.preventDefault());
+byId("reset").addEventListener("click", () => { setFilters(new URLSearchParams()); update(); });
+setFilters(new URLSearchParams(location.hash.slice(1)));
+update();
+</script>
+</body>
+</html>
