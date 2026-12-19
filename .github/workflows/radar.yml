@@ -11,12 +11,15 @@ on:
 permissions:
   contents: write
   issues: write
+  pages: read
 
 concurrency: radar
 
 jobs:
   check:
     runs-on: ubuntu-latest
+    outputs:
+      pages: ${{ steps.pages.outputs.ready }}
     timeout-minutes: 45 # sites that limit requests are retried slowly
     env:
       GH_TOKEN: ${{ github.token }}
@@ -52,6 +55,13 @@ jobs:
           git pull --rebase
           git push
 
+      - name: See whether GitHub Pages is switched on
+        id: pages
+        run: |
+          if [ "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)" = workflow ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Monday check-in
         if: github.event_name == 'schedule'
         run: |
@@ -65,3 +75,34 @@ jobs:
         run: |
           gh issue create --title "Radar FAILED $(date +%F)" --assignee "$OWNER" \
             --body "@$OWNER The check did not finish, so new jobs may be missing today. Details: $RUN_URL"
+
+  publish:
+    needs: check
+    if: needs.check.outputs.pages == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      issues: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main # includes the lists the check has just saved
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+      - uses: actions/deploy-pages@v5
+        id: deploy
+      - name: Report a failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Radar PROBLEM $(date +%F)" --assignee "$OWNER" \
+            --body "@$OWNER The job check worked, but the online dashboard could not be updated. Details: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
