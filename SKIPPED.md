@@ -1,0 +1,71 @@
+# Open jobs I did not notify you about
+
+## Student jobs with no topic match - check these first (10)
+
+- [Working Student - Software Testing Engineering (f/m/div)](https://jobs.infineon.com/careers/job/563808972548553) - posted 2026-12-16, München - _student job, but no topic matched_
+- [Working Student – External Wafer Manufacturing Data Analysis and Visualization (f/m/div)](https://jobs.infineon.com/careers/job/563808972561572) - posted 2026-12-15, Munich - _student job, but no topic matched_
+- [Working Student - Product Marketing (f/m/div)](https://jobs.infineon.com/careers/job/563808972375577) - posted 2026-12-11, Munich - _student job, but no topic matched_
+- [Internship - Digital Transformation & Change Management (f/m/div)](https://jobs.infineon.com/careers/job/563808972536824) - posted 2026-12-10, Munich - _student job, but no topic matched_
+- [Working Student - Procurement Negotiation Excellence & Procurement Academy (f/m/div)](https://jobs.infineon.com/careers/job/563808972479989) - posted 2026-12-09, Munich - _student job, but no topic matched_
+- [Working Student – Program Management Automative Microcontrollers (f/m/div)](https://jobs.infineon.com/careers/job/563808972414574) - posted 2026-12-02, Munich - _student job, but no topic matched_
+- [Working Student - Chip Inventory & Storage Management Support (f/m/div)](https://jobs.infineon.com/careers/job/563808972399161) - posted 2026-11-26, Munich - _student job, but no topic matched_
+- [Working Student - Test Automation (f/m/div)](https://jobs.infineon.com/careers/job/563808972398954) - posted 2026-11-24, Munich, Deutschland - _student job, but no topic matched_
+- [Working Student - Go-To-Market Tools for MOTIX Products (f/m/div)](https://jobs.infineon.com/careers/job/563808972195251) - posted 2026-11-18, Munich - _student job, but no topic matched_
+- [Werkstudent - Labormessungen an neuartigem Synchron-Induktionsmotor (w/m/div)](https://jobs.infineon.com/careers/job/563808972055420) - posted 2026-09-29, Augsburg - _student job, but no topic matched_
+
+## Everything else (54)
+
+- [Senior Manager Product Management (f/m/div)](https://jobs.infineon.com/careers/job/563808972374820) - posted 2026-12-17, Munich - _not an internship or working student job_
+- [Principal Engineer Product Platform Architecture (f/m/div)](https://jobs.infineon.com/careers/job/563808972502149) - posted 2026-12-16, Munich / Langen (Frankfurt am Main) - _not an internship or working student job_
+- [Trainee Portfolio Management Digital & AI Transformation (f/m/div) - International Graduate Program](https://jobs.infineon.com/careers/job/563808972543744) - posted 2026-12-15, Munich - _not an internship or working student job_
+- [Master Thesis - Real Time Signal Processing for Embedded Systems (f/m/div)](https://jobs.infineon.com/careers/job/563808972544917) - posted 2026-12-11, Munich - _not an internship or working student job_
+- [Senior Staff Engineer S&OP Planning system and Optimization (f/m/div)](https://jobs.infineon.com/careers/job/563808972512908) - posted 2026-12-10, Munich - _not an internship or working student job_
+- [Senior Staff Engineer Electrostatic Discharge Solutions (f/m/div)](https://jobs.infineon.com/careers/job/563808972492325) - posted 2026-12-09, Munich - _not an internship or working student job_
+- [Senior Staff Engineer Digital Design (f/m/div)](https://jobs.infineon.com/careers/job/563808972332940) - posted 2026-12-09, Munich - _not an internship or working student job_
+- [Senior Staff Engineer Digital Design (f/m/div)](https://jobs.infineon.com/careers/job/563808972332941) - posted 2026-12-09, Munich - _not an internship or working student job_
+- [Principal Engineer Verification (f/m/div)](https://jobs.infineon.com/careers/job/563808972476445) - posted 2026-12-09, Munich - _not an internship or working student job_
+- [Principal Engineer System Architecture (f/m/div)](https://jobs.infineon.com/careers/job/563808972447238) - posted 2026-12-04, Munich - _not an internship or working student job_
+- [Lead Principal Engineer System Architecture (f/m/div)](https://jobs.infineon.com/careers/job/563808972469151) - posted 2026-12-04, Munich - _not an internship or working student job_
+- [Senior Principal System Software Architect Automotive (f/m/div)](https://jobs.infineon.com/careers/job/563808972427814) - posted 2026-12-01, Munich - _not an internship or working student job_
+- [Senior Techniker für Fehleranalyse (w/m/div)](https://jobs.infineon.com/careers/job/563808972431771) - posted 2026-11-30, Munich - _not an internship or working student job_
+- [Senior Staff Engineer SoC Hardware Architect (f/m/div)](https://jobs.infineon.com/careers/job/563808972374818) - posted 2026-11-30, Munich - _not an internship or working student job_
+- [Lead Principal Engineer SoC Hardware Architect (f/m/div)](https://jobs.infineon.com/careers/job/563808972359408) - posted 2026-11-30, Munich - _not an internship or working student job_
+- [Senior Principal Engineer Software Concepts Power-Aware Automotive Computing (f/m/div)](https://jobs.infineon.com/careers/job/563808970670857) - posted 2026-11-27, Munich (Germany) - _not an internship or working student job_
+- [Senior Manager Labor Relations / Syndikusrechtsanwalt für Arbeitsrecht (w/m/div)](https://jobs.infineon.com/careers/job/563808972425961) - posted 2026-11-27, Munich - _not an internship or working student job_
+- [Senior Engineer Compact Modeling (f/m/div)](https://jobs.infineon.com/careers/job/563808972302338) - posted 2026-11-25, Munich - _not an internship or working student job_
+- [Digital Concept Engineer (f/m/div)](https://jobs.infineon.com/careers/job/563808972424786) - posted 2026-11-25, Munich - _not an internship or working student job_
+- [Analog Concept Engineer (f/m/div)](https://jobs.infineon.com/careers/job/563808972424788) - posted 2026-11-25, Munich - _not an internship or working student job_
+- [Master Thesis - SiC for Data Center Cooling (f/m/div)](https://jobs.infineon.com/careers/job/563808972420840) - posted 2026-11-23, Munich, Germany - _not an internship or working student job_
+- [Director Electrical Failure Analysis (f/m/div)](https://jobs.infineon.com/careers/job/563808972294506) - posted 2026-11-23, Munich - _not an internship or working student job_
+- [Gruppenpraktikum Mädchen in der IT (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972411469) - posted 2026-11-20, Munich - _school programme_
+- [Staff Engineer Functional Verification & Methodology (f/m/div)](https://jobs.infineon.com/careers/job/563808969272722) - posted 2026-11-17, Munich - _not an internship or working student job_
+- [Senior Staff Engineer Verification (m/f/div)](https://jobs.infineon.com/careers/job/563808972342744) - posted 2026-11-13, Munich - _not an internship or working student job_
+- [Gruppenpraktikum Technik (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372789) - posted 2026-11-13, Munich - _school programme_
+- [Gruppenpraktikum Büromanagement (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372788) - posted 2026-11-13, Munich - _school programme_
+- [Gruppenpraktikum Büromanagement (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372622) - posted 2026-11-13, Munich - _school programme_
+- [Gruppenpraktikum BWL (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372623) - posted 2026-11-13, Munich - _school programme_
+- [Senior Staff Engineer Automation & Digitalization for IP Development (f/m/div)](https://jobs.infineon.com/careers/job/563808969520244) - posted 2026-11-12, Munich (Germany) - _not an internship or working student job_
+- [Senior Manager Product Marketing (f/m/div)](https://jobs.infineon.com/careers/job/563808971420079) - posted 2026-11-12, Munich (Germany) - _not an internship or working student job_
+- [Patentanwalt/ Patentanwältin (f/m/div)](https://jobs.infineon.com/careers/job/563808972335299) - posted 2026-11-09, Munich, Germany - _not an internship or working student job_
+- [Principal Engineer Verification (f/m/div)](https://jobs.infineon.com/careers/job/563808972332937) - posted 2026-11-06, Munich - _not an internship or working student job_
+- [Lead Principal Test Engineering (f/m/div)](https://jobs.infineon.com/careers/job/563808972202326) - posted 2026-11-03, Munich - _not an internship or working student job_
+- [Senior Staff Specialist Business Development (f/m/div)](https://jobs.infineon.com/careers/job/563808971810103) - posted 2026-10-19, Munich - _not an internship or working student job_
+- [Senior Staff Engineer Digital Verification (f/m/div)](https://jobs.infineon.com/careers/job/563808971995113) - posted 2026-09-17, Munich / Villach - _not an internship or working student job_
+- [Principal Engineer Digital Design Verification (f/m/div)](https://jobs.infineon.com/careers/job/563808971995112) - posted 2026-09-17, Munich / Villach - _not an internship or working student job_
+- [Project Director Design Flow (f/m/div)](https://jobs.infineon.com/careers/job/563808971967204) - posted 2026-09-16, Munich - _not an internship or working student job_
+- [Cyber Security & Functional Safety Manager (f/m/div)](https://jobs.infineon.com/careers/job/563808971852647) - posted 2026-08-26, Munich / Bucharest - _not an internship or working student job_
+- [Principal Engineer Design](https://jobs.infineon.com/careers/job/563808971849146) - posted 2026-08-13, Munich / Bangalore BTP - _not an internship or working student job_
+- [Senior Director International Tax (f/m/div)](https://jobs.infineon.com/careers/job/563808968000849) - posted 2026-08-10, Munich (Germany) - _not an internship or working student job_
+- [Principal SoC Architect (f/m/div)](https://jobs.infineon.com/careers/job/563808971595297) - posted 2026-07-17, Munich - _not an internship or working student job_
+- [Duales Studium 2027: Wirtschaftsinformatik (DHBW) (w/m/div)](https://jobs.infineon.com/careers/job/563808971597526) - posted 2026-07-15, Munich - _school programme_
+- [Duales Studium 2027: Informatik oder Technische Informatik (w/m/div) (Hochschule Augsburg)](https://jobs.infineon.com/careers/job/563808971417830) - posted 2026-07-15, Augsburg - _school programme_
+- [Duales Studium 2027: Informatik / Studienrichtung: Künstliche Intelligenz (w/m/div) (DHBW)](https://jobs.infineon.com/careers/job/563808971600903) - posted 2026-07-15, Munich - _school programme_
+- [Duales Studium 2027: Informatik / Studienrichtung: Informationstechnik (w/m/div) (DHBW)](https://jobs.infineon.com/careers/job/563808971601682) - posted 2026-07-15, Munich - _school programme_
+- [Duales Studium 2027: Embedded Systems (DHBW) (m/w/d)](https://jobs.infineon.com/careers/job/563808971417710) - posted 2026-07-15, Munich - _school programme_
+- [Duales Studium 2027: Elektro- und Informationstechnik (w/m/div) (Hochschule München)](https://jobs.infineon.com/careers/job/563808971600809) - posted 2026-07-15, Munich - _school programme_
+- [Duales Studium 2027: Elektro- und Informationstechnik (DHBW) (m/w/d)](https://jobs.infineon.com/careers/job/563808971417821) - posted 2026-07-15, Munich - _school programme_
+- [Duales Studium 2027:  Informatik oder Elektro- und Informationstechnik (w/m/div) (Technische Hochschule Rosenheim)](https://jobs.infineon.com/careers/job/563808971600731) - posted 2026-07-15, Munich - _school programme_
+- [Ausbildung 2027: Kaufleute für Büromanagement inkl. Berufsspezialist*in für fremdsprachige Kommunikation in Englisch (w/m/div)](https://jobs.infineon.com/careers/job/563808971417703) - posted 2026-07-15, Munich - _school programme_
+- [Senior Staff Engineer Analog Verification Methodology (f/m/div)](https://jobs.infineon.com/careers/job/563808970723894) - posted 2026-06-01, Munich (Germany) / Dresden (Germany) - _not an internship or working student job_
+- [Staff Engineer AMS Implementation (f/m/div)](https://jobs.infineon.com/careers/job/563808970806235) - posted 2026-05-26, Munich (Germany) - _not an internship or working student job_
+- [Spezialist Gebäudeautomation & Dienstleistungsmanagement (w/m/div)](https://jobs.infineon.com/careers/job/563808968904570) - posted 2026-01-09, Munich - _not an internship or working student job_
