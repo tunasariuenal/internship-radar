@@ -52,7 +52,7 @@ class Check(unittest.TestCase):
         self.state, self.checks = {}, {}
 
     def run_check(self, **companies):
-        return radar.check_all(companies, self.state, self.checks, CONFIG, NOW)
+        return radar.check_all(companies, self.state, self.checks, CONFIG, NOW, pause=0)
 
     def test_notifies_once_and_keeps_closed_jobs(self):
         self.assertEqual(len(self.run_check(A=Fake(["Internship RTL"]))[0]), 1)
@@ -77,6 +77,19 @@ class Check(unittest.TestCase):
     def test_own_company_name_is_not_a_topic(self):
         self.assertEqual(self.run_check(Cadence=Fake(["HR Intern"], "Join Cadence"))[0], [])
         self.assertEqual(len(self.run_check(Apple=Fake(["Layout Intern"], "Use Cadence tools"))[0]), 1)
+
+    def test_busy_site_gets_a_second_try(self):
+        source = Fake(["Internship RTL"])
+        jobs, calls = source.list(), []
+
+        def busy_once():
+            calls.append(1)
+            if len(calls) == 1:
+                raise OSError("429")
+            return jobs
+        source.list = busy_once
+        new, broken = self.run_check(A=source)
+        self.assertEqual((len(new), broken), (1, {}))
 
     def test_ad_that_is_already_gone_is_ignored(self):
         gone = urllib.error.HTTPError("https://x", 410, "Gone", {}, None)

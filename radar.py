@@ -11,6 +11,7 @@ reported, so a failure never looks like a quiet day.
 import json
 import re
 import sys
+import time
 import urllib.error
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -85,21 +86,31 @@ def check_company(company, source, state, config, today):
     return new
 
 
-def check_all(sources, state, checks, config, now):
+def check_all(sources, state, checks, config, now, pause=300):
     """Check every company. Returns (new jobs, {company: error} for companies that just started failing)."""
-    new, broken = [], {}
+    new, errors = [], {}
     stamp = f"{now:%Y-%m-%d %H:%M}"
-    for company, source in sources.items():
+    for attempt in (1, 2):
+        if attempt == 2 and errors:
+            time.sleep(pause)  # a busy site usually answers a few minutes later
+        for company in list(sources) if attempt == 1 else list(errors):
+            try:
+                new += check_company(company, sources[company], state, config, stamp[:10])
+                errors.pop(company, None)
+            except Exception as error:  # any problem with one site must not hide the others
+                errors[company] = f"{type(error).__name__}: {error}"
+            print(f"{company}: {errors.get(company, 'ok')}", flush=True)
+
+    broken = {}
+    for company in sources:
         check = checks.setdefault(company, {"last_ok": None, "error": None, "failing_since": None})
-        try:
-            new += check_company(company, source, state, config, stamp[:10])
+        if company not in errors:
             check.update(last_ok=stamp, error=None, failing_since=None)
-        except Exception as error:  # any problem with one site must not hide the others
-            check["error"] = f"{type(error).__name__}: {error}"
-            if not check["failing_since"]:
-                check["failing_since"] = stamp
-                broken[company] = check["error"]
-        print(f"{company}: {check['error'] or 'ok'}")
+            continue
+        check["error"] = errors[company]
+        if not check["failing_since"]:
+            check["failing_since"] = stamp
+            broken[company] = errors[company]
     return new, broken
 
 
