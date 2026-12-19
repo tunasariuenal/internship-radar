@@ -24,6 +24,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       OWNER: ${{ github.repository_owner }}
+      DASHBOARD: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name || 'internship-radar' }}/
       RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
     steps:
       - uses: actions/checkout@v7
@@ -34,14 +35,14 @@ jobs:
       - name: Notify about new matches
         run: |
           if [ -f new_matches.md ]; then
-            printf '\n@%s\n' "$OWNER" >> new_matches.md
+            printf '\n[Open the dashboard](%s)\n\n@%s\n' "$DASHBOARD" "$OWNER" >> new_matches.md
             gh issue create --title "New internships $(date +%F)" --assignee "$OWNER" --body-file new_matches.md
           fi
 
       - name: Notify about sites that stopped working
         run: |
           if [ -f alerts.md ]; then
-            printf '\n@%s\n' "$OWNER" >> alerts.md
+            printf '\n[Open the dashboard](%s)\n\n@%s\n' "$DASHBOARD" "$OWNER" >> alerts.md
             gh issue create --title "Radar PROBLEM $(date +%F)" --assignee "$OWNER" --body-file alerts.md
           fi
 
@@ -66,7 +67,7 @@ jobs:
         if: github.event_name == 'schedule'
         run: |
           if [ "$(date +%u)" = 1 ]; then
-            printf '\n@%s\n' "$OWNER" >> weekly_checkin.md
+            printf '\n[Open the dashboard](%s)\n\n@%s\n' "$DASHBOARD" "$OWNER" >> weekly_checkin.md
             gh issue create --title "Weekly check-in $(date +%F)" --assignee "$OWNER" --body-file weekly_checkin.md
           fi
 

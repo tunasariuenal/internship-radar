@@ -6,7 +6,7 @@ when a new internship or working student job matches chip design topics.
 Companies: Infineon, Apple, NXP, Intel, Renesas, Rohde & Schwarz, Synopsys, Cadence,
 Texas Instruments, Qualcomm.
 
-- **Dashboard:** double-click `open-dashboard.cmd` on your PC to update it and open it with filters
+- **[Dashboard](https://tunasariuenal.github.io/internship-radar/)** with filters, updated every morning
 - [MATCHES.md](MATCHES.md): jobs already notified, open and closed
 - [SKIPPED.md](SKIPPED.md): open jobs not notified, with the reason
 - [STATUS.md](STATUS.md): last successful check for each company
