@@ -1,0 +1,60 @@
+name: Internship radar
+
+on:
+  schedule:
+    - cron: "47 6 * * *" # UTC: 07:47 in Munich in winter, 08:47 in summer
+  workflow_dispatch:
+  push: # check again right away when the keywords or the code change
+    branches: [main]
+    paths: [config.json, radar.py, .github/workflows/radar.yml]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: radar
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OWNER: ${{ github.repository_owner }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check Infineon
+        run: python3 radar.py
+
+      - name: Notify about new matches
+        run: |
+          if [ -f new_matches.md ]; then
+            printf '\n@%s\n' "$OWNER" >> new_matches.md
+            gh issue create --title "New internships $(date +%F)" --assignee "$OWNER" --body-file new_matches.md
+          fi
+
+      # After notifying: if an issue could not be created, the next run tries again.
+      - name: Save the lists
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data MATCHES.md SKIPPED.md STATUS.md
+          git commit -m "Update job lists"
+          git pull --rebase
+          git push
+
+      - name: Monday check-in
+        if: github.event_name == 'schedule'
+        run: |
+          if [ "$(date +%u)" = 1 ]; then
+            printf '\n@%s\n' "$OWNER" >> weekly_checkin.md
+            gh issue create --title "Weekly check-in $(date +%F)" --assignee "$OWNER" --body-file weekly_checkin.md
+          fi
+
+      - name: Report a failure
+        if: failure()
+        run: |
+          gh issue create --title "Radar FAILED $(date +%F)" --assignee "$OWNER" \
+            --body "@$OWNER The check did not finish, so new jobs may be missing today. Details: $RUN_URL"
