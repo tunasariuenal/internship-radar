@@ -8,6 +8,8 @@ Check these for anything that slipped through.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
+| [Working Student - Project Management & Software Ecosystem (f/m/div)](https://jobs.infineon.com/careers/job/563808972279627) | Infineon | 2026-12-21 | no topic matched |
+| [Internship - Cellular Protocol](https://jobs.apple.com/en-us/details/200687446-1731/internship-cellular-protocol) | Apple | 2026-12-21 | no topic matched |
 | [Research Scientist Intern - Graphics, ML (m/f/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481) | Intel | 2026-12-18 | no topic matched |
 | [Working Student - Software Testing Engineering (f/m/div)](https://jobs.infineon.com/careers/job/563808972548553) | Infineon | 2026-12-16 | no topic matched |
 | [Werkstudent analoge Hardware Entwicklung/Funkkommunikation (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-analoge-hardware-entwicklung-funkkommunikation-m-w-d_251563-1736011.html) | Rohde & Schwarz | 2026-12-16 | no topic matched |
@@ -29,7 +31,6 @@ Check these for anything that slipped through.
 | [Werkstudent Grafikdesign (w/m/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-grafikdesign-w-m-d_251563-1732930.html) | Rohde & Schwarz | 2026-12-10 | no topic matched |
 | [Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE](https://jobs.apple.com/en-us/details/200689711-1731/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte) | Apple | 2026-12-10 | no topic matched |
 | [Internship - Digital Transformation & Change Management (f/m/div)](https://jobs.infineon.com/careers/job/563808972536824) | Infineon | 2026-12-10 | no topic matched |
-| [FY27 Working Student - Automotive Marketing Communications - 6 months, Munich, Germany](https://careers.qualcomm.com/careers/job/446722620300) | Qualcomm | 2026-12-10 | no topic matched |
 | [Working Student - Procurement Negotiation Excellence & Procurement Academy (f/m/div)](https://jobs.infineon.com/careers/job/563808972479989) | Infineon | 2026-12-09 | no topic matched |
 | [Working Student Project Management ATC (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/working-student-project-management-atc-m-f-d_251563-1731465.html) | Rohde & Schwarz | 2026-12-08 | no topic matched |
 | [Werkstudent Mechanische Entwicklung (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-mechanische-entwicklung-m-w-d_251563-1731778.html) | Rohde & Schwarz | 2026-12-08 | no topic matched |
@@ -48,7 +49,6 @@ Check these for anything that slipped through.
 | [Internship - 3D Scene Reconstruction](https://jobs.apple.com/en-us/details/200696618-1731/internship-3d-scene-reconstruction) | Apple | 2026-11-26 | no topic matched |
 | [Intern near field antenna measurement algorithms (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/intern-near-field-antenna-measurement-algorithms-m-f-d_251563-1724554.html) | Rohde & Schwarz | 2026-11-25 | no topic matched |
 | [Working Student - Test Automation (f/m/div)](https://jobs.infineon.com/careers/job/563808972398954) | Infineon | 2026-11-24 | no topic matched |
-| [FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany](https://careers.qualcomm.com/careers/job/446722334540) | Qualcomm | 2026-11-24 | no topic matched |
 | [Intern EMC Software Development (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/intern-emc-software-development-m-f-d_251563-1723712.html) | Rohde & Schwarz | 2026-11-23 | no topic matched |
 | [Working Student - Go-To-Market Tools for MOTIX Products (f/m/div)](https://jobs.infineon.com/careers/job/563808972195251) | Infineon | 2026-11-18 | no topic matched |
 | [FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany](https://careers.qualcomm.com/careers/job/446722003217) | Qualcomm | 2026-11-12 | no topic matched |
@@ -57,7 +57,6 @@ Check these for anything that slipped through.
 | [Working Student Technical Sales ATC (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/working-student-technical-sales-atc-m-f-d_251563-1706112.html) | Rohde & Schwarz | 2026-10-22 | no topic matched |
 | [Manufacturing Engineering Intern m/f/d](https://careers.ti.com/en/sites/CX/job/25015770) | Texas Instruments | 2026-10-22 | no topic matched |
 | [Research Scientist Intern – Human-Centric Generative AI](https://jobs.apple.com/en-us/details/200690377-1731/research-scientist-intern-human-centric-generative-ai) | Apple | 2026-10-20 | no topic matched |
-| [Digital Process Solutions Intern m/f/d](https://careers.ti.com/en/sites/CX/job/25011950) | Texas Instruments | 2026-10-20 | no topic matched |
 | [Werkstudent - Labormessungen an neuartigem Synchron-Induktionsmotor (w/m/div)](https://jobs.infineon.com/careers/job/563808972055420) | Infineon | 2026-09-29 | no topic matched |
 | [Praktikant/in (m/f/d) im Bereich Supply Chain, Operations, Einkauf oder Pricing – 2027](https://careers.ti.com/en/sites/CX/job/25018177) | Texas Instruments | 2026-09-23 | no topic matched |
 | [Praktikant/in (m/f/d) im Bereich Finance, Controlling, Tax oder Accounting – 2027](https://careers.ti.com/en/sites/CX/job/25018179) | Texas Instruments | 2026-09-23 | no topic matched |
@@ -77,6 +76,8 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
+| [Senior Staff Specialist Finance Controlling (f/m/div)](https://jobs.infineon.com/careers/job/563808972549157) | Infineon | 2026-12-21 | not a student job |
+| [Senior Staff Engineer Field Application Engineering (f/m/div)](https://jobs.infineon.com/careers/job/563808971882901) | Infineon | 2026-12-21 | not a student job |
 | [Senior Manager Product Management (f/m/div)](https://jobs.infineon.com/careers/job/563808972374820) | Infineon | 2026-12-17 | not a student job |
 | [Principal Engineer Product Platform Architecture (f/m/div)](https://jobs.infineon.com/careers/job/563808972502149) | Infineon | 2026-12-16 | not a student job |
 | [Trainee Portfolio Management Digital & AI Transformation (f/m/div) - International Graduate Program](https://jobs.infineon.com/careers/job/563808972543744) | Infineon | 2026-12-15 | not a student job |
@@ -107,7 +108,6 @@ Full-time roles, theses and school programmes.
 | [Gruppenpraktikum Büromanagement (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372622) | Infineon | 2026-11-13 | school programme |
 | [Gruppenpraktikum BWL (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372623) | Infineon | 2026-11-13 | school programme |
 | [Senior Staff Engineer Automation & Digitalization for IP Development (f/m/div)](https://jobs.infineon.com/careers/job/563808969520244) | Infineon | 2026-11-12 | not a student job |
-| [Senior Manager Product Marketing (f/m/div)](https://jobs.infineon.com/careers/job/563808971420079) | Infineon | 2026-11-12 | not a student job |
 | [Patentanwalt/ Patentanwältin (f/m/div)](https://jobs.infineon.com/careers/job/563808972335299) | Infineon | 2026-11-09 | not a student job |
 | [Principal Engineer Verification (f/m/div)](https://jobs.infineon.com/careers/job/563808972332937) | Infineon | 2026-11-06 | not a student job |
 | [Lead Principal Test Engineering (f/m/div)](https://jobs.infineon.com/careers/job/563808972202326) | Infineon | 2026-11-03 | not a student job |
@@ -139,10 +139,10 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
-| [DE-Technical Specialist (m/f/d)](https://jobs.apple.com/en-us/details/114438207/de-technical-specialist-m-f-d) | Apple | 2026-12-21 | not a student job |
-| [DE-Operations Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438037/de-operations-expert-m-f-d) | Apple | 2026-12-21 | not a student job |
-| [DE-Business Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d) | Apple | 2026-12-21 | not a student job |
-| [DE - Specialist](https://jobs.apple.com/en-us/details/114438043/de-specialist) | Apple | 2026-12-21 | not a student job |
+| [DE-Technical Specialist (m/f/d)](https://jobs.apple.com/en-us/details/114438207/de-technical-specialist-m-f-d) | Apple | 2026-12-22 | not a student job |
+| [DE-Operations Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438037/de-operations-expert-m-f-d) | Apple | 2026-12-22 | not a student job |
+| [DE-Business Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d) | Apple | 2026-12-22 | not a student job |
+| [DE - Specialist](https://jobs.apple.com/en-us/details/114438043/de-specialist) | Apple | 2026-12-22 | not a student job |
 | [Cellular RF Transmitter Systems Engineer (m/f/d)](https://jobs.apple.com/en-us/details/200701580-1731/cellular-rf-transmitter-systems-engineer-m-f-d) | Apple | 2026-12-18 | not a student job |
 | [SoC Physical Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200694487-1731/soc-physical-design-engineer-m-f-d) | Apple | 2026-12-15 | not a student job |
 | [Experienced Power/EMIR Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200655452-1731/experienced-power-emir-design-engineer-m-f-d) | Apple | 2026-12-14 | not a student job |
@@ -208,24 +208,27 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
-| [Administrative Assistant (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Administrative-Assistant--f-m-d-_R-10068488) | NXP | 2026-12-18 | not a student job |
-| [Principal Functional Safety Architect (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-Functional-Safety-Architect--f-m-d-_R-10068141) | NXP | 2026-12-17 | not a student job |
-| [Applying for candidate database TrustMotion part of NXP](https://nxp.myworkdayjobs.com/careers/job/Novi-Sad/Applying-for-candidate-database-TTTech-Auto-part-of-NXP_R-10060967) | NXP | 2026-12-11 | not a student job |
-| [Senior Product Marketing Manager (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Product-Markleting-Manager--f-m-d-_R-10068414) | NXP | 2026-12-10 | not a student job |
-| [Robotics System Architect – Specialization: Compute Platform, Navigation & Embodied AI (m/f/d)](https://nxp.myworkdayjobs.com/careers/job/Gratkorn/Robotics-System-Architect---Specialization--Compute-Platform--Navigation---Embodied-AI--m-f-d-_R-10068030) | NXP | 2026-12-10 | not a student job |
-| [Product Marketing Manager Europe](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Product-Marketing-Manager-Europe_R-10067908) | NXP | 2026-12-09 | not a student job |
-| [Segment Director – Emerging Applications & Software Marketing (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Segment-Lead---Emerging-Applications-and-Software-Marketing--f-m-d-_R-10067843) | NXP | 2026-12-08 | not a student job |
-| [Distribution Business Manager (f/m/d) (South-East Germany)](https://nxp.myworkdayjobs.com/careers/job/Munich/Distribution-Business-Manager--f-m-d---South-East-Germany-_R-10068070) | NXP | 2026-12-03 | not a student job |
-| [AI Compute Designer – AI/ML (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Hamburg/AI-Compute-Designer---AI-ML--f-m-d-_R-10066871) | NXP | 2026-12-03 | not a student job |
-| [Principal Engineer – AI-Enabled Embedded Software / GenAI Orchestration (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-Engineer---AI-Enabled-Embedded-Software--Multi-GenAI-Orchestration-_R-10064751-1) | NXP | 2026-12-02 | not a student job |
-| [Technical Safety Assessor / Architect (HW SoC) (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Technical-Safety-Assessor---Architect----HW-SoC---f-m-d-_R-10067904) | NXP | 2026-12-01 | not a student job |
-| [Safety Assessor / Team Lead (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Safety-Assessor---Team-Lead--f-m-d-_R-10067903) | NXP | 2026-12-01 | not a student job |
-| [Principal System Architect, Automotive Electrification Systems (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-System-Architect--Automotive-Electrification-Systems--f-m-d-_R-10066079-1) | NXP | 2026-11-30 | not a student job |
-| [Field Application Engineer (FAE) - Automotive Microprocessors (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Field-Application-Engineer--FAE----Automotive-Microprocessors--f-m-d-_R-10068013) | NXP | 2026-11-30 | not a student job |
-| [Systems Architect Industrial Safety (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Systems-Architect-Industrial-Safety--f-m-d-_R-10067356-1) | NXP | 2026-11-27 | not a student job |
-| [Systems Architect Digital Networking Solutions (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Systems-Architect-Digital-Networking-Solutions--f-m-d-_R-10066769) | NXP | 2026-11-27 | not a student job |
-| [Key Account Manager Automotive (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Key-Account-Manager-Automotive--f-m-d-_R-10067997) | NXP | 2026-11-26 | not a student job |
-| [Director, Functional Safety Software](https://nxp.myworkdayjobs.com/careers/job/Bucharest/Director--Functional-Safety-Software_R-10067826-1) | NXP | 2026-11-24 | not a student job |
+| [Senior Software Product Manager – Embedded Platforms & Firmware (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Software-Product-Manager---Embedded---Real-Time-Systems--Automotive-_R-10064753) | NXP | 2026-12-22 | not a student job |
+| [Senior Digital IP Verification Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Digital-IP-Verification-Engineer--f-m-d-_R-10067955) | NXP | 2026-12-22 | not a student job |
+| [Executive Recruitment Specialist (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Executive-Recruitment-Specialist--f-m-d-_R-10068398) | NXP | 2026-12-22 | not a student job |
+| [Administrative Assistant (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Administrative-Assistant--f-m-d-_R-10068488) | NXP | 2026-12-19 | not a student job |
+| [Principal Functional Safety Architect (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-Functional-Safety-Architect--f-m-d-_R-10068141) | NXP | 2026-12-18 | not a student job |
+| [Applying for candidate database TrustMotion part of NXP](https://nxp.myworkdayjobs.com/careers/job/Novi-Sad/Applying-for-candidate-database-TTTech-Auto-part-of-NXP_R-10060967) | NXP | 2026-12-12 | not a student job |
+| [Senior Product Marketing Manager (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Product-Markleting-Manager--f-m-d-_R-10068414) | NXP | 2026-12-11 | not a student job |
+| [Robotics System Architect – Specialization: Compute Platform, Navigation & Embodied AI (m/f/d)](https://nxp.myworkdayjobs.com/careers/job/Gratkorn/Robotics-System-Architect---Specialization--Compute-Platform--Navigation---Embodied-AI--m-f-d-_R-10068030) | NXP | 2026-12-11 | not a student job |
+| [Product Marketing Manager Europe](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Product-Marketing-Manager-Europe_R-10067908) | NXP | 2026-12-10 | not a student job |
+| [Segment Director – Emerging Applications & Software Marketing (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Segment-Lead---Emerging-Applications-and-Software-Marketing--f-m-d-_R-10067843) | NXP | 2026-12-09 | not a student job |
+| [Distribution Business Manager (f/m/d) (South-East Germany)](https://nxp.myworkdayjobs.com/careers/job/Munich/Distribution-Business-Manager--f-m-d---South-East-Germany-_R-10068070) | NXP | 2026-12-04 | not a student job |
+| [AI Compute Designer – AI/ML (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Hamburg/AI-Compute-Designer---AI-ML--f-m-d-_R-10066871) | NXP | 2026-12-04 | not a student job |
+| [Principal Engineer – AI-Enabled Embedded Software / GenAI Orchestration (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-Engineer---AI-Enabled-Embedded-Software--Multi-GenAI-Orchestration-_R-10064751-1) | NXP | 2026-12-03 | not a student job |
+| [Technical Safety Assessor / Architect (HW SoC) (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Technical-Safety-Assessor---Architect----HW-SoC---f-m-d-_R-10067904) | NXP | 2026-12-02 | not a student job |
+| [Safety Assessor / Team Lead (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Safety-Assessor---Team-Lead--f-m-d-_R-10067903) | NXP | 2026-12-02 | not a student job |
+| [Principal System Architect, Automotive Electrification Systems (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-System-Architect--Automotive-Electrification-Systems--f-m-d-_R-10066079-1) | NXP | 2026-12-01 | not a student job |
+| [Field Application Engineer (FAE) - Automotive Microprocessors (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Field-Application-Engineer--FAE----Automotive-Microprocessors--f-m-d-_R-10068013) | NXP | 2026-12-01 | not a student job |
+| [Systems Architect Industrial Safety (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Systems-Architect-Industrial-Safety--f-m-d-_R-10067356-1) | NXP | 2026-11-28 | not a student job |
+| [Systems Architect Digital Networking Solutions (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Systems-Architect-Digital-Networking-Solutions--f-m-d-_R-10066769) | NXP | 2026-11-28 | not a student job |
+| [Key Account Manager Automotive (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Key-Account-Manager-Automotive--f-m-d-_R-10067997) | NXP | 2026-11-27 | not a student job |
+| [Director, Functional Safety Software](https://nxp.myworkdayjobs.com/careers/job/Bucharest/Director--Functional-Safety-Software_R-10067826-1) | NXP | 2026-11-25 | not a student job |
 | [Software Product Manager - Emerging Applications & Software (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Software-Product-Manager---Emerging-Applications---Software--f-m-d-_R-10067870) | NXP | 2026-11-21 | not a student job |
 | [Safety product development F/M](https://nxp.myworkdayjobs.com/careers/job/Noida/Safety-product-development-F-M_R-10067682) | NXP | before 2026-11-19 | not a student job |
 | [Product Marketing Manager Battery Management Systems - (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Product-Marketing-Manager-Battery-Management-Systems----f-m-d-_R-10066320) | NXP | before 2026-11-19 | not a student job |
@@ -381,6 +384,5 @@ Full-time roles, theses and school programmes.
 | [Senior Director, EMEA PC Consumer Channel Sales – Qualcomm - UK or Germany (Remote)](https://careers.qualcomm.com/careers/job/446720783123) | Qualcomm | 2026-09-01 | not a student job |
 | [Director, EMEA PC OEM Sales - Qualcomm - UK or Germany (Remote)](https://careers.qualcomm.com/careers/job/446720782920) | Qualcomm | 2026-08-27 | not a student job |
 | [Automotive- Embedded Software Applications Engineer (m/f/d) – Platform/BSP - Ingolstadt](https://careers.qualcomm.com/careers/job/446720348945) | Qualcomm | 2026-08-10 | not a student job |
-| [Senior Staff Engineer - Technical Standards – Wired Data Center - Qualcomm - remote, Germany](https://careers.qualcomm.com/careers/job/446719814300) | Qualcomm | 2026-07-20 | not a student job |
 
 </details>
