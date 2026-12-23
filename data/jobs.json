@@ -9,7 +9,7 @@
   "notified": null,
   "older": false,
   "open": true,
-  "posted": "2026-12-22",
+  "posted": "2026-12-23",
   "reason": "not a student job",
   "student": false,
   "title": "DE-Business Expert (m/f/d)",
@@ -25,7 +25,7 @@
   "notified": null,
   "older": false,
   "open": true,
-  "posted": "2026-12-22",
+  "posted": "2026-12-23",
   "reason": "not a student job",
   "student": false,
   "title": "DE-Operations Expert (m/f/d)",
@@ -41,7 +41,7 @@
   "notified": null,
   "older": false,
   "open": true,
-  "posted": "2026-12-22",
+  "posted": "2026-12-23",
   "reason": "not a student job",
   "student": false,
   "title": "DE - Specialist",
@@ -57,7 +57,7 @@
   "notified": null,
   "older": false,
   "open": true,
-  "posted": "2026-12-22",
+  "posted": "2026-12-23",
   "reason": "not a student job",
   "student": false,
   "title": "DE-Technical Specialist (m/f/d)",
@@ -1241,7 +1241,7 @@
   "notified": null,
   "older": false,
   "open": true,
-  "posted": "2026-11-24",
+  "posted": "2026-11-25",
   "reason": "not a student job",
   "student": false,
   "title": "Staff Network Engineer",
@@ -1257,7 +1257,7 @@
   "notified": null,
   "older": false,
   "open": true,
-  "posted": "2026-11-30",
+  "posted": "2026-12-01",
   "reason": "not a student job",
   "student": false,
   "title": "Principal Design Engineer",
@@ -1289,7 +1289,7 @@
   "notified": null,
   "older": false,
   "open": true,
-  "posted": "2026-12-08",
+  "posted": "2026-12-09",
   "reason": "not a student job",
   "student": false,
   "title": "Lead Application Engineer",
@@ -1305,7 +1305,7 @@
   "notified": null,
   "older": false,
   "open": true,
-  "posted": "2026-11-26",
+  "posted": "2026-11-27",
   "reason": "not a student job",
   "student": false,
   "title": "Product Marketing Director (Business Development Cloud)",
@@ -1368,7 +1368,7 @@
   ],
   "notified": null,
   "older": false,
-  "open": true,
+  "open": false,
   "posted": "2026-11-12",
   "reason": "not a student job",
   "student": false,
@@ -1666,6 +1666,22 @@
   "student": false,
   "title": "Senior Staff Engineer Field Application Engineering (f/m/div)",
   "url": "https://jobs.infineon.com/careers/job/563808971882901"
+ },
+ "Infineon:563808971886209": {
+  "category": "skipped",
+  "company": "Infineon",
+  "first_seen": "2026-12-23",
+  "locations": [
+   "Munich"
+  ],
+  "notified": null,
+  "older": false,
+  "open": true,
+  "posted": "2026-12-22",
+  "reason": "not a student job",
+  "student": false,
+  "title": "Staff Specialist Forward Deployed Engineering AI / ML (f/m/div)",
+  "url": "https://jobs.infineon.com/careers/job/563808971886209"
  },
  "Infineon:563808971967204": {
   "category": "skipped",
@@ -2014,7 +2030,7 @@
   ],
   "notified": null,
   "older": false,
-  "open": true,
+  "open": false,
   "posted": "2026-12-11",
   "reason": "no topic matched",
   "student": true,
@@ -2238,7 +2254,7 @@
   ],
   "notified": null,
   "older": false,
-  "open": true,
+  "open": false,
   "posted": "2026-12-09",
   "reason": "no topic matched",
   "student": true,
@@ -2928,11 +2944,11 @@
   "notified": null,
   "older": false,
   "open": true,
-  "posted": "2026-12-11",
+  "posted": "2026-12-23",
   "reason": "not a student job",
   "student": false,
   "title": "Robotics System Architect – Specialization: Compute Platform, Navigation & Embodied AI (m/f/d)",
-  "url": "https://nxp.myworkdayjobs.com/careers/job/Gratkorn/Robotics-System-Architect---Specialization--Compute-Platform--Navigation---Embodied-AI--m-f-d-_R-10068030"
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Munich/Robotics-System-Architect---Specialization--Compute-Platform--Navigation---Embodied-AI--m-f-d-_R-10068030"
  },
  "NXP:R-10068070": {
   "category": "skipped",
@@ -2982,6 +2998,54 @@
   "title": "Werkstudent:in (w/m/d) Professional Assistant Community (PAC) Germany",
   "url": "https://nxp.myworkdayjobs.com/careers/job/Munich/Werkstudent-in--w-m-d--Professional-Assistant-Community--PAC--Germany_R-10068228"
  },
+ "NXP:R-10068244": {
+  "category": "skipped",
+  "company": "NXP",
+  "first_seen": "2026-12-23",
+  "locations": [
+   "Munich"
+  ],
+  "notified": null,
+  "older": false,
+  "open": true,
+  "posted": "2026-12-23",
+  "reason": "not a student job",
+  "student": false,
+  "title": "AI/ML Compiler Engineer (f/m/d)",
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Munich/AI-ML-Compiler-Engineer--f-m-d-_R-10068244"
+ },
+ "NXP:R-10068248": {
+  "category": "skipped",
+  "company": "NXP",
+  "first_seen": "2026-12-23",
+  "locations": [
+   "Munich"
+  ],
+  "notified": null,
+  "older": false,
+  "open": true,
+  "posted": "2026-12-23",
+  "reason": "not a student job",
+  "student": false,
+  "title": "Senior AI/ML Compiler Engineer (f/m/d)",
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-AI-ML-Compiler-Engineer--f-m-d-_R-10068248"
+ },
+ "NXP:R-10068368": {
+  "category": "skipped",
+  "company": "NXP",
+  "first_seen": "2026-12-23",
+  "locations": [
+   "Munich"
+  ],
+  "notified": null,
+  "older": false,
+  "open": true,
+  "posted": "2026-12-23",
+  "reason": "not a student job",
+  "student": false,
+  "title": "Senior Principal AI/ML Compiler Engineer (f/m/d)",
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Principal-AI-ML-Compiler-Engineer--f-m-d-_R-10068368"
+ },
  "NXP:R-10068398": {
   "category": "skipped",
   "company": "NXP",
@@ -3014,6 +3078,38 @@
   "title": "Senior Product Marketing Manager (f/m/d)",
   "url": "https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Product-Markleting-Manager--f-m-d-_R-10068414"
  },
+ "NXP:R-10068468": {
+  "category": "skipped",
+  "company": "NXP",
+  "first_seen": "2026-12-23",
+  "locations": [
+   "2 Locations"
+  ],
+  "notified": null,
+  "older": false,
+  "open": true,
+  "posted": "2026-12-23",
+  "reason": "not a student job",
+  "student": false,
+  "title": "AI/ML Optimization Engineer (Edge AI) (Graduate) (f/m/d)",
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Munich/AI-ML-Optimization-Engineer--Edge-AI---Graduate---f-m-d-_R-10068468"
+ },
+ "NXP:R-10068469": {
+  "category": "skipped",
+  "company": "NXP",
+  "first_seen": "2026-12-23",
+  "locations": [
+   "2 Locations"
+  ],
+  "notified": null,
+  "older": false,
+  "open": true,
+  "posted": "2026-12-23",
+  "reason": "not a student job",
+  "student": false,
+  "title": "Senior ML Software Engineer (Edge AI Optimization) (f/m/d)",
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-ML-Software-Engineer--Edge-AI-Optimization---f-m-d-_R-10068469"
+ },
  "NXP:R-10068488": {
   "category": "skipped",
   "company": "NXP",
@@ -3029,6 +3125,22 @@
   "student": false,
   "title": "Administrative Assistant (f/m/d)",
   "url": "https://nxp.myworkdayjobs.com/careers/job/Munich/Administrative-Assistant--f-m-d-_R-10068488"
+ },
+ "NXP:R-10068651": {
+  "category": "skipped",
+  "company": "NXP",
+  "first_seen": "2026-12-23",
+  "locations": [
+   "Munich"
+  ],
+  "notified": null,
+  "older": false,
+  "open": true,
+  "posted": "2026-12-23",
+  "reason": "not a student job",
+  "student": false,
+  "title": "Principal Digital IP Design Engineer (f/m/d)",
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-Digital-IP-Design-Engineer--f-m-d-_R-10068651"
  },
  "Qualcomm:446707518930": {
   "category": "skipped",

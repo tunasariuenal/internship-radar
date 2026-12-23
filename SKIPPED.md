@@ -19,7 +19,6 @@ Check these for anything that slipped through.
 | [Werkstudent Personalbetreuung (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-personalbetreuung-m-w-d_251563-1735232.html) | Rohde & Schwarz | 2026-12-15 | no topic matched |
 | [Werkstudent Operations Digitalization (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-operations-digitalization-m-w-d_251563-1734913.html) | Rohde & Schwarz | 2026-12-15 | no topic matched |
 | [Intern Implementation and Support of R&S Project Management Tools (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/intern-implementation-and-support-of-rs-project-management-tools-m-f-d_251563-1735350.html) | Rohde & Schwarz | 2026-12-15 | no topic matched |
-| [Working Student - Product Marketing (f/m/div)](https://jobs.infineon.com/careers/job/563808972375577) | Infineon | 2026-12-11 | no topic matched |
 | [Werkstudent Projektmanagement (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-projektmanagement-m-w-d_251563-1733581.html) | Rohde & Schwarz | 2026-12-11 | no topic matched |
 | [Werkstudent Projektmanagement & Transformation (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-projektmanagement-transformation-m-w-d_251563-1733312.html) | Rohde & Schwarz | 2026-12-11 | no topic matched |
 | [Werkstudent Projektmanagement & PMO Support (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-projektmanagement-pmo-support-m-w-d_251563-1733580.html) | Rohde & Schwarz | 2026-12-11 | no topic matched |
@@ -31,7 +30,6 @@ Check these for anything that slipped through.
 | [Werkstudent Grafikdesign (w/m/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-grafikdesign-w-m-d_251563-1732930.html) | Rohde & Schwarz | 2026-12-10 | no topic matched |
 | [Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE](https://jobs.apple.com/en-us/details/200689711-1731/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte) | Apple | 2026-12-10 | no topic matched |
 | [Internship - Digital Transformation & Change Management (f/m/div)](https://jobs.infineon.com/careers/job/563808972536824) | Infineon | 2026-12-10 | no topic matched |
-| [Working Student - Procurement Negotiation Excellence & Procurement Academy (f/m/div)](https://jobs.infineon.com/careers/job/563808972479989) | Infineon | 2026-12-09 | no topic matched |
 | [Working Student Project Management ATC (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/working-student-project-management-atc-m-f-d_251563-1731465.html) | Rohde & Schwarz | 2026-12-08 | no topic matched |
 | [Werkstudent Mechanische Entwicklung (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-mechanische-entwicklung-m-w-d_251563-1731778.html) | Rohde & Schwarz | 2026-12-08 | no topic matched |
 | [Werkstudent Corporate Supply Chain (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-corporate-supply-chain-m-w-d_251563-1731781.html) | Rohde & Schwarz | 2026-12-08 | no topic matched |
@@ -76,6 +74,7 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
+| [Staff Specialist Forward Deployed Engineering AI / ML (f/m/div)](https://jobs.infineon.com/careers/job/563808971886209) | Infineon | 2026-12-22 | not a student job |
 | [Senior Staff Specialist Finance Controlling (f/m/div)](https://jobs.infineon.com/careers/job/563808972549157) | Infineon | 2026-12-21 | not a student job |
 | [Senior Staff Engineer Field Application Engineering (f/m/div)](https://jobs.infineon.com/careers/job/563808971882901) | Infineon | 2026-12-21 | not a student job |
 | [Senior Manager Product Management (f/m/div)](https://jobs.infineon.com/careers/job/563808972374820) | Infineon | 2026-12-17 | not a student job |
@@ -107,7 +106,6 @@ Full-time roles, theses and school programmes.
 | [Gruppenpraktikum Büromanagement (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372788) | Infineon | 2026-11-13 | school programme |
 | [Gruppenpraktikum Büromanagement (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372622) | Infineon | 2026-11-13 | school programme |
 | [Gruppenpraktikum BWL (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372623) | Infineon | 2026-11-13 | school programme |
-| [Senior Staff Engineer Automation & Digitalization for IP Development (f/m/div)](https://jobs.infineon.com/careers/job/563808969520244) | Infineon | 2026-11-12 | not a student job |
 | [Patentanwalt/ Patentanwältin (f/m/div)](https://jobs.infineon.com/careers/job/563808972335299) | Infineon | 2026-11-09 | not a student job |
 | [Principal Engineer Verification (f/m/div)](https://jobs.infineon.com/careers/job/563808972332937) | Infineon | 2026-11-06 | not a student job |
 | [Lead Principal Test Engineering (f/m/div)](https://jobs.infineon.com/careers/job/563808972202326) | Infineon | 2026-11-03 | not a student job |
@@ -139,10 +137,10 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
-| [DE-Technical Specialist (m/f/d)](https://jobs.apple.com/en-us/details/114438207/de-technical-specialist-m-f-d) | Apple | 2026-12-22 | not a student job |
-| [DE-Operations Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438037/de-operations-expert-m-f-d) | Apple | 2026-12-22 | not a student job |
-| [DE-Business Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d) | Apple | 2026-12-22 | not a student job |
-| [DE - Specialist](https://jobs.apple.com/en-us/details/114438043/de-specialist) | Apple | 2026-12-22 | not a student job |
+| [DE-Technical Specialist (m/f/d)](https://jobs.apple.com/en-us/details/114438207/de-technical-specialist-m-f-d) | Apple | 2026-12-23 | not a student job |
+| [DE-Operations Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438037/de-operations-expert-m-f-d) | Apple | 2026-12-23 | not a student job |
+| [DE-Business Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d) | Apple | 2026-12-23 | not a student job |
+| [DE - Specialist](https://jobs.apple.com/en-us/details/114438043/de-specialist) | Apple | 2026-12-23 | not a student job |
 | [Cellular RF Transmitter Systems Engineer (m/f/d)](https://jobs.apple.com/en-us/details/200701580-1731/cellular-rf-transmitter-systems-engineer-m-f-d) | Apple | 2026-12-18 | not a student job |
 | [SoC Physical Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200694487-1731/soc-physical-design-engineer-m-f-d) | Apple | 2026-12-15 | not a student job |
 | [Experienced Power/EMIR Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200655452-1731/experienced-power-emir-design-engineer-m-f-d) | Apple | 2026-12-14 | not a student job |
@@ -208,6 +206,13 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
+| [Senior Principal AI/ML Compiler Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Principal-AI-ML-Compiler-Engineer--f-m-d-_R-10068368) | NXP | 2026-12-23 | not a student job |
+| [Senior ML Software Engineer (Edge AI Optimization) (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-ML-Software-Engineer--Edge-AI-Optimization---f-m-d-_R-10068469) | NXP | 2026-12-23 | not a student job |
+| [Senior AI/ML Compiler Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-AI-ML-Compiler-Engineer--f-m-d-_R-10068248) | NXP | 2026-12-23 | not a student job |
+| [Robotics System Architect – Specialization: Compute Platform, Navigation & Embodied AI (m/f/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Robotics-System-Architect---Specialization--Compute-Platform--Navigation---Embodied-AI--m-f-d-_R-10068030) | NXP | 2026-12-23 | not a student job |
+| [Principal Digital IP Design Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-Digital-IP-Design-Engineer--f-m-d-_R-10068651) | NXP | 2026-12-23 | not a student job |
+| [AI/ML Optimization Engineer (Edge AI) (Graduate) (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/AI-ML-Optimization-Engineer--Edge-AI---Graduate---f-m-d-_R-10068468) | NXP | 2026-12-23 | not a student job |
+| [AI/ML Compiler Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/AI-ML-Compiler-Engineer--f-m-d-_R-10068244) | NXP | 2026-12-23 | not a student job |
 | [Senior Software Product Manager – Embedded Platforms & Firmware (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Software-Product-Manager---Embedded---Real-Time-Systems--Automotive-_R-10064753) | NXP | 2026-12-22 | not a student job |
 | [Senior Digital IP Verification Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Digital-IP-Verification-Engineer--f-m-d-_R-10067955) | NXP | 2026-12-22 | not a student job |
 | [Executive Recruitment Specialist (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Executive-Recruitment-Specialist--f-m-d-_R-10068398) | NXP | 2026-12-22 | not a student job |
@@ -215,7 +220,6 @@ Full-time roles, theses and school programmes.
 | [Principal Functional Safety Architect (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-Functional-Safety-Architect--f-m-d-_R-10068141) | NXP | 2026-12-18 | not a student job |
 | [Applying for candidate database TrustMotion part of NXP](https://nxp.myworkdayjobs.com/careers/job/Novi-Sad/Applying-for-candidate-database-TTTech-Auto-part-of-NXP_R-10060967) | NXP | 2026-12-12 | not a student job |
 | [Senior Product Marketing Manager (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Product-Markleting-Manager--f-m-d-_R-10068414) | NXP | 2026-12-11 | not a student job |
-| [Robotics System Architect – Specialization: Compute Platform, Navigation & Embodied AI (m/f/d)](https://nxp.myworkdayjobs.com/careers/job/Gratkorn/Robotics-System-Architect---Specialization--Compute-Platform--Navigation---Embodied-AI--m-f-d-_R-10068030) | NXP | 2026-12-11 | not a student job |
 | [Product Marketing Manager Europe](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Product-Marketing-Manager-Europe_R-10067908) | NXP | 2026-12-10 | not a student job |
 | [Segment Director – Emerging Applications & Software Marketing (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Segment-Lead---Emerging-Applications-and-Software-Marketing--f-m-d-_R-10067843) | NXP | 2026-12-09 | not a student job |
 | [Distribution Business Manager (f/m/d) (South-East Germany)](https://nxp.myworkdayjobs.com/careers/job/Munich/Distribution-Business-Manager--f-m-d---South-East-Germany-_R-10068070) | NXP | 2026-12-04 | not a student job |
@@ -343,10 +347,10 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
-| [Lead Application Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/Lead-Application-Engineer_R57238) | Cadence | 2026-12-08 | not a student job |
-| [Principal Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/Principal-Design-Engineer_R54971) | Cadence | 2026-11-30 | not a student job |
-| [Product Marketing Director (Business Development Cloud)](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BRACKNELL-03/Product-Marketing-Director--Business-Development-Cloud-_R57257-2) | Cadence | 2026-11-26 | not a student job |
-| [Staff Network Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/IT--Staff-Systems-Engineer_R47056) | Cadence | 2026-11-24 | not a student job |
+| [Lead Application Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/Lead-Application-Engineer_R57238) | Cadence | 2026-12-09 | not a student job |
+| [Principal Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/Principal-Design-Engineer_R54971) | Cadence | 2026-12-01 | not a student job |
+| [Product Marketing Director (Business Development Cloud)](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BRACKNELL-03/Product-Marketing-Director--Business-Development-Cloud-_R57257-2) | Cadence | 2026-11-27 | not a student job |
+| [Staff Network Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/IT--Staff-Systems-Engineer_R47056) | Cadence | 2026-11-25 | not a student job |
 | [RF/MW Field Applications Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/RF-MW-Principal-Field-Applications-Engineer_R56640) | Cadence | 2026-11-21 | not a student job |
 
 </details>
