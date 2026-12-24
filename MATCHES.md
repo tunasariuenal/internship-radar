@@ -14,7 +14,6 @@ Everything you were notified about.
 
 | Job | Company | Posted | Matched on |
 |---|---|---|---|
-| [Working Student – Post-Silicon Validation (f/m/div)](https://jobs.infineon.com/careers/job/563808972545109) | Infineon | 2026-12-11 | fpga, post-silicon, silicon validation, validation |
 | [Werkstudent RF Hardware (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-rf-hardware-m-w-d_251563-1733582.html) | Rohde & Schwarz | 2026-12-11 | schaltungsentwurf |
 | [Analog/Custom Design Automation Intern (m/f/d)](https://jobs.apple.com/en-us/details/200697238-1731/analog-custom-design-automation-intern-m-f-d) | Apple | 2026-12-01 | circuit design, cadence |
 | [RF/Analog IC design (Internship or Working Student)](https://jobs.apple.com/en-us/details/200696896-1731/rf-analog-ic-design-internship-or-working-student) | Apple | 2026-11-27 | ic design |
@@ -32,6 +31,8 @@ Everything you were notified about.
 <details>
 <summary>Show closed jobs</summary>
 
-_None._
+| Job | Company | Posted | Matched on |
+|---|---|---|---|
+| [Working Student – Post-Silicon Validation (f/m/div)](https://jobs.infineon.com/careers/job/563808972545109) | Infineon | 2026-12-11 | fpga, post-silicon, silicon validation, validation |
 
 </details>
