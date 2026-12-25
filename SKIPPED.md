@@ -134,10 +134,10 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
-| [DE-Technical Specialist (m/f/d)](https://jobs.apple.com/en-us/details/114438207/de-technical-specialist-m-f-d) | Apple | 2026-12-24 | not a student job |
-| [DE-Operations Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438037/de-operations-expert-m-f-d) | Apple | 2026-12-24 | not a student job |
-| [DE-Business Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d) | Apple | 2026-12-24 | not a student job |
-| [DE - Specialist](https://jobs.apple.com/en-us/details/114438043/de-specialist) | Apple | 2026-12-24 | not a student job |
+| [DE-Technical Specialist (m/f/d)](https://jobs.apple.com/en-us/details/114438207/de-technical-specialist-m-f-d) | Apple | 2026-12-25 | not a student job |
+| [DE-Operations Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438037/de-operations-expert-m-f-d) | Apple | 2026-12-25 | not a student job |
+| [DE-Business Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d) | Apple | 2026-12-25 | not a student job |
+| [DE - Specialist](https://jobs.apple.com/en-us/details/114438043/de-specialist) | Apple | 2026-12-25 | not a student job |
 | [Cellular RF Transmitter Systems Engineer (m/f/d)](https://jobs.apple.com/en-us/details/200701580-1731/cellular-rf-transmitter-systems-engineer-m-f-d) | Apple | 2026-12-18 | not a student job |
 | [SoC Physical Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200694487-1731/soc-physical-design-engineer-m-f-d) | Apple | 2026-12-15 | not a student job |
 | [Experienced Power/EMIR Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200655452-1731/experienced-power-emir-design-engineer-m-f-d) | Apple | 2026-12-14 | not a student job |
@@ -343,10 +343,10 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
-| [Lead Application Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/Lead-Application-Engineer_R57238) | Cadence | 2026-12-08 | not a student job |
-| [Principal Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/Principal-Design-Engineer_R54971) | Cadence | 2026-11-30 | not a student job |
-| [Product Marketing Director (Business Development Cloud)](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BRACKNELL-03/Product-Marketing-Director--Business-Development-Cloud-_R57257-2) | Cadence | 2026-11-26 | not a student job |
-| [Staff Network Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/IT--Staff-Systems-Engineer_R47056) | Cadence | 2026-11-24 | not a student job |
+| [Lead Application Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/Lead-Application-Engineer_R57238) | Cadence | 2026-12-09 | not a student job |
+| [Principal Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/Principal-Design-Engineer_R54971) | Cadence | 2026-12-01 | not a student job |
+| [Product Marketing Director (Business Development Cloud)](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BRACKNELL-03/Product-Marketing-Director--Business-Development-Cloud-_R57257-2) | Cadence | 2026-11-27 | not a student job |
+| [Staff Network Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/IT--Staff-Systems-Engineer_R47056) | Cadence | 2026-11-25 | not a student job |
 | [RF/MW Field Applications Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/RF-MW-Principal-Field-Applications-Engineer_R56640) | Cadence | 2026-11-21 | not a student job |
 
 </details>
