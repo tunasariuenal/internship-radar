@@ -8,6 +8,11 @@ Check these for anything that slipped through.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
+| [Werkstudent im Bereich Open Source Intelligence (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-im-bereich-open-source-intelligence-m-w-d_251563-1739137.html) | Rohde & Schwarz | 2026-12-23 | no topic matched |
+| [Werkstudent Bid Management / Business Development (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-bid-management-business-development-m-w-d_251563-1739138.html) | Rohde & Schwarz | 2026-12-23 | no topic matched |
+| [Praktikant/Werkstudent Founder's Associate (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/praktikant-werkstudent-founder-s-associate-m-w-d_251563-1739139.html) | Rohde & Schwarz | 2026-12-23 | no topic matched |
+| [Werkstudent Produktmanagement Taktische Kommunikation (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-produktmanagement-taktische-kommunikation-m-w-d_251563-1738308.html) | Rohde & Schwarz | 2026-12-22 | no topic matched |
+| [Werkstudent Controlling (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-controlling-m-w-d_251563-1738112.html) | Rohde & Schwarz | 2026-12-22 | no topic matched |
 | [Working Student - Project Management & Software Ecosystem (f/m/div)](https://jobs.infineon.com/careers/job/563808972279627) | Infineon | 2026-12-21 | no topic matched |
 | [Internship - Cellular Protocol](https://jobs.apple.com/en-us/details/200687446-1731/internship-cellular-protocol) | Apple | 2026-12-21 | no topic matched |
 | [Research Scientist Intern - Graphics, ML (m/f/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481) | Intel | 2026-12-18 | no topic matched |
@@ -21,21 +26,16 @@ Check these for anything that slipped through.
 | [Werkstudent Projektmanagement (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-projektmanagement-m-w-d_251563-1733581.html) | Rohde & Schwarz | 2026-12-11 | no topic matched |
 | [Werkstudent Projektmanagement & Transformation (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-projektmanagement-transformation-m-w-d_251563-1733312.html) | Rohde & Schwarz | 2026-12-11 | no topic matched |
 | [Werkstudent Projektmanagement & PMO Support (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-projektmanagement-pmo-support-m-w-d_251563-1733580.html) | Rohde & Schwarz | 2026-12-11 | no topic matched |
-| [Werkstudent Exportkontrolle (KYC & Sanctions) (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-exportkontrolle-kyc-sanctions-m-w-d_251563-1733569.html) | Rohde & Schwarz | 2026-12-11 | no topic matched |
-| [Werkstudent US Export Control (EAR & ITAR) (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-us-export-control-ear-itar-m-w-d_251563-1732998.html) | Rohde & Schwarz | 2026-12-10 | no topic matched |
 | [Werkstudent Strategy and Business Development (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-strategy-and-business-development-m-w-d_251563-1732940.html) | Rohde & Schwarz | 2026-12-10 | no topic matched |
 | [Werkstudent Operations Controlling (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-operations-controlling-m-w-d_251563-1733000.html) | Rohde & Schwarz | 2026-12-10 | no topic matched |
 | [Werkstudent IT Secure Network Technologie (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-it-secure-network-technologie-m-w-d_251563-1732931.html) | Rohde & Schwarz | 2026-12-10 | no topic matched |
 | [Werkstudent Grafikdesign (w/m/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-grafikdesign-w-m-d_251563-1732930.html) | Rohde & Schwarz | 2026-12-10 | no topic matched |
 | [Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE](https://jobs.apple.com/en-us/details/200689711-1731/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte) | Apple | 2026-12-10 | no topic matched |
 | [Internship - Digital Transformation & Change Management (f/m/div)](https://jobs.infineon.com/careers/job/563808972536824) | Infineon | 2026-12-10 | no topic matched |
-| [Working Student Project Management ATC (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/working-student-project-management-atc-m-f-d_251563-1731465.html) | Rohde & Schwarz | 2026-12-08 | no topic matched |
-| [Werkstudent Mechanische Entwicklung (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-mechanische-entwicklung-m-w-d_251563-1731778.html) | Rohde & Schwarz | 2026-12-08 | no topic matched |
 | [Werkstudent Corporate Supply Chain (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-corporate-supply-chain-m-w-d_251563-1731781.html) | Rohde & Schwarz | 2026-12-08 | no topic matched |
 | [Praktikant HR Digitalisierung & Administrativer Support (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/praktikant-hr-digitalisierung-administrativer-support-m-w-d_251563-1731780.html) | Rohde & Schwarz | 2026-12-08 | no topic matched |
 | [Internship - Modem Functional Test - Wireless Technologies & Ecosystems](https://jobs.apple.com/en-us/details/200688136-1731/internship-modem-functional-test-wireless-technologies-ecosystems) | Apple | 2026-12-07 | no topic matched |
 | [Werkstudent für die Unterstützung im technischen Projektmanagement (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-fuer-die-unterstuetzung-im-technischen-projektmanagement-m-w-d_251563-1730177.html) | Rohde & Schwarz | 2026-12-04 | no topic matched |
-| [Werkstudent Software Development (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-software-development-m-w-d_251563-1728707.html) | Rohde & Schwarz | 2026-12-04 | no topic matched |
 | [Werkstudent Product Management Airborne Communications (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-product-management-airborne-communications-m-w-d_251563-1730176.html) | Rohde & Schwarz | 2026-12-04 | no topic matched |
 | [Werkstudent im Bereich DC Power Supplies und Meter (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-im-bereich-dc-power-supplies-und-meter-m-w-d_251563-1727488.html) | Rohde & Schwarz | 2026-12-03 | no topic matched |
 | [Werkstudent Marketing & Events (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-marketing-events-m-w-d_251563-1726528.html) | Rohde & Schwarz | 2026-12-02 | no topic matched |
@@ -134,10 +134,10 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
-| [DE-Technical Specialist (m/f/d)](https://jobs.apple.com/en-us/details/114438207/de-technical-specialist-m-f-d) | Apple | 2026-12-25 | not a student job |
-| [DE-Operations Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438037/de-operations-expert-m-f-d) | Apple | 2026-12-25 | not a student job |
-| [DE-Business Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d) | Apple | 2026-12-25 | not a student job |
-| [DE - Specialist](https://jobs.apple.com/en-us/details/114438043/de-specialist) | Apple | 2026-12-25 | not a student job |
+| [DE-Technical Specialist (m/f/d)](https://jobs.apple.com/en-us/details/114438207/de-technical-specialist-m-f-d) | Apple | 2026-12-26 | not a student job |
+| [DE-Operations Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438037/de-operations-expert-m-f-d) | Apple | 2026-12-26 | not a student job |
+| [DE-Business Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d) | Apple | 2026-12-26 | not a student job |
+| [DE - Specialist](https://jobs.apple.com/en-us/details/114438043/de-specialist) | Apple | 2026-12-26 | not a student job |
 | [Cellular RF Transmitter Systems Engineer (m/f/d)](https://jobs.apple.com/en-us/details/200701580-1731/cellular-rf-transmitter-systems-engineer-m-f-d) | Apple | 2026-12-18 | not a student job |
 | [SoC Physical Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200694487-1731/soc-physical-design-engineer-m-f-d) | Apple | 2026-12-15 | not a student job |
 | [Experienced Power/EMIR Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200655452-1731/experienced-power-emir-design-engineer-m-f-d) | Apple | 2026-12-14 | not a student job |
@@ -273,6 +273,11 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
+| [Vice President Maritime Systems (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/vice-president-maritime-systems-m-w-d_251563-1738560.html) | Rohde & Schwarz | not given | not a student job |
+| [Vice President Land Systems (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/vice-president-land-systems-m-w-d_251563-1738561.html) | Rohde & Schwarz | not given | not a student job |
+| [Head of Material & Supplier Quality - Production Material (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/head-of-material-supplier-quality-production-material-m-w-d_251563-1707521.html) | Rohde & Schwarz | not given | not a student job |
+| [HR Business Partner (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/hr-business-partner-m-w-d_251563-1738944.html) | Rohde & Schwarz | not given | not a student job |
+| [Governance Manager (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/governance-manager-m-w-d_251563-1722816.html) | Rohde & Schwarz | not given | not a student job |
 | [Werkstudent Informatik in der beruflichen Ausbildung (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-informatik-in-der-beruflichen-ausbildung-m-w-d_251563-1712832.html) | Rohde & Schwarz | not given | school programme |
 | [Vertriebsingenieur Messtechnik im Bereich Aerospace & Defence (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/vertriebsingenieur-messtechnik-im-bereich-aerospace-defence-m-w-d_251563-1689474.html) | Rohde & Schwarz | not given | not a student job |
 | [Vertriebsingenieur Automotive (m/d/w)](https://www.rohde-schwarz.com/us/career/jobs/vertriebsingenieur-automotive-m-d-w_251563-1680384.html) | Rohde & Schwarz | not given | not a student job |
@@ -281,47 +286,29 @@ Full-time roles, theses and school programmes.
 | [System Engineer für die Einrüstung taktischer Kommunikation in Fahrzeuge (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/system-engineer-fuer-die-einruestung-taktischer-kommunikation-in-fahrzeuge-m-w-d_251563-1717762.html) | Rohde & Schwarz | not given | not a student job |
 | [System Engineer Tactical-Operations Funksysteme (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/system-engineer-tactical-operations-funksysteme-m-w-d_251563-1718401.html) | Rohde & Schwarz | not given | not a student job |
 | [Specialist Supplier Management Export Control & Sanctions (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/specialist-supplier-management-export-control-sanctions-m-w-d_251563-1718856.html) | Rohde & Schwarz | not given | not a student job |
-| [Software-Entwicklungsingenieur & Projektmanager EMV-Messtechnik (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/software-entwicklungsingenieur-projektmanager-emv-messtechnik-m-w-d_251563-1684995.html) | Rohde & Schwarz | not given | not a student job |
 | [Senior Systemarchitekt Führungsfunk / Technical Design Authority (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/senior-systemarchitekt-fuehrungsfunk-technical-design-authority-m-w-d_251563-1700868.html) | Rohde & Schwarz | not given | not a student job |
-| [Senior SAP SCM Consultant (mit Schwerpunkt SAP CS/SD und PM) (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/senior-sap-scm-consultant-mit-schwerpunkt-sap-cs-sd-und-pm-m-w-d_251563-1725446.html) | Rohde & Schwarz | not given | not a student job |
 | [Senior Projektleiter Signal und Spectrum Analyzer (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/senior-projektleiter-signal-und-spectrum-analyzer-m-w-d_251563-1625666.html) | Rohde & Schwarz | not given | not a student job |
 | [Senior Project Manager Tools & Framework (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/senior-project-manager-tools-framework-m-w-d_251563-1722821.html) | Rohde & Schwarz | not given | not a student job |
 | [Senior Manager US Export Control Governance (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/senior-manager-us-export-control-governance-m-w-d_251563-1682560.html) | Rohde & Schwarz | not given | not a student job |
-| [Senior Inhouse Consultant & Solution Architect SAP SD (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/senior-inhouse-consultant-solution-architect-sap-sd-m-f-d_251563-1642816.html) | Rohde & Schwarz | not given | not a student job |
-| [Senior Director Design Authority (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/senior-director-design-authority-m-w-d_251563-1636959.html) | Rohde & Schwarz | not given | not a student job |
-| [Senior Director AI Integration (m/f/x)](https://www.rohde-schwarz.com/us/career/jobs/senior-director-ai-integration-m-f-x_251563-1631502.html) | Rohde & Schwarz | not given | not a student job |
 | [Senior Director - Product Vertical Vector Network Analyzer (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/senior-director-product-vertical-vector-network-analyzer-m-f-d_251563-1681216.html) | Rohde & Schwarz | not given | not a student job |
 | [Senior Development Engineer ASIC Characterization (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/senior-development-engineer-asic-characterization-m-f-d_251563-1624778.html) | Rohde & Schwarz | not given | not a student job |
 | [Senior Corporate M&A Manager (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/senior-corporate-ma-manager-m-w-d_251563-1731783.html) | Rohde & Schwarz | not given | not a student job |
-| [Senior Algorithm Expert Test & Measurement (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/senior-algorithm-expert-test-measurement-m-f-d_251563-1703872.html) | Rohde & Schwarz | not given | not a student job |
 | [Schülerpraktikum 2027 in München](https://www.rohde-schwarz.com/us/career/jobs/schuelerpraktikum-2027-in-muenchen_251563-1627779.html) | Rohde & Schwarz | not given | school programme |
-| [Rohde & Schwarz Graduate Program (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/rohde-schwarz-graduate-program-m-f-d_251563-1735361.html) | Rohde & Schwarz | not given | not a student job |
 | [Rechtsreferendar für die Anwalts-/Wahlstation (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/rechtsreferendar-fuer-die-anwalts-wahlstation-m-w-d_251563-1630221.html) | Rohde & Schwarz | not given | not a student job |
 | [Product Manager Technical Sales RF Threat Simulation (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/product-manager-technical-sales-rf-threat-simulation-m-f-d_251563-1721984.html) | Rohde & Schwarz | not given | not a student job |
 | [Product Manager Software für SIGINT/EW Systeme (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/product-manager-software-fuer-sigint-ew-systeme-m-w-d_251563-1734464.html) | Rohde & Schwarz | not given | not a student job |
 | [Product Manager SIGINT/EW Systems (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/product-manager-sigint-ew-systems-m-w-d_251563-1734465.html) | Rohde & Schwarz | not given | not a student job |
-| [Lean Manager (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/lean-manager-m-w-d_251563-1643265.html) | Rohde & Schwarz | not given | not a student job |
-| [IT System Architect PLM (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/it-system-architect-plm-m-w-d_251563-1727490.html) | Rohde & Schwarz | not given | not a student job |
 | [Haustechniker Anlagenmechaniker HLKS (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/haustechniker-anlagenmechaniker-hlks-m-w-d_251563-1726144.html) | Rohde & Schwarz | not given | not a student job |
 | [Haustechniker Anlagenmechaniker Elektrotechnik (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/haustechniker-anlagenmechaniker-elektrotechnik-m-w-d_251563-1651457.html) | Rohde & Schwarz | not given | not a student job |
 | [Hausmeister / Schreiner (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/hausmeister-schreiner-m-w-d_251563-1698626.html) | Rohde & Schwarz | not given | not a student job |
-| [Executive Assistant / Assistenz im Bereich Qualitätsmanagement (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/executive-assistant-assistenz-im-bereich-qualitaetsmanagement-m-w-d_251563-1724555.html) | Rohde & Schwarz | not given | not a student job |
-| [Engineering Toolchain Manager FPGA, EDA & MATLAB (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/engineering-toolchain-manager-fpga-eda-matlab-m-w-d_251563-1725914.html) | Rohde & Schwarz | not given | not a student job |
 | [Duales Studium der Informatik (m/w/d) Verbundstudium zum 01.09.2027](https://www.rohde-schwarz.com/us/career/jobs/duales-studium-der-informatik-m-w-d-verbundstudium-zum-01.09.2027_251563-1624585.html) | Rohde & Schwarz | not given | school programme |
 | [Duales Studium der Elektrotechnik (m/w/d) Verbundstudium zum 01.09.2027](https://www.rohde-schwarz.com/us/career/jobs/duales-studium-der-elektrotechnik-m-w-d-verbundstudium-zum-01.09.2027_251563-1624584.html) | Rohde & Schwarz | not given | school programme |
 | [Director RF & Mixed-Signal Development - Waveform Generators (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/director-rf-mixed-signal-development-waveform-generators-m-w-d_251563-1718981.html) | Rohde & Schwarz | not given | not a student job |
-| [Director Product Data Management (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/director-product-data-management-m-w-d_251563-1717760.html) | Rohde & Schwarz | not given | not a student job |
-| [Director Digital & Software Development - Waveform Generators (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/director-digital-software-development-waveform-generators-m-w-d_251563-1718980.html) | Rohde & Schwarz | not given | not a student job |
-| [DSP Engineer - AI-RAN Solutions (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/dsp-engineer-ai-ran-solutions-m-w-d_251563-1734402.html) | Rohde & Schwarz | not given | not a student job |
 | [Bund2Business Traineeprogramm für Soldaten (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/bund2business-traineeprogramm-fuer-soldaten-m-w-d_251563-1628698.html) | Rohde & Schwarz | not given | not a student job |
 | [Ausbildung zum Fachinformatiker (m/w/d) Fachrichtung Systemintegration zum 01.09.2027](https://www.rohde-schwarz.com/us/career/jobs/ausbildung-zum-fachinformatiker-m-w-d-fachrichtung-systemintegration-zum-01.09.2027_251563-1624583.html) | Rohde & Schwarz | not given | school programme |
 | [Ausbildung zum Fachinformatiker (m/w/d) Fachrichtung Anwendungsentwicklung zum 01.09.2027](https://www.rohde-schwarz.com/us/career/jobs/ausbildung-zum-fachinformatiker-m-w-d-fachrichtung-anwendungsentwicklung-zum-01.09.2027_251563-1624582.html) | Rohde & Schwarz | not given | school programme |
 | [Ausbildung zum Elektroniker (m/w/d) für Informations- und Systemtechnik zum 01.09.2027](https://www.rohde-schwarz.com/us/career/jobs/ausbildung-zum-elektroniker-m-w-d-fuer-informations-und-systemtechnik-zum-01.09.2027_251563-1624591.html) | Rohde & Schwarz | not given | school programme |
-| [Application Segment Manager Radar/EW/EMSO (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/application-segment-manager-radar-ew-emso-m-f-d_251563-1715643.html) | Rohde & Schwarz | not given | not a student job |
-| [Analog Hardware Engineer Optical Metrology (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/analog-hardware-engineer-optical-metrology-m-f-d_251563-1725504.html) | Rohde & Schwarz | not given | not a student job |
 | [Abschlussarbeit Testergebnisanalyse mit AI (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/abschlussarbeit-testergebnisanalyse-mit-ai-m-w-d_251563-1736010.html) | Rohde & Schwarz | not given | thesis |
-| [(Senior) Specialist Export Control & Sanctions (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/senior-specialist-export-control-sanctions-m-w-d_251563-1718212.html) | Rohde & Schwarz | not given | not a student job |
-| [(Junior) System Engineer Customer Projects COMINT-Systeme (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/junior-system-engineer-customer-projects-comint-systeme-m-w-d_251563-1734915.html) | Rohde & Schwarz | not given | not a student job |
 
 </details>
 
