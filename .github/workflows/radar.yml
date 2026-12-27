@@ -3,6 +3,8 @@ name: Internship radar
 on:
   schedule:
     - cron: "47 6 * * *" # UTC: 07:47 in Munich in winter, 08:47 in summer
+    # Second try for sites that were not read in the morning. A new run gets a new machine and connection.
+    - cron: "23 13 * * *"
   workflow_dispatch:
   push: # check again right away when the keywords or the code change
     branches: [main]
@@ -30,7 +32,7 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Check all companies
-        run: python3 radar.py
+        run: python3 radar.py ${{ github.event.schedule == '23 13 * * *' && '--retry' || '' }}
 
       - name: Notify about new matches
         run: |
@@ -51,7 +53,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data docs MATCHES.md SKIPPED.md STATUS.md
+          git add data docs MATCHES.md SKIPPED.md STATUS.md LOG.md
+          if git diff --cached --quiet; then exit 0; fi # the second try had nothing to do
           git commit -m "Update job lists"
           git pull --rebase
           git push
@@ -64,7 +67,7 @@ jobs:
           fi
 
       - name: Monday check-in
-        if: github.event_name == 'schedule'
+        if: github.event.schedule == '47 6 * * *'
         run: |
           if [ "$(date +%u)" = 1 ]; then
             printf '\n[Open the dashboard](%s)\n\n@%s\n' "$DASHBOARD" "$OWNER" >> weekly_checkin.md

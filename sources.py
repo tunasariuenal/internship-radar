@@ -34,7 +34,14 @@ def tls_context():
 TLS = tls_context()
 
 
-def fetch(url, body=None):
+def parse_json(text):
+    try:
+        return json.loads(text)
+    except ValueError:
+        raise ValueError(f"expected data but got: {plain(text)[:80] or 'an empty answer'}") from None
+
+
+def fetch(url, body=None, parse=str):
     headers = {"User-Agent": "internship-radar/1.0", "Accept": "*/*"}
     if body is not None:
         body, headers["Content-Type"] = json.dumps(body).encode(), "application/json"
@@ -42,10 +49,10 @@ def fetch(url, body=None):
         try:
             request = urllib.request.Request(url, data=body, headers=headers)
             with urllib.request.urlopen(request, timeout=40, context=TLS) as response:
-                text = response.read().decode("utf-8")
+                result = parse(response.read().decode("utf-8"))
             time.sleep(0.5)  # be polite to the server
-            return text
-        except OSError as error:
+            return result
+        except (OSError, ValueError) as error:  # busy sites sometimes send a web page instead of data
             permanent = isinstance(error, urllib.error.HTTPError) and error.code in (400, 401, 403, 404, 410, 422)
             if attempt == 3 or permanent:
                 raise
@@ -53,7 +60,7 @@ def fetch(url, body=None):
 
 
 def fetch_json(url, body=None):
-    return json.loads(fetch(url, body))
+    return fetch(url, body, parse_json)
 
 
 def plain(markup):
@@ -245,9 +252,17 @@ class Renesas(FromLinks):
 
 class Synopsys(FromLinks):
     def links(self):
-        page = fetch("https://careers.synopsys.com/location/munich-jobs/44408/2921044-2951839-2867714/4")
+        return self.parse(fetch("https://careers.synopsys.com/location/munich-jobs/44408/2921044-2951839-2867714/4"))
+
+    @staticmethod
+    def parse(page):
         total = int(re.search(r'data-total-job-results="(\d+)"', page).group(1))
-        paths = set(re.findall(r'href="(/job/munich/[^"]+/(?:\d+))"', page))
+        # The link names only a job's first city, so a Munich job can be under /job/dublin/. Everything in the
+        # result list is in Munich; the links after the list are adverts for jobs elsewhere.
+        results = re.search(r'<section id="search-results-list".*?</section>', page, re.S)
+        if not results:
+            raise RuntimeError("the job list layout has changed")
+        paths = set(re.findall(r'href="(/job/[^"]+/\d+)"', results.group(0)))
         if len(paths) < total:
             raise RuntimeError(f"incomplete list, got {len(paths)} of {total} jobs")
         return {p.rsplit("/", 1)[-1]: "https://careers.synopsys.com" + p for p in paths}

@@ -1,7 +1,8 @@
 """Internship radar: finds new chip-design student jobs at companies around Munich.
 
-Run:  py radar.py
-Writes MATCHES.md, SKIPPED.md, STATUS.md, docs/index.html (the dashboard) and data/.
+Run:  py radar.py          checks every company
+      py radar.py --retry  checks only the companies that were not read today
+Writes MATCHES.md, SKIPPED.md, STATUS.md, LOG.md, docs/index.html (the dashboard) and data/.
 new_matches.md and alerts.md exist only when there is something to report, and
 weekly_checkin.md is what the workflow sends on Mondays.
 
@@ -19,7 +20,8 @@ from pathlib import Path
 from sources import SOURCES
 
 ROOT = Path(__file__).resolve().parent
-JOBS, CHECKS = ROOT / "data" / "jobs.json", ROOT / "data" / "checks.json"
+JOBS, CHECKS, LOG = (ROOT / "data" / name for name in ("jobs.json", "checks.json", "log.json"))
+LOG_RUNS = 30  # runs shown in LOG.md; data/log.json keeps all of them
 EXACT, RELATED, SKIPPED = "exact", "related", "skipped"
 
 
@@ -114,6 +116,24 @@ def check_all(sources, state, checks, config, now, pause=300):
     return new, broken
 
 
+def log_entry(companies, before, state, checks, now):
+    """What one run read. before is {job key: open} from just before the run."""
+    sites = {}
+    for company in companies:
+        if checks[company]["error"]:
+            sites[company] = {"read": False, "error": checks[company]["error"]}
+            continue
+        keys = sorted(k for k, j in state.items() if j["company"] == company)
+        is_open = [k for k in keys if state[k]["open"]]
+        sites[company] = {
+            "read": True,
+            "new": [k for k in is_open if k not in before],
+            "reopened": [k for k in is_open if before.get(k) is False],
+            "still_open": sum(before.get(k) is True for k in is_open),
+            "closed": [k for k in keys if before.get(k) and not state[k]["open"]]}
+    return {"time": f"{now:%Y-%m-%d %H:%M}", "sites": sites}
+
+
 def newest_first(jobs):
     return sorted(jobs, key=lambda j: (j["posted"] or j["first_seen"], j["title"]), reverse=True)
 
@@ -152,6 +172,35 @@ def write(path, parts):
     path = ROOT / path
     path.parent.mkdir(exist_ok=True)
     path.write_text("\n".join(parts) + "\n", encoding="utf-8", newline="\n")
+
+
+def write_log(log, state):
+    recent = log[-LOG_RUNS:][::-1]
+    lines = ["# Log", "", f"What each run read, newest first (last {LOG_RUNS} runs, times in UTC). "
+             "The full history is in [data/log.json](data/log.json).", "",
+             "## Sites", "", "| Company | Runs read | Last read | Last problem |", "|---|---|---|---|"]
+    for company in SOURCES:
+        runs = [(run["time"], run["sites"][company]) for run in recent if company in run["sites"]]
+        good = [time for time, site in runs if site["read"]]
+        bad = [f"{time}: {cell(site['error'])}" for time, site in runs if not site["read"]]
+        lines.append(f"| {cell(company)} | {len(good)} of {len(runs)} | {good[0] if good else '-'} | "
+                     f"{bad[0] if bad else '-'} |")
+    for run in recent:
+        sites = dict(sorted(run["sites"].items()))
+        lines += ["", f"## {run['time']}: {sum(s['read'] for s in sites.values())} of {len(sites)} sites read", "",
+                  "| Company | Read | New | Reopened | Still open | Closed |", "|---|---|---|---|---|---|"]
+        for company, site in sites.items():
+            if site["read"]:
+                counts = [len(site["new"]), len(site["reopened"]), site["still_open"], len(site["closed"])]
+                lines.append(f"| {cell(company)} | yes | " + " | ".join(map(str, counts)) + " |")
+            else:
+                lines.append(f"| {cell(company)} | **NO**: {cell(site['error'])} | - | - | - | - |")
+        for kind in ("new", "reopened", "closed"):
+            jobs = [state[k] for s in sites.values() for k in s.get(kind, []) if k in state]
+            if jobs:
+                lines += folded(f"{kind.capitalize()} jobs ({len(jobs)})",
+                                [f"- {cell(j['company'])}: [{cell(j['title'])}]({j['url']})" for j in jobs])
+    write("LOG.md", lines)
 
 
 def write_reports(state, checks, new, broken, now):
@@ -203,8 +252,8 @@ def write_reports(state, checks, new, broken, now):
     write("docs/index.html", [template.replace("/*DATA*/null", data)])
 
 
-def load(path):
-    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+def load(path, default):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
 
 
 def save(path, data):
@@ -213,21 +262,33 @@ def save(path, data):
     temp.replace(path)
 
 
-def main():
+def not_read_today(checks, today):
+    return [c for c in SOURCES if c not in checks or checks[c]["error"] or (checks[c]["last_ok"] or "")[:10] != today]
+
+
+def main(retry=False):
     config = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
-    state, checks = load(JOBS), load(CHECKS)
+    state, checks, log = load(JOBS, {}), load(CHECKS, {}), load(LOG, [])
     checks = {company: checks[company] for company in SOURCES if company in checks}
     now = datetime.now(timezone.utc)
-    new, broken = check_all(SOURCES, state, checks, config, now)
+    companies = not_read_today(checks, now.date().isoformat()) if retry else list(SOURCES)
+    if not companies:
+        print("Every site was already read today")
+        return
+    before = {key: job["open"] for key, job in state.items()}
+    new, broken = check_all({c: SOURCES[c] for c in companies}, state, checks, config, now)
+    log.append(log_entry(companies, before, state, checks, now))
     write_reports(state, checks, new, broken, now)
+    write_log(log, state)
     JOBS.parent.mkdir(exist_ok=True)
     save(JOBS, state)
     save(CHECKS, checks)
+    save(LOG, log)
     print(f"{len(new)} new matches, {sum(bool(v['error']) for v in checks.values())} sites failing")
 
 
 if __name__ == "__main__":
     try:
-        main()
+        main(retry="--retry" in sys.argv[1:])
     except Exception as error:
         sys.exit(f"FAILED: {type(error).__name__}: {error}")

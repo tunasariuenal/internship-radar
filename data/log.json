@@ -1,0 +1,1251 @@
+[
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [
+     "Apple:114438033",
+     "Apple:114438037",
+     "Apple:114438043",
+     "Apple:114438207",
+     "Apple:200605057-1731",
+     "Apple:200623884-1731",
+     "Apple:200625036-1731",
+     "Apple:200642449-1731",
+     "Apple:200648453-1731",
+     "Apple:200652359-1731",
+     "Apple:200654400-1731",
+     "Apple:200655441-0963",
+     "Apple:200655452-1731",
+     "Apple:200655484-1731",
+     "Apple:200657765-0963",
+     "Apple:200661327-1731",
+     "Apple:200665411-1731",
+     "Apple:200669121-1731",
+     "Apple:200677053-1731",
+     "Apple:200679163-1731",
+     "Apple:200679625-1731",
+     "Apple:200679831-1731",
+     "Apple:200681245-1731",
+     "Apple:200681419-1731",
+     "Apple:200682232-1731",
+     "Apple:200682351-1731",
+     "Apple:200682404-1731",
+     "Apple:200684158-1731",
+     "Apple:200684164-1731",
+     "Apple:200684438-1731",
+     "Apple:200685650-1731",
+     "Apple:200685852-1731",
+     "Apple:200686117-1731",
+     "Apple:200686167-1731",
+     "Apple:200686345-1731",
+     "Apple:200686350-1731",
+     "Apple:200687191-1731",
+     "Apple:200687195-1731",
+     "Apple:200687202-1731",
+     "Apple:200687221-1731",
+     "Apple:200687226-1731",
+     "Apple:200687229-1731",
+     "Apple:200687414-1731",
+     "Apple:200687704-1731",
+     "Apple:200687940-1731",
+     "Apple:200688136-1731",
+     "Apple:200688192-1731",
+     "Apple:200688696-1731",
+     "Apple:200689711-1731",
+     "Apple:200690119-1731",
+     "Apple:200690366-1731",
+     "Apple:200690368-1731",
+     "Apple:200690377-1731",
+     "Apple:200690953-1731",
+     "Apple:200690954-1731",
+     "Apple:200692460-1731",
+     "Apple:200692502-1731",
+     "Apple:200693104-1731",
+     "Apple:200693105-1731",
+     "Apple:200693137-1731",
+     "Apple:200693399-1731",
+     "Apple:200693647-1731",
+     "Apple:200693692-1731",
+     "Apple:200694487-1731",
+     "Apple:200695193-1731",
+     "Apple:200695788-1731",
+     "Apple:200695998-1731",
+     "Apple:200696217-1731",
+     "Apple:200696618-1731",
+     "Apple:200696896-1731",
+     "Apple:200696907-1731",
+     "Apple:200697040-1731",
+     "Apple:200697238-1731",
+     "Apple:200697482-1731",
+     "Apple:200698183-1731",
+     "Apple:200701580-1731"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 0
+   },
+   "Cadence": {
+    "closed": [],
+    "new": [
+     "Cadence:R47056",
+     "Cadence:R54971",
+     "Cadence:R56640",
+     "Cadence:R57238",
+     "Cadence:R57257-2"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 0
+   },
+   "Infineon": {
+    "closed": [],
+    "new": [
+     "Infineon:563808968000849",
+     "Infineon:563808968904570",
+     "Infineon:563808969272722",
+     "Infineon:563808969520244",
+     "Infineon:563808970670857",
+     "Infineon:563808970723894",
+     "Infineon:563808970806235",
+     "Infineon:563808971417703",
+     "Infineon:563808971417710",
+     "Infineon:563808971417821",
+     "Infineon:563808971417830",
+     "Infineon:563808971420079",
+     "Infineon:563808971595297",
+     "Infineon:563808971597526",
+     "Infineon:563808971600731",
+     "Infineon:563808971600809",
+     "Infineon:563808971600903",
+     "Infineon:563808971601682",
+     "Infineon:563808971810103",
+     "Infineon:563808971849146",
+     "Infineon:563808971852647",
+     "Infineon:563808971967204",
+     "Infineon:563808971995112",
+     "Infineon:563808971995113",
+     "Infineon:563808972055420",
+     "Infineon:563808972195251",
+     "Infineon:563808972202326",
+     "Infineon:563808972294506",
+     "Infineon:563808972302338",
+     "Infineon:563808972332937",
+     "Infineon:563808972332940",
+     "Infineon:563808972332941",
+     "Infineon:563808972335299",
+     "Infineon:563808972342744",
+     "Infineon:563808972359408",
+     "Infineon:563808972372622",
+     "Infineon:563808972372623",
+     "Infineon:563808972372788",
+     "Infineon:563808972372789",
+     "Infineon:563808972374818",
+     "Infineon:563808972374820",
+     "Infineon:563808972375577",
+     "Infineon:563808972398954",
+     "Infineon:563808972399161",
+     "Infineon:563808972411469",
+     "Infineon:563808972414574",
+     "Infineon:563808972420840",
+     "Infineon:563808972424786",
+     "Infineon:563808972424788",
+     "Infineon:563808972425961",
+     "Infineon:563808972427814",
+     "Infineon:563808972431771",
+     "Infineon:563808972447238",
+     "Infineon:563808972469151",
+     "Infineon:563808972476445",
+     "Infineon:563808972479989",
+     "Infineon:563808972492325",
+     "Infineon:563808972502149",
+     "Infineon:563808972512908",
+     "Infineon:563808972536824",
+     "Infineon:563808972543744",
+     "Infineon:563808972544917",
+     "Infineon:563808972545109",
+     "Infineon:563808972548553",
+     "Infineon:563808972561572"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 0
+   },
+   "Intel": {
+    "closed": [],
+    "new": [
+     "Intel:JR0288047-1",
+     "Intel:JR0289481",
+     "Intel:JR0289998"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 0
+   },
+   "NXP": {
+    "closed": [],
+    "new": [
+     "NXP:R-10060967",
+     "NXP:R-10061511",
+     "NXP:R-10063314",
+     "NXP:R-10063532",
+     "NXP:R-10064751-1",
+     "NXP:R-10066079-1",
+     "NXP:R-10066320",
+     "NXP:R-10066640",
+     "NXP:R-10066665-1",
+     "NXP:R-10066769",
+     "NXP:R-10066826",
+     "NXP:R-10066871",
+     "NXP:R-10066892",
+     "NXP:R-10067356-1",
+     "NXP:R-10067391-1",
+     "NXP:R-10067656-1",
+     "NXP:R-10067682",
+     "NXP:R-10067734",
+     "NXP:R-10067735",
+     "NXP:R-10067826-1",
+     "NXP:R-10067843",
+     "NXP:R-10067870",
+     "NXP:R-10067903",
+     "NXP:R-10067904",
+     "NXP:R-10067908",
+     "NXP:R-10067997",
+     "NXP:R-10068013",
+     "NXP:R-10068030",
+     "NXP:R-10068070",
+     "NXP:R-10068141",
+     "NXP:R-10068228",
+     "NXP:R-10068414",
+     "NXP:R-10068488"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 0
+   },
+   "Qualcomm": {
+    "closed": [],
+    "new": [
+     "Qualcomm:446707518930",
+     "Qualcomm:446716320059",
+     "Qualcomm:446719710127",
+     "Qualcomm:446719814300",
+     "Qualcomm:446720348869",
+     "Qualcomm:446720348945",
+     "Qualcomm:446720782920",
+     "Qualcomm:446720783123",
+     "Qualcomm:446721587832",
+     "Qualcomm:446721587936",
+     "Qualcomm:446721587942",
+     "Qualcomm:446722003217",
+     "Qualcomm:446722334540",
+     "Qualcomm:446722417103",
+     "Qualcomm:446722464437",
+     "Qualcomm:446722560219",
+     "Qualcomm:446722561220",
+     "Qualcomm:446722620300",
+     "Qualcomm:446722636427"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 0
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [
+     "Renesas:6183",
+     "Renesas:6285",
+     "Renesas:7365",
+     "Renesas:7599"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 0
+   },
+   "Rohde & Schwarz": {
+    "closed": [],
+    "new": [
+     "Rohde & Schwarz:1624582",
+     "Rohde & Schwarz:1624583",
+     "Rohde & Schwarz:1624584",
+     "Rohde & Schwarz:1624585",
+     "Rohde & Schwarz:1624591",
+     "Rohde & Schwarz:1624778",
+     "Rohde & Schwarz:1625666",
+     "Rohde & Schwarz:1627779",
+     "Rohde & Schwarz:1628352",
+     "Rohde & Schwarz:1628698",
+     "Rohde & Schwarz:1629969",
+     "Rohde & Schwarz:1629973",
+     "Rohde & Schwarz:1630221",
+     "Rohde & Schwarz:1630467",
+     "Rohde & Schwarz:1631502",
+     "Rohde & Schwarz:1636959",
+     "Rohde & Schwarz:1642816",
+     "Rohde & Schwarz:1643265",
+     "Rohde & Schwarz:1651457",
+     "Rohde & Schwarz:1672002",
+     "Rohde & Schwarz:1680384",
+     "Rohde & Schwarz:1681216",
+     "Rohde & Schwarz:1682560",
+     "Rohde & Schwarz:1684995",
+     "Rohde & Schwarz:1689474",
+     "Rohde & Schwarz:1698626",
+     "Rohde & Schwarz:1700868",
+     "Rohde & Schwarz:1703872",
+     "Rohde & Schwarz:1706112",
+     "Rohde & Schwarz:1710592",
+     "Rohde & Schwarz:1712832",
+     "Rohde & Schwarz:1715643",
+     "Rohde & Schwarz:1717760",
+     "Rohde & Schwarz:1717762",
+     "Rohde & Schwarz:1718082",
+     "Rohde & Schwarz:1718212",
+     "Rohde & Schwarz:1718401",
+     "Rohde & Schwarz:1718856",
+     "Rohde & Schwarz:1718980",
+     "Rohde & Schwarz:1718981",
+     "Rohde & Schwarz:1721984",
+     "Rohde & Schwarz:1722821",
+     "Rohde & Schwarz:1723712",
+     "Rohde & Schwarz:1724554",
+     "Rohde & Schwarz:1724555",
+     "Rohde & Schwarz:1725446",
+     "Rohde & Schwarz:1725504",
+     "Rohde & Schwarz:1725914",
+     "Rohde & Schwarz:1726144",
+     "Rohde & Schwarz:1726528",
+     "Rohde & Schwarz:1727488",
+     "Rohde & Schwarz:1727490",
+     "Rohde & Schwarz:1728707",
+     "Rohde & Schwarz:1730176",
+     "Rohde & Schwarz:1730177",
+     "Rohde & Schwarz:1731465",
+     "Rohde & Schwarz:1731778",
+     "Rohde & Schwarz:1731780",
+     "Rohde & Schwarz:1731781",
+     "Rohde & Schwarz:1731783",
+     "Rohde & Schwarz:1732930",
+     "Rohde & Schwarz:1732931",
+     "Rohde & Schwarz:1732940",
+     "Rohde & Schwarz:1732998",
+     "Rohde & Schwarz:1733000",
+     "Rohde & Schwarz:1733312",
+     "Rohde & Schwarz:1733569",
+     "Rohde & Schwarz:1733580",
+     "Rohde & Schwarz:1733581",
+     "Rohde & Schwarz:1733582",
+     "Rohde & Schwarz:1734402",
+     "Rohde & Schwarz:1734464",
+     "Rohde & Schwarz:1734465",
+     "Rohde & Schwarz:1734913",
+     "Rohde & Schwarz:1734915",
+     "Rohde & Schwarz:1735232",
+     "Rohde & Schwarz:1735350",
+     "Rohde & Schwarz:1735351",
+     "Rohde & Schwarz:1735352",
+     "Rohde & Schwarz:1735361",
+     "Rohde & Schwarz:1736010",
+     "Rohde & Schwarz:1736011",
+     "Rohde & Schwarz:1737153"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 0
+   },
+   "Synopsys": {
+    "closed": [],
+    "new": [
+     "Synopsys:101675489312",
+     "Synopsys:103769022800",
+     "Synopsys:104303309488",
+     "Synopsys:95049838624",
+     "Synopsys:99675054352"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 0
+   },
+   "Texas Instruments": {
+    "closed": [],
+    "new": [
+     "Texas Instruments:25005688",
+     "Texas Instruments:25011262",
+     "Texas Instruments:25011950",
+     "Texas Instruments:25015770",
+     "Texas Instruments:25018175",
+     "Texas Instruments:25018177",
+     "Texas Instruments:25018178",
+     "Texas Instruments:25018179",
+     "Texas Instruments:25018495",
+     "Texas Instruments:25020204",
+     "Texas Instruments:25020429",
+     "Texas Instruments:25020498"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 0
+   }
+  },
+  "time": "2026-12-19 17:01"
+ },
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 76
+   },
+   "Cadence": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Infineon": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 65
+   },
+   "Intel": {
+    "error": "HTTPError: HTTP Error 429: Too Many Requests",
+    "read": false
+   },
+   "NXP": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 33
+   },
+   "Qualcomm": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 19
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 4
+   },
+   "Rohde & Schwarz": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 83
+   },
+   "Synopsys": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Texas Instruments": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 12
+   }
+  },
+  "time": "2026-12-19 17:25"
+ },
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 76
+   },
+   "Cadence": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Infineon": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 65
+   },
+   "Intel": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 3
+   },
+   "NXP": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 33
+   },
+   "Qualcomm": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 19
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 4
+   },
+   "Rohde & Schwarz": {
+    "error": "URLError: <urlopen error timed out>",
+    "read": false
+   },
+   "Synopsys": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Texas Instruments": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 12
+   }
+  },
+  "time": "2026-12-19 17:32"
+ },
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 76
+   },
+   "Cadence": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Infineon": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 65
+   },
+   "Intel": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 3
+   },
+   "NXP": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 33
+   },
+   "Qualcomm": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 19
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 4
+   },
+   "Rohde & Schwarz": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 83
+   },
+   "Synopsys": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Texas Instruments": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 12
+   }
+  },
+  "time": "2026-12-19 17:55"
+ },
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 76
+   },
+   "Cadence": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Infineon": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 65
+   },
+   "Intel": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 3
+   },
+   "NXP": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 33
+   },
+   "Qualcomm": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 19
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 4
+   },
+   "Rohde & Schwarz": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 83
+   },
+   "Synopsys": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Texas Instruments": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 12
+   }
+  },
+  "time": "2026-12-20 07:36"
+ },
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 76
+   },
+   "Cadence": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Infineon": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 65
+   },
+   "Intel": {
+    "error": "HTTPError: HTTP Error 429: Too Many Requests",
+    "read": false
+   },
+   "NXP": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 33
+   },
+   "Qualcomm": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 19
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 4
+   },
+   "Rohde & Schwarz": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 83
+   },
+   "Synopsys": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Texas Instruments": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 12
+   }
+  },
+  "time": "2026-12-21 08:05"
+ },
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [
+     "Apple:200687446-1731"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 76
+   },
+   "Cadence": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Infineon": {
+    "closed": [
+     "Infineon:563808971420079"
+    ],
+    "new": [
+     "Infineon:563808971882901",
+     "Infineon:563808972279627",
+     "Infineon:563808972549157"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 64
+   },
+   "Intel": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 3
+   },
+   "NXP": {
+    "closed": [],
+    "new": [
+     "NXP:R-10064753",
+     "NXP:R-10067955",
+     "NXP:R-10068398"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 33
+   },
+   "Qualcomm": {
+    "closed": [
+     "Qualcomm:446719814300",
+     "Qualcomm:446722334540",
+     "Qualcomm:446722620300"
+    ],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 16
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 4
+   },
+   "Rohde & Schwarz": {
+    "error": "URLError: <urlopen error timed out>",
+    "read": false
+   },
+   "Synopsys": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Texas Instruments": {
+    "closed": [
+     "Texas Instruments:25011950"
+    ],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 11
+   }
+  },
+  "time": "2026-12-22 07:51"
+ },
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 77
+   },
+   "Cadence": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Infineon": {
+    "closed": [
+     "Infineon:563808969520244",
+     "Infineon:563808972375577",
+     "Infineon:563808972479989"
+    ],
+    "new": [
+     "Infineon:563808971886209"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 64
+   },
+   "Intel": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 3
+   },
+   "NXP": {
+    "closed": [],
+    "new": [
+     "NXP:R-10068244",
+     "NXP:R-10068248",
+     "NXP:R-10068368",
+     "NXP:R-10068468",
+     "NXP:R-10068469",
+     "NXP:R-10068651"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 36
+   },
+   "Qualcomm": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 16
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 4
+   },
+   "Rohde & Schwarz": {
+    "error": "URLError: <urlopen error timed out>",
+    "read": false
+   },
+   "Synopsys": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Texas Instruments": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 11
+   }
+  },
+  "time": "2026-12-23 07:51"
+ },
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 77
+   },
+   "Cadence": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Infineon": {
+    "closed": [
+     "Infineon:563808972414574",
+     "Infineon:563808972420840",
+     "Infineon:563808972545109",
+     "Infineon:563808972548553"
+    ],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 61
+   },
+   "Intel": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 3
+   },
+   "NXP": {
+    "closed": [
+     "NXP:R-10067903"
+    ],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 41
+   },
+   "Qualcomm": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 16
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 4
+   },
+   "Rohde & Schwarz": {
+    "error": "URLError: <urlopen error timed out>",
+    "read": false
+   },
+   "Synopsys": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Texas Instruments": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 11
+   }
+  },
+  "time": "2026-12-24 07:51"
+ },
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 77
+   },
+   "Cadence": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Infineon": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 61
+   },
+   "Intel": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 3
+   },
+   "NXP": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 41
+   },
+   "Qualcomm": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 16
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 4
+   },
+   "Rohde & Schwarz": {
+    "error": "URLError: <urlopen error timed out>",
+    "read": false
+   },
+   "Synopsys": {
+    "error": "RuntimeError: incomplete list, got 5 of 6 jobs",
+    "read": false
+   },
+   "Texas Instruments": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 11
+   }
+  },
+  "time": "2026-12-25 07:52"
+ },
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 77
+   },
+   "Cadence": {
+    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "read": false
+   },
+   "Infineon": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 61
+   },
+   "Intel": {
+    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "read": false
+   },
+   "NXP": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 41
+   },
+   "Qualcomm": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 16
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 4
+   },
+   "Rohde & Schwarz": {
+    "closed": [
+     "Rohde & Schwarz:1631502",
+     "Rohde & Schwarz:1636959",
+     "Rohde & Schwarz:1642816",
+     "Rohde & Schwarz:1643265",
+     "Rohde & Schwarz:1684995",
+     "Rohde & Schwarz:1703872",
+     "Rohde & Schwarz:1715643",
+     "Rohde & Schwarz:1717760",
+     "Rohde & Schwarz:1718212",
+     "Rohde & Schwarz:1718980",
+     "Rohde & Schwarz:1724555",
+     "Rohde & Schwarz:1725446",
+     "Rohde & Schwarz:1725504",
+     "Rohde & Schwarz:1725914",
+     "Rohde & Schwarz:1727490",
+     "Rohde & Schwarz:1728707",
+     "Rohde & Schwarz:1731465",
+     "Rohde & Schwarz:1731778",
+     "Rohde & Schwarz:1732998",
+     "Rohde & Schwarz:1733569",
+     "Rohde & Schwarz:1734402",
+     "Rohde & Schwarz:1734915",
+     "Rohde & Schwarz:1735361"
+    ],
+    "new": [
+     "Rohde & Schwarz:1707521",
+     "Rohde & Schwarz:1722816",
+     "Rohde & Schwarz:1738112",
+     "Rohde & Schwarz:1738308",
+     "Rohde & Schwarz:1738560",
+     "Rohde & Schwarz:1738561",
+     "Rohde & Schwarz:1738944",
+     "Rohde & Schwarz:1739137",
+     "Rohde & Schwarz:1739138",
+     "Rohde & Schwarz:1739139"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 60
+   },
+   "Synopsys": {
+    "error": "RuntimeError: incomplete list, got 5 of 6 jobs",
+    "read": false
+   },
+   "Texas Instruments": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 11
+   }
+  },
+  "time": "2026-12-26 07:39"
+ },
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 77
+   },
+   "Cadence": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Infineon": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 61
+   },
+   "Intel": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 3
+   },
+   "NXP": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 41
+   },
+   "Qualcomm": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 16
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 4
+   },
+   "Rohde & Schwarz": {
+    "error": "URLError: <urlopen error timed out>",
+    "read": false
+   },
+   "Synopsys": {
+    "error": "RuntimeError: incomplete list, got 5 of 6 jobs",
+    "read": false
+   },
+   "Texas Instruments": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 11
+   }
+  },
+  "time": "2026-12-27 07:38"
+ }
+]
