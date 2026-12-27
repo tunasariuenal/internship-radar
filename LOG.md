@@ -6,16 +6,38 @@ What each run read, newest first (last 30 runs, times in UTC). The full history 
 
 | Company | Runs read | Last read | Last problem |
 |---|---|---|---|
-| Infineon | 12 of 12 | 2026-12-27 07:38 | - |
-| Apple | 12 of 12 | 2026-12-27 07:38 | - |
-| NXP | 12 of 12 | 2026-12-27 07:38 | - |
-| Intel | 9 of 12 | 2026-12-27 07:38 | 2026-12-26 07:39: JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Renesas | 12 of 12 | 2026-12-27 07:38 | - |
-| Rohde & Schwarz | 6 of 12 | 2026-12-26 07:39 | 2026-12-27 07:38: URLError: \<urlopen error timed out\> |
-| Synopsys | 9 of 12 | 2026-12-24 07:51 | 2026-12-27 07:38: RuntimeError: incomplete list, got 5 of 6 jobs |
-| Cadence | 11 of 12 | 2026-12-27 07:38 | 2026-12-26 07:39: JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Texas Instruments | 12 of 12 | 2026-12-27 07:38 | - |
-| Qualcomm | 12 of 12 | 2026-12-27 07:38 | - |
+| Infineon | 13 of 13 | 2026-12-27 21:23 | - |
+| Apple | 13 of 13 | 2026-12-27 21:23 | - |
+| NXP | 13 of 13 | 2026-12-27 21:23 | - |
+| Intel | 9 of 13 | 2026-12-27 07:38 | 2026-12-27 21:23: HTTPError: HTTP Error 429: Too Many Requests |
+| Renesas | 13 of 13 | 2026-12-27 21:23 | - |
+| Rohde & Schwarz | 7 of 13 | 2026-12-27 21:23 | 2026-12-27 07:38: URLError: \<urlopen error timed out\> |
+| Synopsys | 10 of 13 | 2026-12-27 21:23 | 2026-12-27 07:38: RuntimeError: incomplete list, got 5 of 6 jobs |
+| Cadence | 12 of 13 | 2026-12-27 21:23 | 2026-12-26 07:39: JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Texas Instruments | 13 of 13 | 2026-12-27 21:23 | - |
+| Qualcomm | 13 of 13 | 2026-12-27 21:23 | - |
+
+## 2026-12-27 21:23: 9 of 10 sites read
+
+| Company | Read | New | Reopened | Still open | Closed |
+|---|---|---|---|---|---|
+| Apple | yes | 0 | 0 | 77 | 0 |
+| Cadence | yes | 0 | 0 | 5 | 0 |
+| Infineon | yes | 0 | 0 | 61 | 0 |
+| Intel | **NO**: HTTPError: HTTP Error 429: Too Many Requests | - | - | - | - |
+| NXP | yes | 0 | 0 | 41 | 0 |
+| Qualcomm | yes | 0 | 0 | 16 | 0 |
+| Renesas | yes | 0 | 0 | 4 | 0 |
+| Rohde & Schwarz | yes | 0 | 0 | 70 | 0 |
+| Synopsys | yes | 1 | 0 | 5 | 0 |
+| Texas Instruments | yes | 0 | 0 | 11 | 0 |
+
+<details>
+<summary>New jobs (1)</summary>
+
+- Synopsys: [Project Engineering Management, Sr Staff Engineer](https://careers.synopsys.com/job/dublin/project-engineering-management-sr-staff-engineer/44408/105003917840)
+
+</details>
 
 ## 2026-12-27 07:38: 8 of 10 sites read
 

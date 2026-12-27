@@ -1247,5 +1247,79 @@
    }
   },
   "time": "2026-12-27 07:38"
+ },
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 77
+   },
+   "Cadence": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Infineon": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 61
+   },
+   "Intel": {
+    "error": "HTTPError: HTTP Error 429: Too Many Requests",
+    "read": false
+   },
+   "NXP": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 41
+   },
+   "Qualcomm": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 16
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 4
+   },
+   "Rohde & Schwarz": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 70
+   },
+   "Synopsys": {
+    "closed": [],
+    "new": [
+     "Synopsys:105003917840"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Texas Instruments": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 11
+   }
+  },
+  "time": "2026-12-27 21:23"
  }
 ]

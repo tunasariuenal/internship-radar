@@ -203,30 +203,30 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
-| [Principal Digital IP Design Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-Digital-IP-Design-Engineer--f-m-d-_R-10068651) | NXP | 2026-12-24 | not a student job |
-| [Senior Principal AI/ML Compiler Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Principal-AI-ML-Compiler-Engineer--f-m-d-_R-10068368) | NXP | 2026-12-23 | not a student job |
-| [Senior ML Software Engineer (Edge AI Optimization) (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-ML-Software-Engineer--Edge-AI-Optimization---f-m-d-_R-10068469) | NXP | 2026-12-23 | not a student job |
-| [Senior AI/ML Compiler Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-AI-ML-Compiler-Engineer--f-m-d-_R-10068248) | NXP | 2026-12-23 | not a student job |
-| [Robotics System Architect – Specialization: Compute Platform, Navigation & Embodied AI (m/f/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Robotics-System-Architect---Specialization--Compute-Platform--Navigation---Embodied-AI--m-f-d-_R-10068030) | NXP | 2026-12-23 | not a student job |
-| [AI/ML Optimization Engineer (Edge AI) (Graduate) (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/AI-ML-Optimization-Engineer--Edge-AI---Graduate---f-m-d-_R-10068468) | NXP | 2026-12-23 | not a student job |
-| [AI/ML Compiler Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/AI-ML-Compiler-Engineer--f-m-d-_R-10068244) | NXP | 2026-12-23 | not a student job |
-| [Senior Software Product Manager – Embedded Platforms & Firmware (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Software-Product-Manager---Embedded---Real-Time-Systems--Automotive-_R-10064753) | NXP | 2026-12-22 | not a student job |
-| [Senior Digital IP Verification Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Digital-IP-Verification-Engineer--f-m-d-_R-10067955) | NXP | 2026-12-22 | not a student job |
-| [Executive Recruitment Specialist (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Executive-Recruitment-Specialist--f-m-d-_R-10068398) | NXP | 2026-12-22 | not a student job |
-| [Administrative Assistant (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Administrative-Assistant--f-m-d-_R-10068488) | NXP | 2026-12-19 | not a student job |
-| [Principal Functional Safety Architect (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-Functional-Safety-Architect--f-m-d-_R-10068141) | NXP | 2026-12-18 | not a student job |
-| [Applying for candidate database TrustMotion part of NXP](https://nxp.myworkdayjobs.com/careers/job/Novi-Sad/Applying-for-candidate-database-TTTech-Auto-part-of-NXP_R-10060967) | NXP | 2026-12-12 | not a student job |
-| [Senior Product Marketing Manager (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Product-Markleting-Manager--f-m-d-_R-10068414) | NXP | 2026-12-11 | not a student job |
-| [Product Marketing Manager Europe](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Product-Marketing-Manager-Europe_R-10067908) | NXP | 2026-12-10 | not a student job |
-| [Segment Director – Emerging Applications & Software Marketing (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Segment-Lead---Emerging-Applications-and-Software-Marketing--f-m-d-_R-10067843) | NXP | 2026-12-09 | not a student job |
-| [Distribution Business Manager (f/m/d) (South-East Germany)](https://nxp.myworkdayjobs.com/careers/job/Munich/Distribution-Business-Manager--f-m-d---South-East-Germany-_R-10068070) | NXP | 2026-12-04 | not a student job |
-| [AI Compute Designer – AI/ML (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Hamburg/AI-Compute-Designer---AI-ML--f-m-d-_R-10066871) | NXP | 2026-12-04 | not a student job |
-| [Principal Engineer – AI-Enabled Embedded Software / GenAI Orchestration (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-Engineer---AI-Enabled-Embedded-Software--Multi-GenAI-Orchestration-_R-10064751-1) | NXP | 2026-12-03 | not a student job |
-| [Technical Safety Assessor / Architect (HW SoC) (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Technical-Safety-Assessor---Architect----HW-SoC---f-m-d-_R-10067904) | NXP | 2026-12-02 | not a student job |
-| [Principal System Architect, Automotive Electrification Systems (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-System-Architect--Automotive-Electrification-Systems--f-m-d-_R-10066079-1) | NXP | 2026-12-01 | not a student job |
-| [Field Application Engineer (FAE) - Automotive Microprocessors (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Field-Application-Engineer--FAE----Automotive-Microprocessors--f-m-d-_R-10068013) | NXP | 2026-12-01 | not a student job |
-| [Systems Architect Industrial Safety (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Systems-Architect-Industrial-Safety--f-m-d-_R-10067356-1) | NXP | 2026-11-28 | not a student job |
-| [Systems Architect Digital Networking Solutions (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Systems-Architect-Digital-Networking-Solutions--f-m-d-_R-10066769) | NXP | 2026-11-28 | not a student job |
+| [Principal Digital IP Design Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-Digital-IP-Design-Engineer--f-m-d-_R-10068651) | NXP | 2026-12-23 | not a student job |
+| [Senior Principal AI/ML Compiler Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Principal-AI-ML-Compiler-Engineer--f-m-d-_R-10068368) | NXP | 2026-12-22 | not a student job |
+| [Senior ML Software Engineer (Edge AI Optimization) (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-ML-Software-Engineer--Edge-AI-Optimization---f-m-d-_R-10068469) | NXP | 2026-12-22 | not a student job |
+| [Senior AI/ML Compiler Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-AI-ML-Compiler-Engineer--f-m-d-_R-10068248) | NXP | 2026-12-22 | not a student job |
+| [Robotics System Architect – Specialization: Compute Platform, Navigation & Embodied AI (m/f/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Robotics-System-Architect---Specialization--Compute-Platform--Navigation---Embodied-AI--m-f-d-_R-10068030) | NXP | 2026-12-22 | not a student job |
+| [AI/ML Optimization Engineer (Edge AI) (Graduate) (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/AI-ML-Optimization-Engineer--Edge-AI---Graduate---f-m-d-_R-10068468) | NXP | 2026-12-22 | not a student job |
+| [AI/ML Compiler Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/AI-ML-Compiler-Engineer--f-m-d-_R-10068244) | NXP | 2026-12-22 | not a student job |
+| [Senior Software Product Manager – Embedded Platforms & Firmware (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Software-Product-Manager---Embedded---Real-Time-Systems--Automotive-_R-10064753) | NXP | 2026-12-21 | not a student job |
+| [Senior Digital IP Verification Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Digital-IP-Verification-Engineer--f-m-d-_R-10067955) | NXP | 2026-12-21 | not a student job |
+| [Executive Recruitment Specialist (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Executive-Recruitment-Specialist--f-m-d-_R-10068398) | NXP | 2026-12-21 | not a student job |
+| [Administrative Assistant (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Administrative-Assistant--f-m-d-_R-10068488) | NXP | 2026-12-18 | not a student job |
+| [Principal Functional Safety Architect (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-Functional-Safety-Architect--f-m-d-_R-10068141) | NXP | 2026-12-17 | not a student job |
+| [Applying for candidate database TrustMotion part of NXP](https://nxp.myworkdayjobs.com/careers/job/Novi-Sad/Applying-for-candidate-database-TTTech-Auto-part-of-NXP_R-10060967) | NXP | 2026-12-11 | not a student job |
+| [Senior Product Marketing Manager (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Senior-Product-Markleting-Manager--f-m-d-_R-10068414) | NXP | 2026-12-10 | not a student job |
+| [Product Marketing Manager Europe](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Product-Marketing-Manager-Europe_R-10067908) | NXP | 2026-12-09 | not a student job |
+| [Segment Director – Emerging Applications & Software Marketing (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Segment-Lead---Emerging-Applications-and-Software-Marketing--f-m-d-_R-10067843) | NXP | 2026-12-08 | not a student job |
+| [Distribution Business Manager (f/m/d) (South-East Germany)](https://nxp.myworkdayjobs.com/careers/job/Munich/Distribution-Business-Manager--f-m-d---South-East-Germany-_R-10068070) | NXP | 2026-12-03 | not a student job |
+| [AI Compute Designer – AI/ML (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Hamburg/AI-Compute-Designer---AI-ML--f-m-d-_R-10066871) | NXP | 2026-12-03 | not a student job |
+| [Principal Engineer – AI-Enabled Embedded Software / GenAI Orchestration (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-Engineer---AI-Enabled-Embedded-Software--Multi-GenAI-Orchestration-_R-10064751-1) | NXP | 2026-12-02 | not a student job |
+| [Technical Safety Assessor / Architect (HW SoC) (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Technical-Safety-Assessor---Architect----HW-SoC---f-m-d-_R-10067904) | NXP | 2026-12-01 | not a student job |
+| [Principal System Architect, Automotive Electrification Systems (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Principal-System-Architect--Automotive-Electrification-Systems--f-m-d-_R-10066079-1) | NXP | 2026-11-30 | not a student job |
+| [Field Application Engineer (FAE) - Automotive Microprocessors (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Field-Application-Engineer--FAE----Automotive-Microprocessors--f-m-d-_R-10068013) | NXP | 2026-11-30 | not a student job |
+| [Systems Architect Industrial Safety (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Systems-Architect-Industrial-Safety--f-m-d-_R-10067356-1) | NXP | 2026-11-27 | not a student job |
+| [Systems Architect Digital Networking Solutions (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Systems-Architect-Digital-Networking-Solutions--f-m-d-_R-10066769) | NXP | 2026-11-27 | not a student job |
 | [Key Account Manager Automotive (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Key-Account-Manager-Automotive--f-m-d-_R-10067997) | NXP | 2026-11-27 | not a student job |
 | [Director, Functional Safety Software](https://nxp.myworkdayjobs.com/careers/job/Bucharest/Director--Functional-Safety-Software_R-10067826-1) | NXP | 2026-11-25 | not a student job |
 | [Software Product Manager - Emerging Applications & Software (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Software-Product-Manager---Emerging-Applications---Software--f-m-d-_R-10067870) | NXP | 2026-11-21 | not a student job |
@@ -317,6 +317,7 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
+| [Project Engineering Management, Sr Staff Engineer](https://careers.synopsys.com/job/dublin/project-engineering-management-sr-staff-engineer/44408/105003917840) | Synopsys | 2026-12-24 | not a student job |
 | [ASIC Digital Design, Architect](https://careers.synopsys.com/job/munich/asic-digital-design-architect/44408/104303309488) | Synopsys | 2026-12-07 | not a student job |
 | [Applications Engineering, Sr Staff Engineer](https://careers.synopsys.com/job/munich/applications-engineering-sr-staff-engineer/44408/103769022800) | Synopsys | 2026-11-25 | not a student job |
 | [Technical Product Management, Principal Engineer (m/f/d)](https://careers.synopsys.com/job/munich/technical-product-management-principal-engineer-m-f-d/44408/101675489312) | Synopsys | 2026-10-07 | not a student job |
@@ -330,8 +331,8 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
-| [Lead Application Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/Lead-Application-Engineer_R57238) | Cadence | 2026-12-09 | not a student job |
-| [Principal Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/Principal-Design-Engineer_R54971) | Cadence | 2026-12-01 | not a student job |
+| [Lead Application Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/Lead-Application-Engineer_R57238) | Cadence | 2026-12-08 | not a student job |
+| [Principal Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/Principal-Design-Engineer_R54971) | Cadence | 2026-11-30 | not a student job |
 | [Product Marketing Director (Business Development Cloud)](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BRACKNELL-03/Product-Marketing-Director--Business-Development-Cloud-_R57257-2) | Cadence | 2026-11-27 | not a student job |
 | [Staff Network Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/IT--Staff-Systems-Engineer_R47056) | Cadence | 2026-11-25 | not a student job |
 | [RF/MW Field Applications Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/RF-MW-Principal-Field-Applications-Engineer_R56640) | Cadence | 2026-11-21 | not a student job |
