@@ -1321,5 +1321,80 @@
    }
   },
   "time": "2026-12-27 21:23"
+ },
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 77
+   },
+   "Cadence": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Infineon": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 61
+   },
+   "Intel": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 3
+   },
+   "NXP": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 41
+   },
+   "Qualcomm": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 16
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 4
+   },
+   "Rohde & Schwarz": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 70
+   },
+   "Synopsys": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 6
+   },
+   "Texas Instruments": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 11
+   }
+  },
+  "time": "2026-12-28 08:10"
  }
 ]
