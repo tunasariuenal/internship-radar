@@ -1473,5 +1473,14 @@
    }
   },
   "time": "2026-12-29 07:57"
+ },
+ {
+  "sites": {
+   "Rohde & Schwarz": {
+    "error": "URLError: <urlopen error timed out>",
+    "read": false
+   }
+  },
+  "time": "2026-12-29 14:15"
  }
 ]
