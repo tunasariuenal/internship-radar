@@ -6,16 +6,40 @@ What each run read, newest first (last 30 runs, times in UTC). The full history 
 
 | Company | Runs read | Last read | Last problem |
 |---|---|---|---|
-| Infineon | 14 of 14 | 2026-12-28 08:10 | - |
-| Apple | 14 of 14 | 2026-12-28 08:10 | - |
-| NXP | 14 of 14 | 2026-12-28 08:10 | - |
-| Intel | 10 of 14 | 2026-12-28 08:10 | 2026-12-27 21:23: HTTPError: HTTP Error 429: Too Many Requests |
-| Renesas | 14 of 14 | 2026-12-28 08:10 | - |
-| Rohde & Schwarz | 8 of 14 | 2026-12-28 08:10 | 2026-12-27 07:38: URLError: \<urlopen error timed out\> |
-| Synopsys | 11 of 14 | 2026-12-28 08:10 | 2026-12-27 07:38: RuntimeError: incomplete list, got 5 of 6 jobs |
-| Cadence | 13 of 14 | 2026-12-28 08:10 | 2026-12-26 07:39: JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Texas Instruments | 14 of 14 | 2026-12-28 08:10 | - |
-| Qualcomm | 14 of 14 | 2026-12-28 08:10 | - |
+| Infineon | 15 of 15 | 2026-12-29 07:57 | - |
+| Apple | 15 of 15 | 2026-12-29 07:57 | - |
+| NXP | 15 of 15 | 2026-12-29 07:57 | - |
+| Intel | 11 of 15 | 2026-12-29 07:57 | 2026-12-27 21:23: HTTPError: HTTP Error 429: Too Many Requests |
+| Renesas | 15 of 15 | 2026-12-29 07:57 | - |
+| Rohde & Schwarz | 8 of 15 | 2026-12-28 08:10 | 2026-12-29 07:57: URLError: \<urlopen error timed out\> |
+| Synopsys | 12 of 15 | 2026-12-29 07:57 | 2026-12-27 07:38: RuntimeError: incomplete list, got 5 of 6 jobs |
+| Cadence | 14 of 15 | 2026-12-29 07:57 | 2026-12-26 07:39: JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Texas Instruments | 15 of 15 | 2026-12-29 07:57 | - |
+| Qualcomm | 15 of 15 | 2026-12-29 07:57 | - |
+
+## 2026-12-29 07:57: 9 of 10 sites read
+
+| Company | Read | New | Reopened | Still open | Closed |
+|---|---|---|---|---|---|
+| Apple | yes | 0 | 0 | 77 | 0 |
+| Cadence | yes | 0 | 0 | 5 | 0 |
+| Infineon | yes | 0 | 0 | 59 | 2 |
+| Intel | yes | 0 | 0 | 2 | 1 |
+| NXP | yes | 0 | 0 | 41 | 0 |
+| Qualcomm | yes | 0 | 0 | 16 | 0 |
+| Renesas | yes | 0 | 0 | 4 | 0 |
+| Rohde & Schwarz | **NO**: URLError: \<urlopen error timed out\> | - | - | - | - |
+| Synopsys | yes | 0 | 0 | 6 | 0 |
+| Texas Instruments | yes | 0 | 0 | 11 | 0 |
+
+<details>
+<summary>Closed jobs (3)</summary>
+
+- Infineon: [Trainee Portfolio Management Digital & AI Transformation (f/m/div) - International Graduate Program](https://jobs.infineon.com/careers/job/563808972543744)
+- Infineon: [Working Student – External Wafer Manufacturing Data Analysis and Visualization (f/m/div)](https://jobs.infineon.com/careers/job/563808972561572)
+- Intel: [Lab Operations Manager (f/m/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Lab-Operations-Manager--f-m-d-_JR0288047-1)
+
+</details>
 
 ## 2026-12-28 08:10: 10 of 10 sites read
 

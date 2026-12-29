@@ -1396,5 +1396,82 @@
    }
   },
   "time": "2026-12-28 08:10"
+ },
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 77
+   },
+   "Cadence": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Infineon": {
+    "closed": [
+     "Infineon:563808972543744",
+     "Infineon:563808972561572"
+    ],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 59
+   },
+   "Intel": {
+    "closed": [
+     "Intel:JR0288047-1"
+    ],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 2
+   },
+   "NXP": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 41
+   },
+   "Qualcomm": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 16
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 4
+   },
+   "Rohde & Schwarz": {
+    "error": "URLError: <urlopen error timed out>",
+    "read": false
+   },
+   "Synopsys": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 6
+   },
+   "Texas Instruments": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 11
+   }
+  },
+  "time": "2026-12-29 07:57"
  }
 ]
