@@ -8,6 +8,8 @@ Check these for anything that slipped through.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
+| [Werkstudent Projektmanagement Marinekommunikationssysteme (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-projektmanagement-marinekommunikationssysteme-m-w-d_251563-1739649.html) | Rohde & Schwarz | 2026-12-28 | no topic matched |
+| [Werkstudent EU Contract Management und Commercial Support (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-eu-contract-management-und-commercial-support-m-w-d_251563-1739648.html) | Rohde & Schwarz | 2026-12-28 | no topic matched |
 | [Werkstudent im Bereich Open Source Intelligence (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-im-bereich-open-source-intelligence-m-w-d_251563-1739137.html) | Rohde & Schwarz | 2026-12-23 | no topic matched |
 | [Werkstudent Bid Management / Business Development (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-bid-management-business-development-m-w-d_251563-1739138.html) | Rohde & Schwarz | 2026-12-23 | no topic matched |
 | [Praktikant/Werkstudent Founder's Associate (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/praktikant-werkstudent-founder-s-associate-m-w-d_251563-1739139.html) | Rohde & Schwarz | 2026-12-23 | no topic matched |
@@ -28,13 +30,11 @@ Check these for anything that slipped through.
 | [Werkstudent Strategy and Business Development (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-strategy-and-business-development-m-w-d_251563-1732940.html) | Rohde & Schwarz | 2026-12-10 | no topic matched |
 | [Werkstudent Operations Controlling (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-operations-controlling-m-w-d_251563-1733000.html) | Rohde & Schwarz | 2026-12-10 | no topic matched |
 | [Werkstudent IT Secure Network Technologie (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-it-secure-network-technologie-m-w-d_251563-1732931.html) | Rohde & Schwarz | 2026-12-10 | no topic matched |
-| [Werkstudent Grafikdesign (w/m/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-grafikdesign-w-m-d_251563-1732930.html) | Rohde & Schwarz | 2026-12-10 | no topic matched |
 | [Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE](https://jobs.apple.com/en-us/details/200689711-1731/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte) | Apple | 2026-12-10 | no topic matched |
 | [Internship - Digital Transformation & Change Management (f/m/div)](https://jobs.infineon.com/careers/job/563808972536824) | Infineon | 2026-12-10 | no topic matched |
 | [Werkstudent Corporate Supply Chain (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-corporate-supply-chain-m-w-d_251563-1731781.html) | Rohde & Schwarz | 2026-12-08 | no topic matched |
 | [Praktikant HR Digitalisierung & Administrativer Support (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/praktikant-hr-digitalisierung-administrativer-support-m-w-d_251563-1731780.html) | Rohde & Schwarz | 2026-12-08 | no topic matched |
 | [Internship - Modem Functional Test - Wireless Technologies & Ecosystems](https://jobs.apple.com/en-us/details/200688136-1731/internship-modem-functional-test-wireless-technologies-ecosystems) | Apple | 2026-12-07 | no topic matched |
-| [Werkstudent für die Unterstützung im technischen Projektmanagement (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-fuer-die-unterstuetzung-im-technischen-projektmanagement-m-w-d_251563-1730177.html) | Rohde & Schwarz | 2026-12-04 | no topic matched |
 | [Werkstudent Product Management Airborne Communications (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-product-management-airborne-communications-m-w-d_251563-1730176.html) | Rohde & Schwarz | 2026-12-04 | no topic matched |
 | [Werkstudent im Bereich DC Power Supplies und Meter (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-im-bereich-dc-power-supplies-und-meter-m-w-d_251563-1727488.html) | Rohde & Schwarz | 2026-12-03 | no topic matched |
 | [Werkstudent Marketing & Events (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-marketing-events-m-w-d_251563-1726528.html) | Rohde & Schwarz | 2026-12-02 | no topic matched |
@@ -46,7 +46,6 @@ Check these for anything that slipped through.
 | [Working Student - Test Automation (f/m/div)](https://jobs.infineon.com/careers/job/563808972398954) | Infineon | 2026-11-24 | no topic matched |
 | [Intern EMC Software Development (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/intern-emc-software-development-m-f-d_251563-1723712.html) | Rohde & Schwarz | 2026-11-23 | no topic matched |
 | [Working Student - Go-To-Market Tools for MOTIX Products (f/m/div)](https://jobs.infineon.com/careers/job/563808972195251) | Infineon | 2026-11-18 | no topic matched |
-| [FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany](https://careers.qualcomm.com/careers/job/446722003217) | Qualcomm | 2026-11-12 | no topic matched |
 | [Werkstudent Analoge Hardwareentwicklung Oszilloskope (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-analoge-hardwareentwicklung-oszilloskope-m-w-d_251563-1718082.html) | Rohde & Schwarz | 2026-11-11 | no topic matched |
 | [Working Student Application Governance, Tools & Collaboration (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/working-student-application-governance-tools-collaboration-m-f-d_251563-1710592.html) | Rohde & Schwarz | 2026-10-30 | no topic matched |
 | [Working Student Technical Sales ATC (m/f/d)](https://www.rohde-schwarz.com/us/career/jobs/working-student-technical-sales-atc-m-f-d_251563-1706112.html) | Rohde & Schwarz | 2026-10-22 | no topic matched |
@@ -132,10 +131,10 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
-| [DE-Technical Specialist (m/f/d)](https://jobs.apple.com/en-us/details/114438207/de-technical-specialist-m-f-d) | Apple | 2026-12-29 | not a student job |
-| [DE-Operations Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438037/de-operations-expert-m-f-d) | Apple | 2026-12-29 | not a student job |
-| [DE-Business Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d) | Apple | 2026-12-29 | not a student job |
-| [DE - Specialist](https://jobs.apple.com/en-us/details/114438043/de-specialist) | Apple | 2026-12-29 | not a student job |
+| [DE-Technical Specialist (m/f/d)](https://jobs.apple.com/en-us/details/114438207/de-technical-specialist-m-f-d) | Apple | 2026-12-30 | not a student job |
+| [DE-Operations Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438037/de-operations-expert-m-f-d) | Apple | 2026-12-30 | not a student job |
+| [DE-Business Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d) | Apple | 2026-12-30 | not a student job |
+| [DE - Specialist](https://jobs.apple.com/en-us/details/114438043/de-specialist) | Apple | 2026-12-30 | not a student job |
 | [Cellular RF Transmitter Systems Engineer (m/f/d)](https://jobs.apple.com/en-us/details/200701580-1731/cellular-rf-transmitter-systems-engineer-m-f-d) | Apple | 2026-12-18 | not a student job |
 | [SoC Physical Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200694487-1731/soc-physical-design-engineer-m-f-d) | Apple | 2026-12-15 | not a student job |
 | [Experienced Power/EMIR Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200655452-1731/experienced-power-emir-design-engineer-m-f-d) | Apple | 2026-12-14 | not a student job |
@@ -328,8 +327,8 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
-| [Lead Application Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/Lead-Application-Engineer_R57238) | Cadence | 2026-12-08 | not a student job |
-| [Principal Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/Principal-Design-Engineer_R54971) | Cadence | 2026-11-30 | not a student job |
+| [Lead Application Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/Lead-Application-Engineer_R57238) | Cadence | 2026-12-09 | not a student job |
+| [Principal Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/Principal-Design-Engineer_R54971) | Cadence | 2026-12-01 | not a student job |
 | [Product Marketing Director (Business Development Cloud)](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BRACKNELL-03/Product-Marketing-Director--Business-Development-Cloud-_R57257-2) | Cadence | 2026-11-27 | not a student job |
 | [Staff Network Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/IT--Staff-Systems-Engineer_R47056) | Cadence | 2026-11-25 | not a student job |
 | [RF/MW Field Applications Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/RF-MW-Principal-Field-Applications-Engineer_R56640) | Cadence | 2026-11-21 | not a student job |

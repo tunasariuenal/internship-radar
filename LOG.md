@@ -6,16 +6,48 @@ What each run read, newest first (last 30 runs, times in UTC). The full history 
 
 | Company | Runs read | Last read | Last problem |
 |---|---|---|---|
-| Infineon | 15 of 15 | 2026-12-29 07:57 | - |
-| Apple | 15 of 15 | 2026-12-29 07:57 | - |
-| NXP | 15 of 15 | 2026-12-29 07:57 | - |
-| Intel | 11 of 15 | 2026-12-29 07:57 | 2026-12-27 21:23: HTTPError: HTTP Error 429: Too Many Requests |
-| Renesas | 15 of 15 | 2026-12-29 07:57 | - |
-| Rohde & Schwarz | 8 of 16 | 2026-12-28 08:10 | 2026-12-29 14:15: URLError: \<urlopen error timed out\> |
-| Synopsys | 12 of 15 | 2026-12-29 07:57 | 2026-12-27 07:38: RuntimeError: incomplete list, got 5 of 6 jobs |
-| Cadence | 14 of 15 | 2026-12-29 07:57 | 2026-12-26 07:39: JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Texas Instruments | 15 of 15 | 2026-12-29 07:57 | - |
-| Qualcomm | 15 of 15 | 2026-12-29 07:57 | - |
+| Infineon | 16 of 16 | 2026-12-30 07:53 | - |
+| Apple | 16 of 16 | 2026-12-30 07:53 | - |
+| NXP | 16 of 16 | 2026-12-30 07:53 | - |
+| Intel | 12 of 16 | 2026-12-30 07:53 | 2026-12-27 21:23: HTTPError: HTTP Error 429: Too Many Requests |
+| Renesas | 16 of 16 | 2026-12-30 07:53 | - |
+| Rohde & Schwarz | 9 of 17 | 2026-12-30 07:53 | 2026-12-29 14:15: URLError: \<urlopen error timed out\> |
+| Synopsys | 13 of 16 | 2026-12-30 07:53 | 2026-12-27 07:38: RuntimeError: incomplete list, got 5 of 6 jobs |
+| Cadence | 15 of 16 | 2026-12-30 07:53 | 2026-12-26 07:39: JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Texas Instruments | 16 of 16 | 2026-12-30 07:53 | - |
+| Qualcomm | 16 of 16 | 2026-12-30 07:53 | - |
+
+## 2026-12-30 07:53: 10 of 10 sites read
+
+| Company | Read | New | Reopened | Still open | Closed |
+|---|---|---|---|---|---|
+| Apple | yes | 0 | 0 | 77 | 0 |
+| Cadence | yes | 0 | 0 | 5 | 0 |
+| Infineon | yes | 0 | 0 | 59 | 0 |
+| Intel | yes | 0 | 0 | 2 | 0 |
+| NXP | yes | 0 | 0 | 41 | 0 |
+| Qualcomm | yes | 0 | 0 | 15 | 1 |
+| Renesas | yes | 0 | 0 | 4 | 0 |
+| Rohde & Schwarz | yes | 2 | 0 | 68 | 2 |
+| Synopsys | yes | 0 | 0 | 6 | 0 |
+| Texas Instruments | yes | 0 | 0 | 11 | 0 |
+
+<details>
+<summary>New jobs (2)</summary>
+
+- Rohde & Schwarz: [Werkstudent EU Contract Management und Commercial Support (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-eu-contract-management-und-commercial-support-m-w-d_251563-1739648.html)
+- Rohde & Schwarz: [Werkstudent Projektmanagement Marinekommunikationssysteme (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-projektmanagement-marinekommunikationssysteme-m-w-d_251563-1739649.html)
+
+</details>
+
+<details>
+<summary>Closed jobs (3)</summary>
+
+- Qualcomm: [FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany](https://careers.qualcomm.com/careers/job/446722003217)
+- Rohde & Schwarz: [Werkstudent für die Unterstützung im technischen Projektmanagement (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-fuer-die-unterstuetzung-im-technischen-projektmanagement-m-w-d_251563-1730177.html)
+- Rohde & Schwarz: [Werkstudent Grafikdesign (w/m/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-grafikdesign-w-m-d_251563-1732930.html)
+
+</details>
 
 ## 2026-12-29 14:15: 0 of 1 sites read
 

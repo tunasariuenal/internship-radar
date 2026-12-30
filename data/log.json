@@ -1482,5 +1482,88 @@
    }
   },
   "time": "2026-12-29 14:15"
+ },
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 77
+   },
+   "Cadence": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 5
+   },
+   "Infineon": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 59
+   },
+   "Intel": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 2
+   },
+   "NXP": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 41
+   },
+   "Qualcomm": {
+    "closed": [
+     "Qualcomm:446722003217"
+    ],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 15
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 4
+   },
+   "Rohde & Schwarz": {
+    "closed": [
+     "Rohde & Schwarz:1730177",
+     "Rohde & Schwarz:1732930"
+    ],
+    "new": [
+     "Rohde & Schwarz:1739648",
+     "Rohde & Schwarz:1739649"
+    ],
+    "read": true,
+    "reopened": [],
+    "still_open": 68
+   },
+   "Synopsys": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 6
+   },
+   "Texas Instruments": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 11
+   }
+  },
+  "time": "2026-12-30 07:53"
  }
 ]
