@@ -2,51 +2,51 @@
  "Apple": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2026-12-30 07:53"
+  "last_ok": "2026-12-31 07:55"
  },
  "Cadence": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2026-12-30 07:53"
+  "last_ok": "2026-12-31 07:55"
  },
  "Infineon": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2026-12-30 07:53"
+  "last_ok": "2026-12-31 07:55"
  },
  "Intel": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2026-12-30 07:53"
+  "last_ok": "2026-12-31 07:55"
  },
  "NXP": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2026-12-30 07:53"
+  "last_ok": "2026-12-31 07:55"
  },
  "Qualcomm": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2026-12-30 07:53"
+  "last_ok": "2026-12-31 07:55"
  },
  "Renesas": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2026-12-30 07:53"
+  "last_ok": "2026-12-31 07:55"
  },
  "Rohde & Schwarz": {
-  "error": null,
-  "failing_since": null,
+  "error": "URLError: <urlopen error timed out>",
+  "failing_since": "2026-12-31 07:55",
   "last_ok": "2026-12-30 07:53"
  },
  "Synopsys": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2026-12-30 07:53"
+  "last_ok": "2026-12-31 07:55"
  },
  "Texas Instruments": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2026-12-30 07:53"
+  "last_ok": "2026-12-31 07:55"
  }
 }

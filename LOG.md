@@ -6,16 +6,40 @@ What each run read, newest first (last 30 runs, times in UTC). The full history 
 
 | Company | Runs read | Last read | Last problem |
 |---|---|---|---|
-| Infineon | 16 of 16 | 2026-12-30 07:53 | - |
-| Apple | 16 of 16 | 2026-12-30 07:53 | - |
-| NXP | 16 of 16 | 2026-12-30 07:53 | - |
-| Intel | 12 of 16 | 2026-12-30 07:53 | 2026-12-27 21:23: HTTPError: HTTP Error 429: Too Many Requests |
-| Renesas | 16 of 16 | 2026-12-30 07:53 | - |
-| Rohde & Schwarz | 9 of 17 | 2026-12-30 07:53 | 2026-12-29 14:15: URLError: \<urlopen error timed out\> |
-| Synopsys | 13 of 16 | 2026-12-30 07:53 | 2026-12-27 07:38: RuntimeError: incomplete list, got 5 of 6 jobs |
-| Cadence | 15 of 16 | 2026-12-30 07:53 | 2026-12-26 07:39: JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Texas Instruments | 16 of 16 | 2026-12-30 07:53 | - |
-| Qualcomm | 16 of 16 | 2026-12-30 07:53 | - |
+| Infineon | 17 of 17 | 2026-12-31 07:55 | - |
+| Apple | 17 of 17 | 2026-12-31 07:55 | - |
+| NXP | 17 of 17 | 2026-12-31 07:55 | - |
+| Intel | 13 of 17 | 2026-12-31 07:55 | 2026-12-27 21:23: HTTPError: HTTP Error 429: Too Many Requests |
+| Renesas | 17 of 17 | 2026-12-31 07:55 | - |
+| Rohde & Schwarz | 9 of 18 | 2026-12-30 07:53 | 2026-12-31 07:55: URLError: \<urlopen error timed out\> |
+| Synopsys | 14 of 17 | 2026-12-31 07:55 | 2026-12-27 07:38: RuntimeError: incomplete list, got 5 of 6 jobs |
+| Cadence | 16 of 17 | 2026-12-31 07:55 | 2026-12-26 07:39: JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Texas Instruments | 17 of 17 | 2026-12-31 07:55 | - |
+| Qualcomm | 17 of 17 | 2026-12-31 07:55 | - |
+
+## 2026-12-31 07:55: 9 of 10 sites read
+
+| Company | Read | New | Reopened | Still open | Closed |
+|---|---|---|---|---|---|
+| Apple | yes | 0 | 0 | 75 | 2 |
+| Cadence | yes | 0 | 0 | 5 | 0 |
+| Infineon | yes | 0 | 0 | 58 | 1 |
+| Intel | yes | 0 | 0 | 2 | 0 |
+| NXP | yes | 0 | 0 | 41 | 0 |
+| Qualcomm | yes | 0 | 0 | 15 | 0 |
+| Renesas | yes | 0 | 0 | 4 | 0 |
+| Rohde & Schwarz | **NO**: URLError: \<urlopen error timed out\> | - | - | - | - |
+| Synopsys | yes | 0 | 0 | 6 | 0 |
+| Texas Instruments | yes | 0 | 0 | 11 | 0 |
+
+<details>
+<summary>Closed jobs (3)</summary>
+
+- Apple: [Analog IC Product Engineer (m/f/d)](https://jobs.apple.com/en-us/details/200688192-1731/analog-ic-product-engineer-m-f-d)
+- Apple: [Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE](https://jobs.apple.com/en-us/details/200689711-1731/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte)
+- Infineon: [Master Thesis - Real Time Signal Processing for Embedded Systems (f/m/div)](https://jobs.infineon.com/careers/job/563808972544917)
+
+</details>
 
 ## 2026-12-30 07:53: 10 of 10 sites read
 
@@ -549,7 +573,7 @@ What each run read, newest first (last 30 runs, times in UTC). The full history 
 - Infineon: [Working Student – External Wafer Manufacturing Data Analysis and Visualization (f/m/div)](https://jobs.infineon.com/careers/job/563808972561572)
 - Intel: [Lab Operations Manager (f/m/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Lab-Operations-Manager--f-m-d-_JR0288047-1)
 - Intel: [Research Scientist Intern - Graphics, ML (m/f/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481)
-- Intel: [HPC Customer Workload Optimization Engineer (f/m/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/HPC-Customer-Workload-Optimization-Engineer--f-m-d-_JR0289998)
+- Intel: [HPC Customer Workload Optimization Engineer (f/m/d) (Fixed-Term)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/HPC-Customer-Workload-Optimization-Engineer--f-m-d-_JR0289998)
 - NXP: [Applying for candidate database TrustMotion part of NXP](https://nxp.myworkdayjobs.com/careers/job/Novi-Sad/Applying-for-candidate-database-TTTech-Auto-part-of-NXP_R-10060967)
 - NXP: [EMC Engineer (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/EMC-Engineer--f-m-d-_R-10061511)
 - NXP: [Global Key Account Manager Automotive Aumovio (f/m/d)](https://nxp.myworkdayjobs.com/careers/job/Munich/Global-Key-Account-Manager--f-m-d-_R-10063314)

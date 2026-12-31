@@ -30,7 +30,6 @@ Check these for anything that slipped through.
 | [Werkstudent Strategy and Business Development (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-strategy-and-business-development-m-w-d_251563-1732940.html) | Rohde & Schwarz | 2026-12-10 | no topic matched |
 | [Werkstudent Operations Controlling (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-operations-controlling-m-w-d_251563-1733000.html) | Rohde & Schwarz | 2026-12-10 | no topic matched |
 | [Werkstudent IT Secure Network Technologie (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-it-secure-network-technologie-m-w-d_251563-1732931.html) | Rohde & Schwarz | 2026-12-10 | no topic matched |
-| [Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE](https://jobs.apple.com/en-us/details/200689711-1731/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte) | Apple | 2026-12-10 | no topic matched |
 | [Internship - Digital Transformation & Change Management (f/m/div)](https://jobs.infineon.com/careers/job/563808972536824) | Infineon | 2026-12-10 | no topic matched |
 | [Werkstudent Corporate Supply Chain (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-corporate-supply-chain-m-w-d_251563-1731781.html) | Rohde & Schwarz | 2026-12-08 | no topic matched |
 | [Praktikant HR Digitalisierung & Administrativer Support (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/praktikant-hr-digitalisierung-administrativer-support-m-w-d_251563-1731780.html) | Rohde & Schwarz | 2026-12-08 | no topic matched |
@@ -75,7 +74,6 @@ Full-time roles, theses and school programmes.
 | [Senior Staff Engineer Field Application Engineering (f/m/div)](https://jobs.infineon.com/careers/job/563808971882901) | Infineon | 2026-12-21 | not a student job |
 | [Senior Manager Product Management (f/m/div)](https://jobs.infineon.com/careers/job/563808972374820) | Infineon | 2026-12-17 | not a student job |
 | [Principal Engineer Product Platform Architecture (f/m/div)](https://jobs.infineon.com/careers/job/563808972502149) | Infineon | 2026-12-16 | not a student job |
-| [Master Thesis - Real Time Signal Processing for Embedded Systems (f/m/div)](https://jobs.infineon.com/careers/job/563808972544917) | Infineon | 2026-12-11 | thesis |
 | [Senior Staff Engineer S&OP Planning system and Optimization (f/m/div)](https://jobs.infineon.com/careers/job/563808972512908) | Infineon | 2026-12-10 | not a student job |
 | [Senior Staff Engineer Electrostatic Discharge Solutions (f/m/div)](https://jobs.infineon.com/careers/job/563808972492325) | Infineon | 2026-12-09 | not a student job |
 | [Senior Staff Engineer Digital Design (f/m/div)](https://jobs.infineon.com/careers/job/563808972332940) | Infineon | 2026-12-09 | not a student job |
@@ -131,10 +129,10 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
-| [DE-Technical Specialist (m/f/d)](https://jobs.apple.com/en-us/details/114438207/de-technical-specialist-m-f-d) | Apple | 2026-12-30 | not a student job |
-| [DE-Operations Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438037/de-operations-expert-m-f-d) | Apple | 2026-12-30 | not a student job |
-| [DE-Business Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d) | Apple | 2026-12-30 | not a student job |
-| [DE - Specialist](https://jobs.apple.com/en-us/details/114438043/de-specialist) | Apple | 2026-12-30 | not a student job |
+| [DE-Technical Specialist (m/f/d)](https://jobs.apple.com/en-us/details/114438207/de-technical-specialist-m-f-d) | Apple | 2026-12-31 | not a student job |
+| [DE-Operations Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438037/de-operations-expert-m-f-d) | Apple | 2026-12-31 | not a student job |
+| [DE-Business Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d) | Apple | 2026-12-31 | not a student job |
+| [DE - Specialist](https://jobs.apple.com/en-us/details/114438043/de-specialist) | Apple | 2026-12-31 | not a student job |
 | [Cellular RF Transmitter Systems Engineer (m/f/d)](https://jobs.apple.com/en-us/details/200701580-1731/cellular-rf-transmitter-systems-engineer-m-f-d) | Apple | 2026-12-18 | not a student job |
 | [SoC Physical Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200694487-1731/soc-physical-design-engineer-m-f-d) | Apple | 2026-12-15 | not a student job |
 | [Experienced Power/EMIR Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200655452-1731/experienced-power-emir-design-engineer-m-f-d) | Apple | 2026-12-14 | not a student job |
@@ -163,7 +161,6 @@ Full-time roles, theses and school programmes.
 | [Experienced SoC Digital Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200690953-1731/experienced-soc-digital-design-engineer-m-f-d) | Apple | 2026-10-22 | not a student job |
 | [Early Career - SoC Digital Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200690954-1731/early-career-soc-digital-design-engineer-m-f-d) | Apple | 2026-10-22 | not a student job |
 | [Software Developer (Tools & Automation - Cellular) (m/f/d)](https://jobs.apple.com/en-us/details/200688696-1731/software-developer-tools-automation-cellular-m-f-d) | Apple | 2026-10-13 | not a student job |
-| [Analog IC Product Engineer (m/f/d)](https://jobs.apple.com/en-us/details/200688192-1731/analog-ic-product-engineer-m-f-d) | Apple | 2026-10-12 | not a student job |
 | [Experienced AMS Design Verification Engineer (m/f/d)](https://jobs.apple.com/en-us/details/200687940-1731/experienced-ams-design-verification-engineer-m-f-d) | Apple | 2026-10-08 | not a student job |
 | [Experienced ESD Engineer (m/f/d)](https://jobs.apple.com/en-us/details/200687704-1731/experienced-esd-engineer-m-f-d) | Apple | 2026-10-07 | not a student job |
 | [Early Career Analog Mixed-Signal Modeling Software Engineer (m/f/d)](https://jobs.apple.com/en-us/details/200687414-1731/early-career-analog-mixed-signal-modeling-software-engineer-m-f-d) | Apple | 2026-10-06 | not a student job |
@@ -248,7 +245,7 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
-| [HPC Customer Workload Optimization Engineer (f/m/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/HPC-Customer-Workload-Optimization-Engineer--f-m-d-_JR0289998) | Intel | 2026-12-19 | not a student job |
+| [HPC Customer Workload Optimization Engineer (f/m/d) (Fixed-Term)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/HPC-Customer-Workload-Optimization-Engineer--f-m-d-_JR0289998) | Intel | 2026-12-31 | not a student job |
 
 </details>
 
@@ -327,7 +324,7 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
-| [Lead Application Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/Lead-Application-Engineer_R57238) | Cadence | 2026-12-09 | not a student job |
+| [Lead Application Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/Lead-Application-Engineer_R57238) | Cadence | 2026-12-08 | not a student job |
 | [Principal Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/Principal-Design-Engineer_R54971) | Cadence | 2026-12-01 | not a student job |
 | [Product Marketing Director (Business Development Cloud)](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BRACKNELL-03/Product-Marketing-Director--Business-Development-Cloud-_R57257-2) | Cadence | 2026-11-27 | not a student job |
 | [Staff Network Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/IT--Staff-Systems-Engineer_R47056) | Cadence | 2026-11-25 | not a student job |
