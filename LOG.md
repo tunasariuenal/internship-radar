@@ -11,11 +11,17 @@ What each run read, newest first (last 30 runs, times in UTC). The full history 
 | NXP | 17 of 17 | 2026-12-31 07:55 | - |
 | Intel | 13 of 17 | 2026-12-31 07:55 | 2026-12-27 21:23: HTTPError: HTTP Error 429: Too Many Requests |
 | Renesas | 17 of 17 | 2026-12-31 07:55 | - |
-| Rohde & Schwarz | 9 of 18 | 2026-12-30 07:53 | 2026-12-31 07:55: URLError: \<urlopen error timed out\> |
+| Rohde & Schwarz | 9 of 19 | 2026-12-30 07:53 | 2026-12-31 14:17: URLError: \<urlopen error timed out\> |
 | Synopsys | 14 of 17 | 2026-12-31 07:55 | 2026-12-27 07:38: RuntimeError: incomplete list, got 5 of 6 jobs |
 | Cadence | 16 of 17 | 2026-12-31 07:55 | 2026-12-26 07:39: JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Texas Instruments | 17 of 17 | 2026-12-31 07:55 | - |
 | Qualcomm | 17 of 17 | 2026-12-31 07:55 | - |
+
+## 2026-12-31 14:17: 0 of 1 sites read
+
+| Company | Read | New | Reopened | Still open | Closed |
+|---|---|---|---|---|---|
+| Rohde & Schwarz | **NO**: URLError: \<urlopen error timed out\> | - | - | - | - |
 
 ## 2026-12-31 07:55: 9 of 10 sites read
 
