@@ -8,6 +8,7 @@ Check these for anything that slipped through.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
+| [Werkstudent Exportkontrolle (Operations / Antragstellung) (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-exportkontrolle-operations-antragstellung-m-w-d_251563-1740736.html) | Rohde & Schwarz | 2026-12-30 | no topic matched |
 | [Werkstudent Projektmanagement Marinekommunikationssysteme (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-projektmanagement-marinekommunikationssysteme-m-w-d_251563-1739649.html) | Rohde & Schwarz | 2026-12-28 | no topic matched |
 | [Werkstudent EU Contract Management und Commercial Support (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-eu-contract-management-und-commercial-support-m-w-d_251563-1739648.html) | Rohde & Schwarz | 2026-12-28 | no topic matched |
 | [Werkstudent im Bereich Open Source Intelligence (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-im-bereich-open-source-intelligence-m-w-d_251563-1739137.html) | Rohde & Schwarz | 2026-12-23 | no topic matched |
@@ -129,10 +130,11 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
-| [DE-Technical Specialist (m/f/d)](https://jobs.apple.com/en-us/details/114438207/de-technical-specialist-m-f-d) | Apple | 2026-12-31 | not a student job |
-| [DE-Operations Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438037/de-operations-expert-m-f-d) | Apple | 2026-12-31 | not a student job |
-| [DE-Business Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d) | Apple | 2026-12-31 | not a student job |
-| [DE - Specialist](https://jobs.apple.com/en-us/details/114438043/de-specialist) | Apple | 2026-12-31 | not a student job |
+| [DE-Technical Specialist (m/f/d)](https://jobs.apple.com/en-us/details/114438207/de-technical-specialist-m-f-d) | Apple | 2027-01-01 | not a student job |
+| [DE-Operations Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438037/de-operations-expert-m-f-d) | Apple | 2027-01-01 | not a student job |
+| [DE-Business Expert (m/f/d)](https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d) | Apple | 2027-01-01 | not a student job |
+| [DE - Specialist](https://jobs.apple.com/en-us/details/114438043/de-specialist) | Apple | 2027-01-01 | not a student job |
+| [SoC Physical Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200703391-1731/soc-physical-design-engineer-m-f-d) | Apple | 2026-12-31 | not a student job |
 | [Cellular RF Transmitter Systems Engineer (m/f/d)](https://jobs.apple.com/en-us/details/200701580-1731/cellular-rf-transmitter-systems-engineer-m-f-d) | Apple | 2026-12-18 | not a student job |
 | [SoC Physical Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200694487-1731/soc-physical-design-engineer-m-f-d) | Apple | 2026-12-15 | not a student job |
 | [Experienced Power/EMIR Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200655452-1731/experienced-power-emir-design-engineer-m-f-d) | Apple | 2026-12-14 | not a student job |
@@ -179,7 +181,6 @@ Full-time roles, theses and school programmes.
 | [Camera Mixed-Signal IC Validation Engineer - Camera Hardware (m/f/d)](https://jobs.apple.com/en-us/details/200681419-1731/camera-mixed-signal-ic-validation-engineer-camera-hardware-m-f-d) | Apple | 2026-09-02 | not a student job |
 | [Design Verification Engineer for Cellular Baseband (m/f/d)](https://jobs.apple.com/en-us/details/200679163-1731/design-verification-engineer-for-cellular-baseband-m-f-d) | Apple | 2026-09-01 | not a student job |
 | [Virtual Prototyping Specialist – RF embedded systems (m/f/d)](https://jobs.apple.com/en-us/details/200679625-1731/virtual-prototyping-specialist-rf-embedded-systems-m-f-d) | Apple | 2026-08-31 | not a student job |
-| [Hardware Engineering Program Manager (m/f/d)](https://jobs.apple.com/en-us/details/200679831-1731/hardware-engineering-program-manager-m-f-d) | Apple | 2026-08-25 | not a student job |
 | [eCommerce Specialist - DACH](https://jobs.apple.com/en-us/details/200677053-1731/ecommerce-specialist-dach) | Apple | 2026-08-11 | not a student job |
 | [SoC Digital Verification Engineer (m/f/d)](https://jobs.apple.com/en-us/details/200669121-1731/soc-digital-verification-engineer-m-f-d) | Apple | 2026-06-18 | not a student job |
 | [SoC Physical Design Verification Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200661327-1731/soc-physical-design-verification-engineer-m-f-d) | Apple | 2026-05-04 | not a student job |
@@ -266,6 +267,13 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
+| [Technical Sales Manager Space (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/technical-sales-manager-space-m-w-d_251563-1740675.html) | Rohde & Schwarz | not given | not a student job |
+| [Systems Engineer Verification & Validation SATCOM (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/systems-engineer-verification-validation-satcom-m-w-d_251563-1740674.html) | Rohde & Schwarz | not given | not a student job |
+| [Systems Engineer SATCOM (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/systems-engineer-satcom-m-w-d_251563-1740676.html) | Rohde & Schwarz | not given | not a student job |
+| [Lead Signal Processing Hardware Engineer Space (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/lead-signal-processing-hardware-engineer-space-m-w-d_251563-1740679.html) | Rohde & Schwarz | not given | not a student job |
+| [Lead Signal Processing Engineer SIGINT (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/lead-signal-processing-engineer-sigint-m-w-d_251563-1740677.html) | Rohde & Schwarz | not given | not a student job |
+| [Lead Signal Processing Architect Space (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/lead-signal-processing-architect-space-m-w-d_251563-1740678.html) | Rohde & Schwarz | not given | not a student job |
+| [Commercial Manager Order Processing Customer Projects (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/commercial-manager-order-processing-customer-projects-m-w-d_251563-1740673.html) | Rohde & Schwarz | not given | not a student job |
 | [Vice President Maritime Systems (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/vice-president-maritime-systems-m-w-d_251563-1738560.html) | Rohde & Schwarz | not given | not a student job |
 | [Vice President Land Systems (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/vice-president-land-systems-m-w-d_251563-1738561.html) | Rohde & Schwarz | not given | not a student job |
 | [Head of Material & Supplier Quality - Production Material (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/head-of-material-supplier-quality-production-material-m-w-d_251563-1707521.html) | Rohde & Schwarz | not given | not a student job |
@@ -324,7 +332,7 @@ Full-time roles, theses and school programmes.
 
 | Job | Company | Posted | Why skipped |
 |---|---|---|---|
-| [Lead Application Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/Lead-Application-Engineer_R57238) | Cadence | 2026-12-08 | not a student job |
+| [Lead Application Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/Lead-Application-Engineer_R57238) | Cadence | 2026-12-09 | not a student job |
 | [Principal Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/Principal-Design-Engineer_R54971) | Cadence | 2026-12-01 | not a student job |
 | [Product Marketing Director (Business Development Cloud)](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BRACKNELL-03/Product-Marketing-Director--Business-Development-Cloud-_R57257-2) | Cadence | 2026-11-27 | not a student job |
 | [Staff Network Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-01-MUNICH/IT--Staff-Systems-Engineer_R47056) | Cadence | 2026-11-25 | not a student job |

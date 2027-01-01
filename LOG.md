@@ -6,16 +6,53 @@ What each run read, newest first (last 30 runs, times in UTC). The full history 
 
 | Company | Runs read | Last read | Last problem |
 |---|---|---|---|
-| Infineon | 17 of 17 | 2026-12-31 07:55 | - |
-| Apple | 17 of 17 | 2026-12-31 07:55 | - |
-| NXP | 17 of 17 | 2026-12-31 07:55 | - |
-| Intel | 13 of 17 | 2026-12-31 07:55 | 2026-12-27 21:23: HTTPError: HTTP Error 429: Too Many Requests |
-| Renesas | 17 of 17 | 2026-12-31 07:55 | - |
-| Rohde & Schwarz | 9 of 19 | 2026-12-30 07:53 | 2026-12-31 14:17: URLError: \<urlopen error timed out\> |
-| Synopsys | 14 of 17 | 2026-12-31 07:55 | 2026-12-27 07:38: RuntimeError: incomplete list, got 5 of 6 jobs |
-| Cadence | 16 of 17 | 2026-12-31 07:55 | 2026-12-26 07:39: JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Texas Instruments | 17 of 17 | 2026-12-31 07:55 | - |
-| Qualcomm | 17 of 17 | 2026-12-31 07:55 | - |
+| Infineon | 18 of 18 | 2027-01-01 07:56 | - |
+| Apple | 18 of 18 | 2027-01-01 07:56 | - |
+| NXP | 18 of 18 | 2027-01-01 07:56 | - |
+| Intel | 14 of 18 | 2027-01-01 07:56 | 2026-12-27 21:23: HTTPError: HTTP Error 429: Too Many Requests |
+| Renesas | 18 of 18 | 2027-01-01 07:56 | - |
+| Rohde & Schwarz | 10 of 20 | 2027-01-01 07:56 | 2026-12-31 14:17: URLError: \<urlopen error timed out\> |
+| Synopsys | 15 of 18 | 2027-01-01 07:56 | 2026-12-27 07:38: RuntimeError: incomplete list, got 5 of 6 jobs |
+| Cadence | 17 of 18 | 2027-01-01 07:56 | 2026-12-26 07:39: JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Texas Instruments | 18 of 18 | 2027-01-01 07:56 | - |
+| Qualcomm | 18 of 18 | 2027-01-01 07:56 | - |
+
+## 2027-01-01 07:56: 10 of 10 sites read
+
+| Company | Read | New | Reopened | Still open | Closed |
+|---|---|---|---|---|---|
+| Apple | yes | 1 | 0 | 74 | 1 |
+| Cadence | yes | 0 | 0 | 5 | 0 |
+| Infineon | yes | 0 | 0 | 58 | 0 |
+| Intel | yes | 0 | 0 | 2 | 0 |
+| NXP | yes | 0 | 0 | 41 | 0 |
+| Qualcomm | yes | 0 | 0 | 15 | 0 |
+| Renesas | yes | 0 | 0 | 4 | 0 |
+| Rohde & Schwarz | yes | 8 | 0 | 70 | 0 |
+| Synopsys | yes | 0 | 0 | 6 | 0 |
+| Texas Instruments | yes | 0 | 0 | 11 | 0 |
+
+<details>
+<summary>New jobs (9)</summary>
+
+- Apple: [SoC Physical Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200703391-1731/soc-physical-design-engineer-m-f-d)
+- Rohde & Schwarz: [Commercial Manager Order Processing Customer Projects (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/commercial-manager-order-processing-customer-projects-m-w-d_251563-1740673.html)
+- Rohde & Schwarz: [Systems Engineer Verification & Validation SATCOM (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/systems-engineer-verification-validation-satcom-m-w-d_251563-1740674.html)
+- Rohde & Schwarz: [Technical Sales Manager Space (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/technical-sales-manager-space-m-w-d_251563-1740675.html)
+- Rohde & Schwarz: [Systems Engineer SATCOM (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/systems-engineer-satcom-m-w-d_251563-1740676.html)
+- Rohde & Schwarz: [Lead Signal Processing Engineer SIGINT (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/lead-signal-processing-engineer-sigint-m-w-d_251563-1740677.html)
+- Rohde & Schwarz: [Lead Signal Processing Architect Space (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/lead-signal-processing-architect-space-m-w-d_251563-1740678.html)
+- Rohde & Schwarz: [Lead Signal Processing Hardware Engineer Space (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/lead-signal-processing-hardware-engineer-space-m-w-d_251563-1740679.html)
+- Rohde & Schwarz: [Werkstudent Exportkontrolle (Operations / Antragstellung) (m/w/d)](https://www.rohde-schwarz.com/us/career/jobs/werkstudent-exportkontrolle-operations-antragstellung-m-w-d_251563-1740736.html)
+
+</details>
+
+<details>
+<summary>Closed jobs (1)</summary>
+
+- Apple: [Hardware Engineering Program Manager (m/f/d)](https://jobs.apple.com/en-us/details/200679831-1731/hardware-engineering-program-manager-m-f-d)
+
+</details>
 
 ## 2026-12-31 14:17: 0 of 1 sites read
 

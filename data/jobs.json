@@ -9,7 +9,7 @@
   "notified": null,
   "older": false,
   "open": true,
-  "posted": "2026-12-31",
+  "posted": "2027-01-01",
   "reason": "not a student job",
   "student": false,
   "title": "DE-Business Expert (m/f/d)",
@@ -25,7 +25,7 @@
   "notified": null,
   "older": false,
   "open": true,
-  "posted": "2026-12-31",
+  "posted": "2027-01-01",
   "reason": "not a student job",
   "student": false,
   "title": "DE-Operations Expert (m/f/d)",
@@ -41,7 +41,7 @@
   "notified": null,
   "older": false,
   "open": true,
-  "posted": "2026-12-31",
+  "posted": "2027-01-01",
   "reason": "not a student job",
   "student": false,
   "title": "DE - Specialist",
@@ -57,7 +57,7 @@
   "notified": null,
   "older": false,
   "open": true,
-  "posted": "2026-12-31",
+  "posted": "2027-01-01",
   "reason": "not a student job",
   "student": false,
   "title": "DE-Technical Specialist (m/f/d)",
@@ -344,7 +344,7 @@
   ],
   "notified": null,
   "older": false,
-  "open": true,
+  "open": false,
   "posted": "2026-08-25",
   "reason": "not a student job",
   "student": false,
@@ -1231,6 +1231,22 @@
   "title": "Cellular RF Transmitter Systems Engineer (m/f/d)",
   "url": "https://jobs.apple.com/en-us/details/200701580-1731/cellular-rf-transmitter-systems-engineer-m-f-d"
  },
+ "Apple:200703391-1731": {
+  "category": "skipped",
+  "company": "Apple",
+  "first_seen": "2027-01-01",
+  "locations": [
+   "Munich"
+  ],
+  "notified": null,
+  "older": false,
+  "open": true,
+  "posted": "2026-12-31",
+  "reason": "not a student job",
+  "student": false,
+  "title": "SoC Physical Design Engineer (M, F, D)",
+  "url": "https://jobs.apple.com/en-us/details/200703391-1731/soc-physical-design-engineer-m-f-d"
+ },
  "Cadence:R47056": {
   "category": "skipped",
   "company": "Cadence",
@@ -1289,7 +1305,7 @@
   "notified": null,
   "older": false,
   "open": true,
-  "posted": "2026-12-08",
+  "posted": "2026-12-09",
   "reason": "not a student job",
   "student": false,
   "title": "Lead Application Engineer",
@@ -5041,6 +5057,134 @@
   "student": true,
   "title": "Werkstudent Projektmanagement Marinekommunikationssysteme (m/w/d)",
   "url": "https://www.rohde-schwarz.com/us/career/jobs/werkstudent-projektmanagement-marinekommunikationssysteme-m-w-d_251563-1739649.html"
+ },
+ "Rohde & Schwarz:1740673": {
+  "category": "skipped",
+  "company": "Rohde & Schwarz",
+  "first_seen": "2027-01-01",
+  "locations": [
+   "Munich"
+  ],
+  "notified": null,
+  "older": false,
+  "open": true,
+  "posted": null,
+  "reason": "not a student job",
+  "student": false,
+  "title": "Commercial Manager Order Processing Customer Projects (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/us/career/jobs/commercial-manager-order-processing-customer-projects-m-w-d_251563-1740673.html"
+ },
+ "Rohde & Schwarz:1740674": {
+  "category": "skipped",
+  "company": "Rohde & Schwarz",
+  "first_seen": "2027-01-01",
+  "locations": [
+   "Munich"
+  ],
+  "notified": null,
+  "older": false,
+  "open": true,
+  "posted": null,
+  "reason": "not a student job",
+  "student": false,
+  "title": "Systems Engineer Verification & Validation SATCOM (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/us/career/jobs/systems-engineer-verification-validation-satcom-m-w-d_251563-1740674.html"
+ },
+ "Rohde & Schwarz:1740675": {
+  "category": "skipped",
+  "company": "Rohde & Schwarz",
+  "first_seen": "2027-01-01",
+  "locations": [
+   "Munich"
+  ],
+  "notified": null,
+  "older": false,
+  "open": true,
+  "posted": null,
+  "reason": "not a student job",
+  "student": false,
+  "title": "Technical Sales Manager Space (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/us/career/jobs/technical-sales-manager-space-m-w-d_251563-1740675.html"
+ },
+ "Rohde & Schwarz:1740676": {
+  "category": "skipped",
+  "company": "Rohde & Schwarz",
+  "first_seen": "2027-01-01",
+  "locations": [
+   "Munich"
+  ],
+  "notified": null,
+  "older": false,
+  "open": true,
+  "posted": null,
+  "reason": "not a student job",
+  "student": false,
+  "title": "Systems Engineer SATCOM (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/us/career/jobs/systems-engineer-satcom-m-w-d_251563-1740676.html"
+ },
+ "Rohde & Schwarz:1740677": {
+  "category": "skipped",
+  "company": "Rohde & Schwarz",
+  "first_seen": "2027-01-01",
+  "locations": [
+   "Munich"
+  ],
+  "notified": null,
+  "older": false,
+  "open": true,
+  "posted": null,
+  "reason": "not a student job",
+  "student": false,
+  "title": "Lead Signal Processing Engineer SIGINT (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/us/career/jobs/lead-signal-processing-engineer-sigint-m-w-d_251563-1740677.html"
+ },
+ "Rohde & Schwarz:1740678": {
+  "category": "skipped",
+  "company": "Rohde & Schwarz",
+  "first_seen": "2027-01-01",
+  "locations": [
+   "Munich"
+  ],
+  "notified": null,
+  "older": false,
+  "open": true,
+  "posted": null,
+  "reason": "not a student job",
+  "student": false,
+  "title": "Lead Signal Processing Architect Space (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/us/career/jobs/lead-signal-processing-architect-space-m-w-d_251563-1740678.html"
+ },
+ "Rohde & Schwarz:1740679": {
+  "category": "skipped",
+  "company": "Rohde & Schwarz",
+  "first_seen": "2027-01-01",
+  "locations": [
+   "Munich"
+  ],
+  "notified": null,
+  "older": false,
+  "open": true,
+  "posted": null,
+  "reason": "not a student job",
+  "student": false,
+  "title": "Lead Signal Processing Hardware Engineer Space (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/us/career/jobs/lead-signal-processing-hardware-engineer-space-m-w-d_251563-1740679.html"
+ },
+ "Rohde & Schwarz:1740736": {
+  "category": "skipped",
+  "company": "Rohde & Schwarz",
+  "first_seen": "2027-01-01",
+  "locations": [
+   "Munich"
+  ],
+  "notified": null,
+  "older": false,
+  "open": true,
+  "posted": "2026-12-30",
+  "reason": "no topic matched",
+  "student": true,
+  "title": "Werkstudent Exportkontrolle (Operations / Antragstellung) (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/us/career/jobs/werkstudent-exportkontrolle-operations-antragstellung-m-w-d_251563-1740736.html"
  },
  "Synopsys:101675489312": {
   "category": "skipped",
