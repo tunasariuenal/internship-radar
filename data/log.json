@@ -1739,5 +1739,74 @@
    }
   },
   "time": "2027-01-01 07:56"
+ },
+ {
+  "sites": {
+   "Apple": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 75
+   },
+   "Cadence": {
+    "error": "ValueError: expected data but got: Workday is currently unavailable. English English Arabic Chinese, Simplified Chi",
+    "read": false
+   },
+   "Infineon": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 58
+   },
+   "Intel": {
+    "error": "ValueError: expected data but got: Workday is currently unavailable. English English Arabic Chinese, Simplified Chi",
+    "read": false
+   },
+   "NXP": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 41
+   },
+   "Qualcomm": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 15
+   },
+   "Renesas": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 4
+   },
+   "Rohde & Schwarz": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 78
+   },
+   "Synopsys": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 6
+   },
+   "Texas Instruments": {
+    "closed": [],
+    "new": [],
+    "read": true,
+    "reopened": [],
+    "still_open": 11
+   }
+  },
+  "time": "2027-01-02 07:38"
  }
 ]

@@ -2,51 +2,51 @@
  "Apple": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2027-01-01 07:56"
+  "last_ok": "2027-01-02 07:38"
  },
  "Cadence": {
-  "error": null,
-  "failing_since": null,
+  "error": "ValueError: expected data but got: Workday is currently unavailable. English English Arabic Chinese, Simplified Chi",
+  "failing_since": "2027-01-02 07:38",
   "last_ok": "2027-01-01 07:56"
  },
  "Infineon": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2027-01-01 07:56"
+  "last_ok": "2027-01-02 07:38"
  },
  "Intel": {
-  "error": null,
-  "failing_since": null,
+  "error": "ValueError: expected data but got: Workday is currently unavailable. English English Arabic Chinese, Simplified Chi",
+  "failing_since": "2027-01-02 07:38",
   "last_ok": "2027-01-01 07:56"
  },
  "NXP": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2027-01-01 07:56"
+  "last_ok": "2027-01-02 07:38"
  },
  "Qualcomm": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2027-01-01 07:56"
+  "last_ok": "2027-01-02 07:38"
  },
  "Renesas": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2027-01-01 07:56"
+  "last_ok": "2027-01-02 07:38"
  },
  "Rohde & Schwarz": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2027-01-01 07:56"
+  "last_ok": "2027-01-02 07:38"
  },
  "Synopsys": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2027-01-01 07:56"
+  "last_ok": "2027-01-02 07:38"
  },
  "Texas Instruments": {
   "error": null,
   "failing_since": null,
-  "last_ok": "2027-01-01 07:56"
+  "last_ok": "2027-01-02 07:38"
  }
 }

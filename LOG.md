@@ -6,16 +6,31 @@ What each run read, newest first (last 30 runs, times in UTC). The full history 
 
 | Company | Runs read | Last read | Last problem |
 |---|---|---|---|
-| Infineon | 18 of 18 | 2027-01-01 07:56 | - |
-| Apple | 18 of 18 | 2027-01-01 07:56 | - |
-| NXP | 18 of 18 | 2027-01-01 07:56 | - |
-| Intel | 14 of 18 | 2027-01-01 07:56 | 2026-12-27 21:23: HTTPError: HTTP Error 429: Too Many Requests |
-| Renesas | 18 of 18 | 2027-01-01 07:56 | - |
-| Rohde & Schwarz | 10 of 20 | 2027-01-01 07:56 | 2026-12-31 14:17: URLError: \<urlopen error timed out\> |
-| Synopsys | 15 of 18 | 2027-01-01 07:56 | 2026-12-27 07:38: RuntimeError: incomplete list, got 5 of 6 jobs |
-| Cadence | 17 of 18 | 2027-01-01 07:56 | 2026-12-26 07:39: JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Texas Instruments | 18 of 18 | 2027-01-01 07:56 | - |
-| Qualcomm | 18 of 18 | 2027-01-01 07:56 | - |
+| Infineon | 19 of 19 | 2027-01-02 07:38 | - |
+| Apple | 19 of 19 | 2027-01-02 07:38 | - |
+| NXP | 19 of 19 | 2027-01-02 07:38 | - |
+| Intel | 14 of 19 | 2027-01-01 07:56 | 2027-01-02 07:38: ValueError: expected data but got: Workday is currently unavailable. English English Arabic Chinese, Simplified Chi |
+| Renesas | 19 of 19 | 2027-01-02 07:38 | - |
+| Rohde & Schwarz | 11 of 21 | 2027-01-02 07:38 | 2026-12-31 14:17: URLError: \<urlopen error timed out\> |
+| Synopsys | 16 of 19 | 2027-01-02 07:38 | 2026-12-27 07:38: RuntimeError: incomplete list, got 5 of 6 jobs |
+| Cadence | 17 of 19 | 2027-01-01 07:56 | 2027-01-02 07:38: ValueError: expected data but got: Workday is currently unavailable. English English Arabic Chinese, Simplified Chi |
+| Texas Instruments | 19 of 19 | 2027-01-02 07:38 | - |
+| Qualcomm | 19 of 19 | 2027-01-02 07:38 | - |
+
+## 2027-01-02 07:38: 8 of 10 sites read
+
+| Company | Read | New | Reopened | Still open | Closed |
+|---|---|---|---|---|---|
+| Apple | yes | 0 | 0 | 75 | 0 |
+| Cadence | **NO**: ValueError: expected data but got: Workday is currently unavailable. English English Arabic Chinese, Simplified Chi | - | - | - | - |
+| Infineon | yes | 0 | 0 | 58 | 0 |
+| Intel | **NO**: ValueError: expected data but got: Workday is currently unavailable. English English Arabic Chinese, Simplified Chi | - | - | - | - |
+| NXP | yes | 0 | 0 | 41 | 0 |
+| Qualcomm | yes | 0 | 0 | 15 | 0 |
+| Renesas | yes | 0 | 0 | 4 | 0 |
+| Rohde & Schwarz | yes | 0 | 0 | 78 | 0 |
+| Synopsys | yes | 0 | 0 | 6 | 0 |
+| Texas Instruments | yes | 0 | 0 | 11 | 0 |
 
 ## 2027-01-01 07:56: 10 of 10 sites read
 
